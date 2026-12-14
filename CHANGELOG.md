@@ -4,6 +4,17 @@ All notable changes to the District Technology Guidelines Kit are documented in 
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.2.0] - 2026-12-13
+
+### Added
+- **State Alignment section covering all 50 states plus DC (`docs/states/`):**
+  - `data/state-crosswalk.json` mapping all five standards categories from `data/states.json` (`tech_production`, `digital_research`, `media_literacy`, `technology_and_society`, `ai`) and the five grade-band levels from `data/levels.json` to concrete staff, student, scope-and-sequence, screen-time, family guide, and quick-reference pages in `docs/`.
+  - `tools/build-states.mjs` generating `docs/states/index.md` (with an honest "How this alignment works" box, a "Featured: Kansas" callout, national summary count table, 11x8 color-coded tile grid map of all 51 jurisdictions, and sortable jurisdiction directory) and 51 per-jurisdiction alignment pages (`docs/states/<code-lower>.md`) with status badges, honest alignment lines, official CS standards links, K-12 AI guidance metadata, Learning Commons framework tables, category-by-level crosswalks, representative CC BY 4.0 example standards linked to CASE URIs, district action checklists, and full Learning Commons and K-12 AI Policy Tracker attribution statements.
+  - `docs/states/README-data.md` documenting how to refresh Learning Commons open CDN JSONL exports (CC BY 4.0, noting the REST API requires a free API key), K-12 AI Policy Tracker data, and official CS standards links.
+  - `tools/refresh-learning-commons.mjs` streaming script to download `nodes.jsonl` and `relationships.jsonl` from `https://cdn.learningcommons.org/knowledge-graph/<version>/exports/` and regenerate the `learning_commons` portion of `data/states.json` with documented category regexes while preserving `cs_standards` and `ai_guidance`.
+- Hooked `tools/build-states.mjs` directly into `tools/build-site.mjs`, added "State alignment" to site navigation, breadcrumbs, landing page (`index.html`), `README.md`, `docs/index.md`, `docs/kansas-requirements.md`, and `docs/standards-crosswalk.md`, and added progressive-enhancement column sorting in `assets/js/site.js`.
+- Added Learning Commons Knowledge Graph (CC BY 4.0), K-12 AI Policy Tracker (`k12aipolicy.org`), and the CSTA and IACE K-12 Computer Science Standards Comparison Report to `docs/sources.md`.
+
 ## [0.1.0] - 2026-12-13
 
 ### Added

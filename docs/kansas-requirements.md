@@ -1,6 +1,6 @@
 # Kansas Requirements: State Spotlight
 
-> **Note:** Districts outside Kansas can keep the rest of this kit unchanged and replace this page with their own state's statutes, state board policies, and reporting dates. Every other guide in this kit is written to be district-neutral and state-adaptable.
+> **Note:** Districts outside Kansas can keep the rest of this kit unchanged and replace this page with their own state's statutes, state board policies, and reporting dates. Every other guide in this kit is written to be district-neutral and state-adaptable. To see standards alignment, CS standards links, and K-12 AI guidance for your state, visit [State Alignment: All 50 States and DC](states/index.md) or the [Kansas State Alignment](states/ks.md) page.
 
 Kansas public school districts and accredited nonpublic schools navigate **two separate state obligations** plus one non-binding state guidance report. Separating them clearly prevents confusion during board review and family communication:
 

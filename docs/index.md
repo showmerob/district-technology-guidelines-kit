@@ -68,7 +68,7 @@ flowchart TD
 - **For teachers and staff:** Start with [Staff Guidelines](staff-guidelines.md), [Daily Use and Screen-Time Crosswalk](screen-time-by-grade-band.md), and the [Staff Quick Reference](quick-reference-staff.md).
 - **For students:** Read [Student Guidelines](student-guidelines.md), post the color-coded quick-reference card for each grade band, and use the [Student AI Cards](student-ai-cards.md).
 - **For families and caregivers:** Share the [Family FAQ](family-faq.md) and the tailored one-page Family Guide for your child's grade band.
-- **For district leaders and boards:** Review [Kansas Requirements](kansas-requirements.md) (or replace with your state's rules), [Standards Crosswalk](standards-crosswalk.md), [Implementation Roadmap](implementation-roadmap.md), [Board Policy Template](board-policy-template.md), and [Board Memo Template](board-memo-template.md).
+- **For district leaders and boards:** Review [State Alignment (50 States and DC)](states/index.md), [Kansas Requirements](kansas-requirements.md) (or replace with your state's rules), [Standards Crosswalk](standards-crosswalk.md), [Implementation Roadmap](implementation-roadmap.md), [Board Policy Template](board-policy-template.md), and [Board Memo Template](board-memo-template.md).
 
 ## Contact and Support
 

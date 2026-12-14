@@ -73,6 +73,7 @@ If your district uses different grade bands (such as K to 4, 5 to 6, 7 to 8, 9 t
 | [docs/student-guidelines.md](docs/student-guidelines.md) | Student-friendly expectations built on the four digital citizenship pillars (Be Safe, Be Responsible, Be Kind, Be Balanced) with a tailored section for every grade band. |
 | [docs/student-ai-cards.md](docs/student-ai-cards.md) | Four leveled student AI cards (K-2, 3-5, 6-8, 9-12) plus the Student AI-Use Statement card, formatted for classroom posters or half-size desk cards. |
 | [docs/scope-and-sequence.md](docs/scope-and-sequence.md) | Required K-12 digital citizenship and technology skills grid (`I` / `D` / `M`) mapped to ISTE Students indicators, ISTE age bands, and Common Sense Digital Literacy & Well-Being topic areas. |
+| [docs/states/index.md](docs/states/index.md) | **State alignment (all 50 states and DC):** Color-coded tile grid map, sortable directory, and 51 jurisdiction pages mapping kit sections and levels to Learning Commons ELA and Social Studies standards, official state CS standards, and K-12 AI guidance. |
 | [docs/kansas-requirements.md](docs/kansas-requirements.md) | State spotlight explaining Kansas State Board Directive 2026-1, 2026 HB 2299, Blue Ribbon Task Force guidance, and a compliance checklist (replaceable for other states). |
 | [docs/standards-crosswalk.md](docs/standards-crosswalk.md) | Alignment matrix mapping all nine domains across CoSN, ISTE, APA (2023 and 2025), Common Sense Media, AAP, and Kansas. |
 | [docs/family-faq.md](docs/family-faq.md) | Plain-language answers for parents and caregivers, plus links to all five per-level family one-pagers. |
@@ -106,6 +107,7 @@ This kit synthesizes and links to verified guidance from:
 - **Common Sense Media and Common Sense Education:** Screen-time quality guidance (four kinds of screen time) and the K-12 Digital Literacy & Well-Being Curriculum.
 - **AAP (American Academy of Pediatrics):** Screen Time Guidelines Q&A (updated 2025), Family Media Plan (2024), and Media and Young Minds (2016).
 - **Kansas Public Policy (replaceable state spotlight):** Kansas State Board of Education Instructional Technology Policy (Board Directive No. 2026-1, approved November 9 to 10, 2026), 2026 HB 2299, and the Kansas Blue Ribbon Task Force on Student Screen Time report (November 8, 2024).
+- **50-State and DC Alignment Datasets:** [Learning Commons Knowledge Graph](https://docs.learningcommons.org/knowledge-graph/datasets/standards/us-academic-standards) (CC BY 4.0, ELA and Social Studies standards; does not include CS, technology, digital literacy, or AI frameworks), [K-12 AI Policy Tracker](https://k12aipolicy.org/), official state education agency Computer Science standards pages, and the CSTA and IACE K-12 Computer Science Standards Comparison Report.
 
 Where the kit offers a starting operational setting not mandated by law or a cited framework, it is clearly marked **Kit default (set locally)**. Full citations and links appear in [docs/sources.md](docs/sources.md).
 

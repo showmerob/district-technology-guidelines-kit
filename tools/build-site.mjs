@@ -9,6 +9,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { Marked } from "marked";
+import { buildStates } from "./build-states.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -1269,6 +1270,7 @@ function buildNavGroups(levels) {
       title: "State & standards",
       tone: "kansas",
       items: [
+        { label: "State alignment (50 states + DC)", href: "docs/states/index.html" },
         { label: "Kansas requirements", href: "docs/kansas-requirements.html" },
         { label: "Standards crosswalk", href: "docs/standards-crosswalk.html" },
         { label: "Sources and attribution", href: "docs/sources.html" }
@@ -1314,6 +1316,7 @@ function buildPagerOrder(levels) {
       href: `docs/family-guide-${lvl.id}.html`,
       label: `Family one-pager: ${lvl.name}`
     })),
+    { href: "docs/states/index.html", label: "State alignment (50 states + DC)" },
     { href: "docs/kansas-requirements.html", label: "Kansas requirements" },
     { href: "docs/standards-crosswalk.html", label: "Standards crosswalk" },
     { href: "docs/implementation-roadmap.html", label: "Implementation roadmap" },
@@ -1341,6 +1344,15 @@ function findNavContext(navGroups, outHtmlPath) {
         }
       }
     }
+  }
+  if (outHtmlPath.startsWith("docs/states/")) {
+    return {
+      groupTitle: "State & standards",
+      tone: "kansas",
+      itemLabel: null,
+      parentHref: "docs/states/index.html",
+      parentLabel: "State alignment"
+    };
   }
   return { groupTitle: "Documentation", tone: "neutral", itemLabel: outHtmlPath };
 }
@@ -1423,11 +1435,14 @@ function renderJourneyBlock(mdRelPath, navCtx) {
 
 function renderBreadcrumbs(currentHtmlPath, navCtx, pageTitlePlain) {
   const homeHref = relHref(currentHtmlPath, "index.html");
-  const crumbs = [
-    `<li><a href="${escapeAttr(homeHref)}">Home</a></li>`,
-    `<li><span>${escapeHtml(navCtx.groupTitle)}</span></li>`,
-    `<li aria-current="page"><span>${escapeHtml(navCtx.itemLabel || pageTitlePlain)}</span></li>`
-  ];
+  const crumbs = [`<li><a href="${escapeAttr(homeHref)}">Home</a></li>`];
+  if (navCtx.parentHref && navCtx.parentHref !== currentHtmlPath) {
+    const parentHref = relHref(currentHtmlPath, navCtx.parentHref);
+    crumbs.push(`<li><a href="${escapeAttr(parentHref)}">${escapeHtml(navCtx.parentLabel)}</a></li>`);
+  } else {
+    crumbs.push(`<li><span>${escapeHtml(navCtx.groupTitle)}</span></li>`);
+  }
+  crumbs.push(`<li aria-current="page"><span>${escapeHtml(navCtx.itemLabel || pageTitlePlain)}</span></li>`);
   return `<nav class="breadcrumbs" aria-label="Breadcrumb"><ol>${crumbs.join("")}</ol></nav>`;
 }
 
@@ -1733,7 +1748,8 @@ function convertMarkdownPage(mdRelPath, navGroups, pagerOrder, levels, crosswalk
   const pageTocHtml = renderPageToc(tocItems);
   const pagerHtml = renderPager(outHtmlPath, pagerOrder);
   const mermaidHtml = hasMermaid ? renderMermaidScripts(outHtmlPath) : "";
-  const bodyClassAttr = WIDE_PAGES.has(mdRelPath) ? ' class="wide-page"' : "";
+  const bodyClassAttr =
+    WIDE_PAGES.has(mdRelPath) || mdRelPath.startsWith("docs/states/") ? ' class="wide-page"' : "";
 
   const fullTitle = pageTitlePlain === KIT_NAME ? KIT_NAME : `${pageTitlePlain} | ${KIT_NAME}`;
 
@@ -1759,6 +1775,7 @@ function convertMarkdownPage(mdRelPath, navGroups, pagerOrder, levels, crosswalk
       <div class="header-nav">
         <a class="header-link" href="${escapeAttr(homeHref)}">Home</a>
         <a class="header-link" href="${escapeAttr(relHref(outHtmlPath, "docs/screen-time-by-grade-band.html"))}">Crosswalk</a>
+        <a class="header-link" href="${escapeAttr(relHref(outHtmlPath, "docs/states/index.html"))}">States</a>
         <a class="header-link" href="${escapeAttr(relHref(outHtmlPath, "CUSTOMIZE.html"))}">Customize</a>
       </div>
     </div>
@@ -1823,6 +1840,7 @@ function main() {
   const { levels, crosswalk } = loadConfig();
 
   const genMd = generatePerLevelMarkdown(levels, crosswalk);
+  const genStates = buildStates();
   const genPrint = generatePrintables(levels, crosswalk);
 
   const mdFiles = listMarkdownFiles();
@@ -1834,7 +1852,7 @@ function main() {
     results.push(convertMarkdownPage(toPosix(mdRelPath), navGroups, pagerOrder, levels, crosswalk));
   }
 
-  console.log(`Generated ${genMd.length} per-level Markdown docs, ${genPrint.length} printable HTML cards, and ${results.length} rendered site HTML pages.`);
+  console.log(`Generated ${genMd.length} per-level Markdown docs, ${genStates.length} state alignment Markdown docs, ${genPrint.length} printable HTML cards, and ${results.length} rendered site HTML pages.`);
 }
 
 try {

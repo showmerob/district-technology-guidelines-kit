@@ -50,7 +50,22 @@ node tools/build-site.mjs
    - `printables/family-guide-<level-id>.html` (all 5 grade bands)
    - `printables/quick-reference-staff.html`
    - `printables/student-ai-card-k-2.html`, `student-ai-card-3-5.html`, `student-ai-card-middle.html`, `student-ai-card-high.html`, and `student-ai-statement-card.html`
-4. **Rendered HTML next to every `.md` file** in the root and `docs/`, complete with responsive navigation, breadcrumbs, phase progress indicator, accessible callouts, placeholder highlighting (`{{...}}`), printables preview panels, and vendored Mermaid diagrams.
+4. **State Alignment Markdown and HTML pages (via `tools/build-states.mjs` from `data/states.json` and `data/state-crosswalk.json`):**
+   - `docs/states/index.md` and `.html` (50 states + DC tile grid map, national summary table, Featured: Kansas callout, and sortable jurisdiction directory)
+   - `docs/states/<code-lower>.md` and `.html` for all 51 jurisdictions
+5. **Rendered HTML next to every `.md` file** in the root, `docs/`, and `docs/states/`, complete with responsive navigation, breadcrumbs, phase progress indicator, accessible callouts, placeholder highlighting (`{{...}}`), printables preview panels, and vendored Mermaid diagrams.
+
+## Refreshing State Alignment Data
+
+To regenerate the `learning_commons` section of `data/states.json` from the open Learning Commons Knowledge Graph CDN JSONL exports (CC BY 4.0, no API key required):
+
+```bash
+node tools/refresh-learning-commons.mjs --version v1.17.0
+node tools/build-site.mjs
+node tools/check-site.mjs
+```
+
+See [docs/states/README-data.md](../docs/states/README-data.md) for details on Learning Commons exports, K-12 AI Policy Tracker updates, and verifying official CS standards links.
 
 ## Generate Printable PDFs and PNG Previews
 

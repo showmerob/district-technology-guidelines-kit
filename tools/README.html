@@ -20,6 +20,7 @@
       <div class="header-nav">
         <a class="header-link" href="../index.html">Home</a>
         <a class="header-link" href="../docs/screen-time-by-grade-band.html">Crosswalk</a>
+        <a class="header-link" href="../docs/states/index.html">States</a>
         <a class="header-link" href="../CUSTOMIZE.html">Customize</a>
       </div>
     </div>
@@ -79,6 +80,7 @@
 <div class="nav-group nav-group--kansas">
 <h2 class="nav-group-title">State &amp; standards</h2>
 <ul class="nav-list">
+<li><a class="nav-link" href="../docs/states/index.html">State alignment (50 states + DC)</a></li>
 <li><a class="nav-link" href="../docs/kansas-requirements.html">Kansas requirements</a></li>
 <li><a class="nav-link" href="../docs/standards-crosswalk.html">Standards crosswalk</a></li>
 <li><a class="nav-link" href="../docs/sources.html">Sources and attribution</a></li>
@@ -157,6 +159,7 @@
 <div class="nav-group nav-group--kansas">
 <h2 class="nav-group-title">State &amp; standards</h2>
 <ul class="nav-list">
+<li><a class="nav-link" href="../docs/states/index.html">State alignment (50 states + DC)</a></li>
 <li><a class="nav-link" href="../docs/kansas-requirements.html">Kansas requirements</a></li>
 <li><a class="nav-link" href="../docs/standards-crosswalk.html">Standards crosswalk</a></li>
 <li><a class="nav-link" href="../docs/sources.html">Sources and attribution</a></li>
@@ -199,6 +202,7 @@
     <li><a class="page-toc-link" href="#prerequisites">Prerequisites</a></li>
 <li><a class="page-toc-link" href="#install-dependencies">Install Dependencies</a></li>
 <li><a class="page-toc-link" href="#rebuild-the-site-and-generated-cards">Rebuild the Site and Generated Cards</a></li>
+<li><a class="page-toc-link" href="#refreshing-state-alignment-data">Refreshing State Alignment Data</a></li>
 <li><a class="page-toc-link" href="#generate-printable-pdfs-and-png-previews">Generate Printable PDFs and PNG Previews</a></li>
 <li><a class="page-toc-link" href="#swapping-in-your-district-s-levels">Swapping In Your District's Levels</a></li>
   </ul>
@@ -967,8 +971,20 @@
 <li><code>printables/student-ai-card-k-2.html</code>, <code>student-ai-card-3-5.html</code>, <code>student-ai-card-middle.html</code>, <code>student-ai-card-high.html</code>, and <code>student-ai-statement-card.html</code></li>
 </ul>
 </li>
-<li><strong>Rendered HTML next to every <code>.md</code> file</strong> in the root and <code>docs/</code>, complete with responsive navigation, breadcrumbs, phase progress indicator, accessible callouts, placeholder highlighting (<code>{{...}}</code>), printables preview panels, and vendored Mermaid diagrams.</li>
+<li><strong>State Alignment Markdown and HTML pages (via <code>tools/build-states.mjs</code> from <code>data/states.json</code> and <code>data/state-crosswalk.json</code>):</strong><ul>
+<li><code>docs/states/index.md</code> and <code>.html</code> (50 states + DC tile grid map, national summary table, Featured: Kansas callout, and sortable jurisdiction directory)</li>
+<li><code>docs/states/&lt;code-lower&gt;.md</code> and <code>.html</code> for all 51 jurisdictions</li>
+</ul>
+</li>
+<li><strong>Rendered HTML next to every <code>.md</code> file</strong> in the root, <code>docs/</code>, and <code>docs/states/</code>, complete with responsive navigation, breadcrumbs, phase progress indicator, accessible callouts, placeholder highlighting (<code>{{...}}</code>), printables preview panels, and vendored Mermaid diagrams.</li>
 </ol>
+<h2 id="refreshing-state-alignment-data">Refreshing State Alignment Data<a class="heading-anchor" href="#refreshing-state-alignment-data" aria-label="Link to section: Refreshing State Alignment Data">#</a></h2>
+<p>To regenerate the <code>learning_commons</code> section of <code>data/states.json</code> from the open Learning Commons Knowledge Graph CDN JSONL exports (CC BY 4.0, no API key required):</p>
+<pre><code class="language-bash">node tools/refresh-learning-commons.mjs --version v1.17.0
+node tools/build-site.mjs
+node tools/check-site.mjs
+</code></pre>
+<p>See <a href="../docs/states/README-data.html">docs/states/README-data.md</a> for details on Learning Commons exports, K-12 AI Policy Tracker updates, and verifying official CS standards links.</p>
 <h2 id="generate-printable-pdfs-and-png-previews">Generate Printable PDFs and PNG Previews<a class="heading-anchor" href="#generate-printable-pdfs-and-png-previews" aria-label="Link to section: Generate Printable PDFs and PNG Previews">#</a></h2>
 <p>After <code>node tools/build-site.mjs</code>, render matching <code>.pdf</code> and <code>.png</code> files for every HTML card in <code>printables/</code>:</p>
 <pre><code class="language-bash">node tools/render-printables.mjs

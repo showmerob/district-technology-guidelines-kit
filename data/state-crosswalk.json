@@ -1,0 +1,189 @@
+{
+  "version": "0.2.0",
+  "note": "Maps each standards category in data/states.json to concrete sections, pages, and per-level resources in the District Technology Guidelines Kit. Level names and IDs match data/levels.json.",
+  "levels": [
+    {
+      "code": "K",
+      "levelId": "kindergarten",
+      "name": "Kindergarten",
+      "subtitle": "Minimal technology",
+      "quickReference": "docs/quick-reference-kindergarten.md",
+      "familyGuide": "docs/family-guide-kindergarten.md",
+      "studentSection": "docs/student-guidelines.md#kindergarten",
+      "staffSection": "docs/staff-guidelines.md#staff-kindergarten",
+      "scopeSection": "docs/scope-and-sequence.md#per-level-focus-and-learning-goals",
+      "screenTimeSection": "docs/screen-time-by-grade-band.md#grade-band-crosswalk-rhythms-devices-accounts-ai-and-wellness"
+    },
+    {
+      "code": "1-2",
+      "levelId": "grades-1-2",
+      "name": "Grades 1-2",
+      "subtitle": "Building foundations",
+      "quickReference": "docs/quick-reference-grades-1-2.md",
+      "familyGuide": "docs/family-guide-grades-1-2.md",
+      "studentSection": "docs/student-guidelines.md#grades-1-2",
+      "staffSection": "docs/staff-guidelines.md#staff-grades-1-2",
+      "scopeSection": "docs/scope-and-sequence.md#per-level-focus-and-learning-goals",
+      "screenTimeSection": "docs/screen-time-by-grade-band.md#grade-band-crosswalk-rhythms-devices-accounts-ai-and-wellness"
+    },
+    {
+      "code": "3-5",
+      "levelId": "grades-3-5",
+      "name": "Grades 3-5",
+      "subtitle": "Expanding skills",
+      "quickReference": "docs/quick-reference-grades-3-5.md",
+      "familyGuide": "docs/family-guide-grades-3-5.md",
+      "studentSection": "docs/student-guidelines.md#grades-3-5",
+      "staffSection": "docs/staff-guidelines.md#staff-grades-3-5",
+      "scopeSection": "docs/scope-and-sequence.md#per-level-focus-and-learning-goals",
+      "screenTimeSection": "docs/screen-time-by-grade-band.md#grade-band-crosswalk-rhythms-devices-accounts-ai-and-wellness"
+    },
+    {
+      "code": "6-8",
+      "levelId": "grades-6-8",
+      "name": "Grades 6-8",
+      "subtitle": "Developing independence",
+      "quickReference": "docs/quick-reference-grades-6-8.md",
+      "familyGuide": "docs/family-guide-grades-6-8.md",
+      "studentSection": "docs/student-guidelines.md#grades-6-8",
+      "staffSection": "docs/staff-guidelines.md#staff-grades-6-8",
+      "scopeSection": "docs/scope-and-sequence.md#per-level-focus-and-learning-goals",
+      "screenTimeSection": "docs/screen-time-by-grade-band.md#grade-band-crosswalk-rhythms-devices-accounts-ai-and-wellness"
+    },
+    {
+      "code": "9-12",
+      "levelId": "grades-9-12",
+      "name": "Grades 9-12",
+      "subtitle": "Future-ready application",
+      "quickReference": "docs/quick-reference-grades-9-12.md",
+      "familyGuide": "docs/family-guide-grades-9-12.md",
+      "studentSection": "docs/student-guidelines.md#grades-9-12",
+      "staffSection": "docs/staff-guidelines.md#staff-grades-9-12",
+      "scopeSection": "docs/scope-and-sequence.md#per-level-focus-and-learning-goals",
+      "screenTimeSection": "docs/screen-time-by-grade-band.md#grade-band-crosswalk-rhythms-devices-accounts-ai-and-wellness"
+    }
+  ],
+  "categories": {
+    "tech_production": {
+      "label": "Using technology to produce, publish, and collaborate (ELA)",
+      "kitDomains": [
+        "Domain 1: Purpose and Intentional Use",
+        "Domain 2: Device Access and Take-Home",
+        "Domain 3: Daily Use and Balance",
+        "Domain 6: Accounts, Communication and Social Media"
+      ],
+      "kitSummary": "Connects ELA writing, publishing, and collaboration standards to active creation rhythms, high-quality classroom examples, collaborative skills in the K-12 scope and sequence, and leveled account permissions.",
+      "kitSections": [
+        { "label": "Staff Guidelines (Purpose & Examples)", "path": "docs/staff-guidelines.md#domain-1-purpose-and-intentional-use" },
+        { "label": "Daily Use & Screen-Time Crosswalk (Active Creation)", "path": "docs/screen-time-by-grade-band.md#purpose-before-minutes-active-transitional-and-passive-use" },
+        { "label": "K-12 Scope and Sequence (Technology Fundamentals)", "path": "docs/scope-and-sequence.md#k-12-skills-grid-scope-and-sequence" },
+        { "label": "Student Guidelines (Daily Habits by Level)", "path": "docs/student-guidelines.md#guidelines-by-grade-band" },
+        { "label": "Staff Quick Reference", "path": "docs/quick-reference-staff.md" },
+        { "label": "Family FAQ (Active vs. Passive Use)", "path": "docs/family-faq.md" }
+      ],
+      "byLevel": {
+        "K": "Teacher-led shared display and oral storytelling; paper and hands-on creation come first.",
+        "1-2": "Short shared-tablet rotations for audio fluency and documenting hands-on work.",
+        "3-5": "Multi-draft writing, collaborative slides, and credited multimedia projects on shared devices.",
+        "6-8": "Individual school-day laptops for collaborative drafting, version history, and peer feedback.",
+        "9-12": "Take-home laptops for publication-grade writing, portfolios, and professional digital workflows."
+      }
+    },
+    "digital_research": {
+      "label": "Research and evaluation of digital and online sources (ELA)",
+      "kitDomains": [
+        "Domain 5: Digital Citizenship and Well-Being",
+        "Domain 8: Privacy, Security and Filtering"
+      ],
+      "kitSummary": "Connects ELA digital research, source credibility, and citation standards to the Be Responsible pillar, Information and Media Literacy progression, vetted databases, and filtering safeguards.",
+      "kitSections": [
+        { "label": "K-12 Scope and Sequence (Source Credibility & Citation)", "path": "docs/scope-and-sequence.md#k-12-skills-grid-scope-and-sequence" },
+        { "label": "Staff Guidelines (Digital Citizenship & Filtering)", "path": "docs/staff-guidelines.md#domain-5-digital-citizenship-and-well-being" },
+        { "label": "Student Guidelines (Be Responsible Pillar)", "path": "docs/student-guidelines.md#four-pillars-for-every-student-every-day" },
+        { "label": "Daily Use & Screen-Time Crosswalk", "path": "docs/screen-time-by-grade-band.md#grade-band-crosswalk-rhythms-devices-accounts-ai-and-wellness" },
+        { "label": "Family FAQ (Filtering & Parental Controls)", "path": "docs/family-faq.md#3-can-families-opt-out-of-take-home-devices-set-stricter-controls-or-request-blocked-sites" },
+        { "label": "Standards Crosswalk (ISTE 1.3 & Common Sense)", "path": "docs/standards-crosswalk.md" }
+      ],
+      "byLevel": {
+        "K": "Whole-group modeling of real books and teacher-selected visual references.",
+        "1-2": "Asking a trusted adult before clicking links and using teacher-curated print and digital references.",
+        "3-5": "Guided research in vetted databases, evaluating source reliability, and crediting authors.",
+        "6-8": "Comparing multiple print and digital sources, spotting misinformation, and citing accurately.",
+        "9-12": "Independent verification of complex claims, health information, and primary vs. synthetic sources."
+      }
+    },
+    "media_literacy": {
+      "label": "Media literacy: analyzing and creating media (ELA and Social Studies)",
+      "kitDomains": [
+        "Domain 3: Daily Use and Balance",
+        "Domain 5: Digital Citizenship and Well-Being",
+        "Domain 6: Accounts, Communication and Social Media"
+      ],
+      "kitSummary": "Connects ELA and Social Studies media analysis and multimedia creation standards to Common Sense Media's four kinds of screen time, persuasive design and algorithm literacy, and APA social media guidance.",
+      "kitSections": [
+        { "label": "Daily Use & Screen-Time Crosswalk (Four Kinds of Screen Time)", "path": "docs/screen-time-by-grade-band.md#2-common-sense-media-s-four-kinds-of-screen-time" },
+        { "label": "K-12 Scope and Sequence (Digital Citizenship Focus Areas)", "path": "docs/scope-and-sequence.md#digital-citizenship-focus-areas-and-classroom-integration-k-2-3-5-6-8-9-12" },
+        { "label": "Staff Guidelines (Digital Citizenship & Social Media)", "path": "docs/staff-guidelines.md#domain-5-digital-citizenship-and-well-being" },
+        { "label": "Student Guidelines (Be Kind & Be Balanced Pillars)", "path": "docs/student-guidelines.md#four-pillars-for-every-student-every-day" },
+        { "label": "Family FAQ (Home Media Balance)", "path": "docs/family-faq.md#7-what-practical-steps-can-families-take-at-home" },
+        { "label": "Standards Crosswalk (APA 2023 & Common Sense)", "path": "docs/standards-crosswalk.md" }
+      ],
+      "byLevel": {
+        "K": "Co-viewed classroom visuals paired with discussion and hands-on art or storytelling.",
+        "1-2": "Noticing creative vs. passive media and practicing calm transitions away from screens.",
+        "3-5": "Comparing media formats, crediting images and audio, and discussing persuasive design.",
+        "6-8": "Auditing recommendation algorithms, streaks, and synthetic media; social media literacy before use.",
+        "9-12": "Critical analysis of media bias, algorithmic curation, digital identity, and multimedia arguments."
+      }
+    },
+    "technology_and_society": {
+      "label": "Technology and its impact on society (Social Studies)",
+      "kitDomains": [
+        "Domain 4: Personal Devices",
+        "Domain 5: Digital Citizenship and Well-Being",
+        "Domain 8: Privacy, Security and Filtering",
+        "Domain 9: Expectations and Violations"
+      ],
+      "kitSummary": "Connects Social Studies standards on technological change, civic participation, privacy, and societal impact to digital citizenship, student well-being, personal device norms, and community governance.",
+      "kitSections": [
+        { "label": "K-12 Scope and Sequence (Four Pillars & Well-Being)", "path": "docs/scope-and-sequence.md#k-12-skills-grid-scope-and-sequence" },
+        { "label": "Staff Guidelines (Well-Being & Privacy Safeguards)", "path": "docs/staff-guidelines.md#domain-8-privacy-security-and-filtering" },
+        { "label": "Student Guidelines (Four Pillars & Personal Devices)", "path": "docs/student-guidelines.md#one-personal-device-rule-for-every-grade" },
+        { "label": "Daily Use & Screen-Time Crosswalk (Supervision & Wellness)", "path": "docs/screen-time-by-grade-band.md#screen-breaks-and-healthy-classroom-rhythms" },
+        { "label": "Board Policy Template (Governance & Privacy Laws)", "path": "docs/board-policy-template.md" },
+        { "label": "Family FAQ (Family Partnership & Safeguards)", "path": "docs/family-faq.md" }
+      ],
+      "byLevel": {
+        "K": "Talking about how everyday tools help families and classrooms while protecting offline play.",
+        "1-2": "Understanding why balancing screens with sleep, movement, and community time matters.",
+        "3-5": "Exploring digital footprints, online communities, privacy rights, and respectful participation.",
+        "6-8": "Examining how connected devices, privacy laws, and persuasive platforms shape peer and civic life.",
+        "9-12": "Evaluating civic, legal, ethical, and workforce impacts of emerging technologies and data privacy."
+      }
+    },
+    "ai": {
+      "label": "Explicit artificial intelligence references",
+      "kitDomains": [
+        "Domain 7: Artificial Intelligence",
+        "Domain 8: Privacy, Security and Filtering"
+      ],
+      "kitSummary": "Connects explicit AI standards (and fills the gap where state ELA/SS standards do not yet mention AI) to the K-12 AI progression ladder, Assignment AI Use Levels 0 to 3, Student AI Cards, and APA 2025 youth AI boundaries.",
+      "kitSections": [
+        { "label": "Staff Guidelines (Domain 7: Artificial Intelligence)", "path": "docs/staff-guidelines.md#domain-7-artificial-intelligence" },
+        { "label": "Student AI Cards & AI-Use Statement Card", "path": "docs/student-ai-cards.md" },
+        { "label": "Student Guidelines (How AI Rules Grow With You)", "path": "docs/student-guidelines.md#how-ai-rules-grow-with-you" },
+        { "label": "K-12 Scope and Sequence (AI Literacy Progression)", "path": "docs/scope-and-sequence.md#k-12-skills-grid-scope-and-sequence" },
+        { "label": "Daily Use & Screen-Time Crosswalk (AI Use Ladder)", "path": "docs/screen-time-by-grade-band.md#grade-band-crosswalk-rhythms-devices-accounts-ai-and-wellness" },
+        { "label": "Family FAQ (How the District Handles AI)", "path": "docs/family-faq.md#6-how-does-the-district-handle-artificial-intelligence-ai-with-students" },
+        { "label": "Staff Quick Reference (Assignment AI Levels 0 to 3)", "path": "docs/quick-reference-staff.md" }
+      ],
+      "byLevel": {
+        "K": "No student AI tool use; simple conversations about how computers follow human instructions.",
+        "1-2": "No student AI tool use; reinforcing that human thinking leads every story and idea.",
+        "3-5": "Teacher-led AI literacy only (try first, compare as a class); no independent student AI accounts.",
+        "6-8": "Supervised use of district-approved AI tools when explicitly permitted, with verification and credit.",
+        "9-12": "Assignment AI Use Levels 0 to 3, independent fact-checking, APA 2025 boundaries, and AI-use statements."
+      }
+    }
+  }
+}

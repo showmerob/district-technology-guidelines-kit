@@ -3,7 +3,7 @@
 **District:** {{DISTRICT_NAME}}  
 **School Year:** {{SCHOOL_YEAR}}
 
-District technology policies hold up best when they rest on verified national frameworks, pediatric and psychological guidance, and state law rather than passing trends. This crosswalk summarizes how six major sources anchor the nine technology domains in this kit.
+District technology policies hold up best when they rest on verified national frameworks, pediatric and psychological guidance, and state law rather than passing trends. This crosswalk summarizes how six major sources anchor the nine technology domains in this kit. For state-by-state ELA and Social Studies alignment, official Computer Science standards links, and K-12 AI guidance across all 50 states and DC, see [State Alignment](states/index.md).
 
 > **Attribution and Summary Notice:** All third-party frameworks below are **summarized in plain language and linked to their official publishers**. No proprietary or non-commercial text (including CoSN CC BY-NC-SA or member-only material) is copied into this kit. See [Sources and Attribution](sources.md) for full publication details.
 
