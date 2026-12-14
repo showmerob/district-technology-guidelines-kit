@@ -2292,3 +2292,6 @@ th[aria-sort="descending"] .sort-indicator {
     page-break-inside: avoid;
   }
 }
+
+/* State alignment: keep featured-state button text readable */
+.featured-state-actions a.btn-primary, .featured-state-actions a.btn-primary:visited, .featured-state-actions a.btn-primary:hover { color: #ffffff !important; }
