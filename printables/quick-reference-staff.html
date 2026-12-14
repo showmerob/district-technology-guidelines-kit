@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff Quick Reference | District Technology Guidelines Kit</title>
+  <style>
+    :root { --accent: #0F172A; --accent-bg: #F0FDFA; --accent-border: #0F766E; }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    @page { size: letter portrait; margin: 0.35in; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.28;
+      color: #0F172A;
+      background: #E2E8F0;
+    }
+    @media screen {
+      body { min-height: 100vh; display: flex; justify-content: center; align-items: flex-start; padding: 20px 14px; }
+      .page { width: 8.5in; min-height: 11in; background: #FFFFFF; padding: 0.35in; display: flex; flex-direction: column; box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16); border-radius: 6px; }
+    }
+    @media print {
+      body { background: #FFFFFF; }
+      .page { width: 100%; min-height: 10.25in; padding: 0; display: flex; flex-direction: column; }
+    }
+    .card-header {
+      background: var(--accent, #0F766E);
+      color: #FFFFFF;
+      border-radius: 10px 10px 0 0;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .badge {
+      display: inline-block;
+      background: #FFFFFF;
+      color: var(--accent, #0F766E);
+      font-size: 8.2pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+    }
+    h1 { font-size: 18pt; font-weight: 800; line-height: 1.12; color: #FFFFFF; }
+    .meta { font-size: 8.5pt; color: rgba(255,255,255,0.9); margin-top: 3px; }
+    .tagline-box {
+      background: rgba(15, 23, 42, 0.22);
+      border: 1.5px solid rgba(255,255,255,0.35);
+      border-radius: 8px;
+      padding: 7px 10px;
+      width: 2.5in;
+      flex-shrink: 0;
+      font-size: 9pt;
+      line-height: 1.25;
+      color: #FFFFFF;
+    }
+    .stripe { height: 5px; background: var(--accent-border, #99F6E4); margin-bottom: 11px; border-radius: 0 0 4px 4px; }
+    main { flex: 1; display: flex; flex-direction: column; gap: 10px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .panel {
+      border: 1.5px solid #CBD5E1;
+      border-top: 4px solid var(--panel-accent, var(--accent, #0F766E));
+      border-radius: 8px;
+      padding: 10px 12px;
+      background: #FFFFFF;
+    }
+    .panel--tint { background: var(--accent-bg, #F0FDFA); border-color: var(--accent-border, #99F6E4); }
+    .panel--rose { background: #FFF1F2; border-color: #FECDD3; --panel-accent: #BE123C; }
+    .panel--green { background: #F0FDF4; border-color: #BBF7D0; --panel-accent: #166534; }
+    .panel--amber { background: #FFFBEB; border-color: #FDE68A; --panel-accent: #B45309; }
+    .panel-head {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 10.5pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--panel-accent, var(--accent, #0F766E));
+      margin-bottom: 6px;
+    }
+    .panel-head svg { width: 18px; height: 18px; flex-shrink: 0; }
+    ul.list, ol.list { padding-left: 16px; display: flex; flex-direction: column; gap: 5px; font-size: 10.2pt; }
+    .big-quote {
+      font-size: 12pt;
+      font-weight: 700;
+      color: #0F172A;
+      line-height: 1.3;
+    }
+    .strip {
+      border-radius: 8px;
+      padding: 9px 12px;
+      border: 1.5px solid #CBD5E1;
+      background: #F8FAFC;
+      font-size: 9.8pt;
+      line-height: 1.28;
+    }
+    .strip strong { color: #0F172A; }
+    .pillars-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+    .pillar-chip {
+      border-radius: 6px;
+      padding: 6px 8px;
+      text-align: center;
+      font-size: 9pt;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+    .card-footer {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1.5px solid #CBD5E1;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 8.2pt;
+      color: #475569;
+    }
+    .card-footer a { color: #0F766E; font-weight: 700; }
+
+    @page { size: letter portrait; margin: 0.3in; }
+    body { font-size: 9pt; line-height: 1.2; }
+    @media print { .page { min-height: 10.1in; } }
+    .card-header { padding: 9px 14px; }
+    h1 { font-size: 16pt; }
+    .stripe { margin-bottom: 8px; }
+    .panel { padding: 7px 10px; }
+    .panel-head { font-size: 9.4pt; margin-bottom: 4px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+    .grid-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+    .mini-box { border: 1.25px solid #CBD5E1; border-top: 3.5px solid var(--c, #0F766E); border-radius: 6px; padding: 5px 7px; background: var(--bg, #FFFFFF); font-size: 8.3pt; line-height: 1.18; }
+    .mini-box strong { display: block; color: var(--c, #0F172A); font-size: 8.6pt; margin-bottom: 2px; }
+    .q-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; }
+    .q-item { display: flex; gap: 6px; align-items: flex-start; font-size: 8.8pt; }
+    .q-num { width: 17px; height: 17px; border-radius: 999px; background: #0F766E; color: #FFFFFF; font-size: 8pt; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="card-header">
+      <div>
+        <span class="badge" style="color:#0F766E">Staff Quick Reference | All Grades K-12</span>
+        <h1>Classroom Technology Guidelines</h1>
+        <div class="meta">{{DISTRICT_SHORT_NAME}} | {{SCHOOL_YEAR}} | Effective: {{EFFECTIVE_DATE}}</div>
+      </div>
+      <div class="tagline-box"><strong>Purpose before minutes.</strong><br>Rhythms and proportions, not stopwatch caps. IEP/504 tools are access.</div>
+    </header>
+    <div class="stripe" style="background:linear-gradient(90deg,#0E7490,#166534,#1D4ED8,#92400E,#6D28D9)" aria-hidden="true"></div>
+
+    <main style="gap:8px">
+      <section class="panel" style="--panel-accent:#0F766E">
+        <h2 class="panel-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg><span>Five-Question Quality Test (Before Every Tech Lesson)</span></h2>
+        <div class="q-grid">
+          <div class="q-item"><span class="q-num">1</span><span>Name the specific learning objective the technology serves.</span></div>
+          <div class="q-item"><span class="q-num">2</span><span>Ask whether a non-digital approach would accomplish the same learning goal just as well.</span></div>
+          <div class="q-item"><span class="q-num">3</span><span>Check whether students are actively thinking, creating, or communicating rather than only clicking or watching.</span></div>
+          <div class="q-item"><span class="q-num">4</span><span>Plan how the teacher will actively circulate, monitor, and support students during the activity.</span></div>
+          <div class="q-item"><span class="q-num">5</span><span>Define what happens before and after the technology portion so the screen connects to human instruction.</span></div>
+        </div>
+      </section>
+
+      <section class="grid-3">
+        <div class="mini-box" style="--c:#166534;--bg:#F0FDF4"><strong>Active (The Goal)</strong>Students create, write, design, solve problems, collaborate, code, investigate data, or explain their thinking using technology that unlocks something paper alone cannot.</div>
+        <div class="mini-box" style="--c:#B45309;--bg:#FFFBEB"><strong>Transitional (Allowed with Purpose)</strong>Targeted skill practice, adaptive checks, quick formative feedback, or short teacher-framed media clips tied directly to a lesson goal and followed by discussion.</div>
+        <div class="mini-box" style="--c:#BE123C;--bg:#FFF1F2"><strong>Passive (Minimize)</strong>Extended watching, unguided scrolling, digital worksheets that merely replicate paper, or screens used as a routine time-filler or behavior reward.</div>
+      </section>
+
+      <section class="panel" style="--panel-accent:#1D4ED8;padding:8px 10px">
+        <h2 class="panel-head" style="margin-bottom:5px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg><span>Five Grade-Band Rhythms at a Glance (Kit Default, Set Locally)</span></h2>
+        <div class="grid-5">
+          <div class="mini-box" style="--c:#0E7490;--bg:#ECFEFF"><strong>Kindergarten</strong>Minimal technology. No student AI tool use.</div>
+          <div class="mini-box" style="--c:#166534;--bg:#F0FDF4"><strong>Grades 1-2</strong>Building foundations. No student AI tool use.</div>
+          <div class="mini-box" style="--c:#1D4ED8;--bg:#EFF6FF"><strong>Grades 3-5</strong>Expanding skills. Teacher-led only.</div>
+          <div class="mini-box" style="--c:#92400E;--bg:#FFFBEB"><strong>Grades 6-8</strong>Developing independence. Supervised use of approved tools only.</div>
+          <div class="mini-box" style="--c:#6D28D9;--bg:#F5F3FF"><strong>Grades 9-12</strong>Future-ready application. AI as a transparent thinking partner: follow Levels 0 to 3 and state what AI helped with, how you checked it, and what part is yours.</div>
+        </div>
+      </section>
+
+      <section class="panel" style="--panel-accent:#6D28D9;padding:8px 10px">
+        <h2 class="panel-head" style="margin-bottom:5px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg><span>High School Assignment AI Use Levels (Label Every Assignment)</span></h2>
+        <div class="grid-4">
+          <div class="mini-box" style="--c:#BE123C;--bg:#FFF1F2"><strong>Level 0: No AI</strong>All thinking, planning, drafting, and editing are the student's own without AI tools.</div>
+          <div class="mini-box" style="--c:#C2410C;--bg:#FFF7ED"><strong>Level 1: Brainstorming and Planning</strong>Approved AI may help generate questions, ideas, or outlines; student writes all final work and notes AI help.</div>
+          <div class="mini-box" style="--c:#1D4ED8;--bg:#EFF6FF"><strong>Level 2: Feedback and Revision</strong>Student creates the original draft first; approved AI provides clarity, structure, or study feedback. Keep version history and disclose.</div>
+          <div class="mini-box" style="--c:#0F766E;--bg:#F0FDFA"><strong>Level 3: Guided Co-Creation</strong>Approved AI may help produce specific parts as directed by the teacher, paired with a full AI-use statement and the student's verified judgment.</div>
+        </div>
+      </section>
+
+      <div class="grid-2" style="gap:8px">
+        <section class="panel" style="--panel-accent:#0E7490;padding:8px 10px">
+          <h2 class="panel-head" style="margin-bottom:4px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l7 4v6c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10V6l7-4z"/></svg><span>Daily Non-Negotiables</span></h2>
+          <ul class="list" style="font-size:9.1pt;gap:3px">
+            <li><strong>Personal devices (all grades):</strong> Off and stored bell to bell (KS HB 2299 Sec. 2). Narrow IEP/504/physician exceptions only.</li>
+            <li><strong>Communication:</strong> No private staff-student social media DMs or required social media (KS HB 2299 Sec. 3).</li>
+            <li><strong>Privacy &amp; tools:</strong> Check <strong>{{APPROVED_TOOLS_URL}}</strong>. Zero student PII in unapproved AI tools.</li>
+            <li><strong>Screens down (6-12):</strong> Lids down during direct instruction, discussions, and offline work.</li>
+          </ul>
+        </section>
+
+        <section class="panel panel--rose" style="padding:8px 10px">
+          <h2 class="panel-head" style="margin-bottom:4px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg><span>If Something Goes Wrong</span></h2>
+          <ul class="list" style="font-size:9.1pt;gap:3px">
+            <li><strong>Accidental PII exposure:</strong> Stop immediately and email <strong>{{PRIVACY_CONTACT_EMAIL}}</strong>.</li>
+            <li><strong>Suspected AI misuse:</strong> Check draft history and talk with the student first. Never rely on standalone AI detector scores.</li>
+            <li><strong>New tool or block request:</strong> Submit to <strong>{{PRIVACY_CONTACT_EMAIL}}</strong> or <strong>{{REPORTING_CHANNEL}}</strong>.</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="card-footer">
+      <div>Adapted from District Technology Guidelines Kit, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</div>
+      <div>Support: {{CONTACT_EMAIL}} | Privacy: {{PRIVACY_CONTACT_EMAIL}} | Policy: {{BOARD_POLICY_NUMBER}}</div>
+    </footer>
+  </div>
+</body>
+</html>

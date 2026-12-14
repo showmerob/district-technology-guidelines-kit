@@ -1,0 +1,21 @@
+# Changelog
+
+All notable changes to the District Technology Guidelines Kit are documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [0.1.0] - 2026-12-13
+
+### Added
+- Initial release of the open-source, district-neutral District Technology Guidelines Kit.
+- Single-source grade-band configuration (`data/levels.json`) with five K-12 default levels (`kindergarten`, `grades-1-2`, `grades-3-5`, `grades-6-8`, `grades-9-12`) paired with sourced crosswalk, staff-table, family-guide, account/filter ladder, student AI card, and skills-grid data (`data/crosswalk.json`) driving `tools/build-site.mjs`.
+- Nine named technology domains with separate staff guidelines (`docs/staff-guidelines.md`, including per-level two-column staff tables, high-quality classroom examples, account and filter ladder, and educator/student AI rules) and leveled student guidelines (`docs/student-guidelines.md`).
+- Rhythms-and-proportions daily use and screen-time guide (`docs/screen-time-by-grade-band.md`) with "purpose before minutes", the 5-question quality test, active/transitional/passive three-column frame, Common Sense four kinds of screen time, a Mermaid lesson decision flow, and sourced grade-band crosswalk cells.
+- Required K-12 digital citizenship and technology skills grid (`docs/scope-and-sequence.md`) using `I` / `D` / `M` progression across four pillars (Be Safe, Be Responsible, Be Kind, Be Balanced) plus Technology Fundamentals and AI Literacy, mapped to ISTE Students indicators, approximate ISTE age bands (`assets/iste-age-bands.svg`), and Common Sense Digital Literacy & Well-Being topic areas.
+- Kansas state spotlight (`docs/kansas-requirements.md`) covering Kansas State Board Directive No. 2026-1, 2026 HB 2299, Blue Ribbon Task Force guidance, and a compliance checklist (replaceable for other states).
+- Standards crosswalk (`docs/standards-crosswalk.md`) aligning CoSN, ISTE, APA (2023 social media and 2025 AI advisories), Common Sense Media, AAP, and Kansas across all nine domains.
+- Family FAQ (`docs/family-faq.md`) plus five generated per-level Family One-Pagers (`docs/family-guide-<level>.md` and printable HTML/PDF/PNG).
+- Four leveled Student AI Cards (K-2, 3-5, 6-8, 9-12) plus the Student AI-Use Statement Card (`docs/student-ai-cards.md` and printable HTML/PDF/PNG).
+- Per-level Quick-Reference Cards (`docs/quick-reference-<level>.md` and printable HTML/PDF/PNG) plus the Staff Quick-Reference Card (`docs/quick-reference-staff.md` and printables).
+- School board policy template (`docs/board-policy-template.md`), board memo template (`docs/board-memo-template.md`), implementation roadmap (`docs/implementation-roadmap.md`), and full sources directory (`docs/sources.md`).
+- Accessible SVG graphics (`assets/roadmap.svg`, `assets/domains.svg`, `assets/iste-age-bands.svg`, `assets/kit-icon.svg`), hand-maintained landing page (`index.html`), and error page (`404.html`).

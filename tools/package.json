@@ -1,0 +1,11 @@
+{
+  "name": "district-tech-kit-site-tools",
+  "private": true,
+  "description": "Static site generator and verification tools for the District Technology Guidelines Kit.",
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "marked": "^12.0.2",
+    "mermaid": "^11.17.2"
+  }
+}

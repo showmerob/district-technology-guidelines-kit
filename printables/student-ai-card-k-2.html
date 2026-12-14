@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kindergarten to Grade 2: Computers Follow Instructions | District Technology Guidelines Kit</title>
+  <style>
+    :root { --accent: #0E7490; --accent-bg: #ECFEFF; --accent-border: #A5F3FC; }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    @page { size: letter portrait; margin: 0.35in; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.28;
+      color: #0F172A;
+      background: #E2E8F0;
+    }
+    @media screen {
+      body { min-height: 100vh; display: flex; justify-content: center; align-items: flex-start; padding: 20px 14px; }
+      .page { width: 8.5in; min-height: 11in; background: #FFFFFF; padding: 0.35in; display: flex; flex-direction: column; box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16); border-radius: 6px; }
+    }
+    @media print {
+      body { background: #FFFFFF; }
+      .page { width: 100%; min-height: 10.25in; padding: 0; display: flex; flex-direction: column; }
+    }
+    .card-header {
+      background: var(--accent, #0F766E);
+      color: #FFFFFF;
+      border-radius: 10px 10px 0 0;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .badge {
+      display: inline-block;
+      background: #FFFFFF;
+      color: var(--accent, #0F766E);
+      font-size: 8.2pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+    }
+    h1 { font-size: 18pt; font-weight: 800; line-height: 1.12; color: #FFFFFF; }
+    .meta { font-size: 8.5pt; color: rgba(255,255,255,0.9); margin-top: 3px; }
+    .tagline-box {
+      background: rgba(15, 23, 42, 0.22);
+      border: 1.5px solid rgba(255,255,255,0.35);
+      border-radius: 8px;
+      padding: 7px 10px;
+      width: 2.5in;
+      flex-shrink: 0;
+      font-size: 9pt;
+      line-height: 1.25;
+      color: #FFFFFF;
+    }
+    .stripe { height: 5px; background: var(--accent-border, #99F6E4); margin-bottom: 11px; border-radius: 0 0 4px 4px; }
+    main { flex: 1; display: flex; flex-direction: column; gap: 10px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .panel {
+      border: 1.5px solid #CBD5E1;
+      border-top: 4px solid var(--panel-accent, var(--accent, #0F766E));
+      border-radius: 8px;
+      padding: 10px 12px;
+      background: #FFFFFF;
+    }
+    .panel--tint { background: var(--accent-bg, #F0FDFA); border-color: var(--accent-border, #99F6E4); }
+    .panel--rose { background: #FFF1F2; border-color: #FECDD3; --panel-accent: #BE123C; }
+    .panel--green { background: #F0FDF4; border-color: #BBF7D0; --panel-accent: #166534; }
+    .panel--amber { background: #FFFBEB; border-color: #FDE68A; --panel-accent: #B45309; }
+    .panel-head {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 10.5pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--panel-accent, var(--accent, #0F766E));
+      margin-bottom: 6px;
+    }
+    .panel-head svg { width: 18px; height: 18px; flex-shrink: 0; }
+    ul.list, ol.list { padding-left: 16px; display: flex; flex-direction: column; gap: 5px; font-size: 10.2pt; }
+    .big-quote {
+      font-size: 12pt;
+      font-weight: 700;
+      color: #0F172A;
+      line-height: 1.3;
+    }
+    .strip {
+      border-radius: 8px;
+      padding: 9px 12px;
+      border: 1.5px solid #CBD5E1;
+      background: #F8FAFC;
+      font-size: 9.8pt;
+      line-height: 1.28;
+    }
+    .strip strong { color: #0F172A; }
+    .pillars-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+    .pillar-chip {
+      border-radius: 6px;
+      padding: 6px 8px;
+      text-align: center;
+      font-size: 9pt;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+    .card-footer {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1.5px solid #CBD5E1;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 8.2pt;
+      color: #475569;
+    }
+    .card-footer a { color: #0F766E; font-weight: 700; }
+
+    body { font-size: 12pt; line-height: 1.38; }
+    h1 { font-size: 21pt; }
+    .ai-prompt-card {
+      border: 2px solid var(--accent-border);
+      border-left: 8px solid var(--accent);
+      border-radius: 10px;
+      padding: 15px 18px;
+      background: #FFFFFF;
+    }
+    .ai-prompt-label {
+      font-size: 10pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 5px;
+    }
+    .ai-prompt-text {
+      font-size: 13pt;
+      font-weight: 600;
+      color: #0F172A;
+      line-height: 1.35;
+    }
+    .print-tip {
+      background: var(--accent-bg);
+      border: 1.5px dashed var(--accent);
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 9.8pt;
+      color: #334155;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="card-header">
+      <div>
+        <span class="badge">K-2 Student AI Card</span>
+        <h1>Kindergarten to Grade 2: Computers Follow Instructions</h1>
+        <div class="meta">{{DISTRICT_SHORT_NAME}} | Kindergarten to Grade 2 | {{SCHOOL_YEAR}}</div>
+      </div>
+      <div class="tagline-box"><strong>Classroom Poster / Desk Card</strong><br>Print full-page for walls or 2-up (half size) for desks.</div>
+    </header>
+    <div class="stripe" aria-hidden="true"></div>
+
+    <main style="gap:14px">
+      <div class="ai-prompt-card">
+        <div class="ai-prompt-label">1. Why This Matters</div>
+        <div class="ai-prompt-text">Your brain is growing fast. We learn best by talking, drawing, reading, building, and trying ideas ourselves.</div>
+      </div>
+
+      <div class="ai-prompt-card" style="background:var(--accent-bg)">
+        <div class="ai-prompt-label">2. Ask or Tool Rule</div>
+        <div class="ai-prompt-text">We do not use AI tools in K to 2. Ask your teacher how computers follow instructions that people write.</div>
+      </div>
+
+      <div class="ai-prompt-card">
+        <div class="ai-prompt-label">3. Check and Accountability</div>
+        <div class="ai-prompt-text">If something new pops up on a shared screen, stop and call your teacher right away.</div>
+      </div>
+
+      <div class="ai-prompt-card" style="border-left-color:#166534;background:#F0FDF4;border-color:#BBF7D0">
+        <div class="ai-prompt-label" style="color:#166534">4. What Stays Mine</div>
+        <div class="ai-prompt-text">Every story, picture, answer, and idea in our classroom comes from our own minds and our classmates.</div>
+      </div>
+
+      <div class="print-tip">
+        <strong>Healthy AI Boundaries (APA 2025):</strong> AI is software, never a human friend or health advisor. Protect your personal data and never create or share non-consensual images or voices of classmates. Approved tools list: <strong>{{APPROVED_TOOLS_URL}}</strong>.
+      </div>
+    </main>
+
+    <footer class="card-footer">
+      <div>Adapted from District Technology Guidelines Kit, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</div>
+      <div>Questions: {{CONTACT_EMAIL}} | Report concerns: {{REPORTING_CHANNEL}}</div>
+    </footer>
+  </div>
+</body>
+</html>

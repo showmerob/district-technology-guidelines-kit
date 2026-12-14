@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>District Technology Guidelines Kit</title>
+  <meta name="description" content="Open, district-neutral K-12 technology guidelines kit: leveled grade-band guidance on rhythms and screen balance, devices, digital citizenship, and AI, aligned to CoSN, ISTE, APA, Common Sense Media, and AAP.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="District Technology Guidelines Kit">
+  <meta property="og:description" content="Purpose before minutes. District-neutral K-12 guidelines, five leveled grade bands, staff tables, family one-pagers, student AI cards, K-12 skills grid, and school board policy templates.">
+  <link rel="icon" href="assets/kit-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="home-page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-brand" href="index.html">
+        <img class="site-brand-icon" src="assets/kit-icon.svg" alt="District Technology Guidelines Kit emblem" width="34" height="34">
+        <span>District Technology Guidelines Kit</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a class="header-link" href="README.html">About</a>
+        <a class="header-link" href="docs/index.html">Guidelines</a>
+        <a class="header-link" href="docs/screen-time-by-grade-band.html">Grade-Band Crosswalk</a>
+        <a class="header-link" href="CUSTOMIZE.html">Customize</a>
+        <a class="header-link header-link-primary" href="docs/implementation-roadmap.html">Start here</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="home-main">
+    <section class="hero" aria-labelledby="hero-title">
+      <span class="hero-eyebrow">Open-Source K-12 District Resource</span>
+      <h1 id="hero-title">District Technology Guidelines Kit</h1>
+      <p class="hero-promise">
+        Purpose before minutes. Build locally led K-12 technology guidelines grounded in developmental rhythms, nine clear domains, separate staff and student guides, per-level family one-pagers, and verified national standards.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="docs/screen-time-by-grade-band.html">Explore Grade-Band Crosswalk</a>
+        <a class="btn btn-secondary" href="docs/index.html">Guidelines Hub</a>
+        <a class="btn btn-secondary" href="docs/kansas-requirements.html">Kansas Spotlight</a>
+        <a class="btn btn-secondary" href="CUSTOMIZE.html">Swap in Your Levels</a>
+      </div>
+    </section>
+
+    <section class="home-section" aria-labelledby="levels-heading">
+      <h2 id="levels-heading" class="section-heading">Five Single-Source K-12 Grade Bands</h2>
+      <p class="section-intro">
+        Every crosswalk table, staff guideline table, skills-grid column, quick-reference card, and family one-pager is generated from one configuration file (<code>data/levels.json</code>). Rename or re-band levels once and rebuild the entire kit.
+      </p>
+
+      <div class="level-cards-grid">
+        <article class="level-card" style="--lvl-color:#0E7490;--lvl-bg:#ECFEFF;--lvl-border:#A5F3FC">
+          <span class="level-card-meta">Kindergarten | Ages 5 to 6</span>
+          <h3>Kindergarten: Minimal technology</h3>
+          <p>No assigned student devices. Short, teacher-directed whole-group shared display; play, books, and conversation come first.</p>
+          <div class="level-card-links">
+            <a href="docs/quick-reference-kindergarten.html">Quick reference</a>
+            <a href="docs/family-guide-kindergarten.html">Family one-pager</a>
+          </div>
+        </article>
+
+        <article class="level-card" style="--lvl-color:#166534;--lvl-bg:#F0FDF4;--lvl-border:#BBF7D0">
+          <span class="level-card-meta">Grades 1 to 2 | Ages 6 to 8</span>
+          <h3>Grades 1-2: Building foundations</h3>
+          <p>Shared classroom tablets in short, teacher-circulated rotations while most of the day stays hands-on and teacher-led.</p>
+          <div class="level-card-links">
+            <a href="docs/quick-reference-grades-1-2.html">Quick reference</a>
+            <a href="docs/family-guide-grades-1-2.html">Family one-pager</a>
+          </div>
+        </article>
+
+        <article class="level-card" style="--lvl-color:#1D4ED8;--lvl-bg:#EFF6FF;--lvl-border:#BFDBFE">
+          <span class="level-card-meta">Grades 3 to 5 | Ages 8 to 11</span>
+          <h3>Grades 3-5: Expanding skills</h3>
+          <p>Shared classroom devices for active creation and research with built-in screen breaks and teacher-led AI literacy (try first, compare).</p>
+          <div class="level-card-links">
+            <a href="docs/quick-reference-grades-3-5.html">Quick reference</a>
+            <a href="docs/family-guide-grades-3-5.html">Family one-pager</a>
+          </div>
+        </article>
+
+        <article class="level-card" style="--lvl-color:#92400E;--lvl-bg:#FFFBEB;--lvl-border:#FDE68A">
+          <span class="level-card-meta">Grades 6 to 8 | Ages 11 to 14</span>
+          <h3>Grades 6-8: Developing independence</h3>
+          <p>Individual school-day laptops stored at school overnight, daily non-tech time, screens-down cues, and supervised approved AI.</p>
+          <div class="level-card-links">
+            <a href="docs/quick-reference-grades-6-8.html">Quick reference</a>
+            <a href="docs/family-guide-grades-6-8.html">Family one-pager</a>
+          </div>
+        </article>
+
+        <article class="level-card" style="--lvl-color:#6D28D9;--lvl-bg:#F5F3FF;--lvl-border:#DDD6FE">
+          <span class="level-card-meta">Grades 9 to 12 | Ages 14 to 18</span>
+          <h3>Grades 9-12: Future-ready application</h3>
+          <p>Individual take-home laptops balanced across the week with seminars and labs, plus Assignment AI Use Levels 0 to 3 and AI-use statements.</p>
+          <div class="level-card-links">
+            <a href="docs/quick-reference-grades-9-12.html">Quick reference</a>
+            <a href="docs/family-guide-grades-9-12.html">Family one-pager</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="home-section" aria-labelledby="roadmap-heading">
+      <h2 id="roadmap-heading" class="section-heading">Six-Phase District Implementation Roadmap</h2>
+      <p class="section-intro">
+        Move systematically from community listening and local drafting through school board adoption, state filing, family acknowledgment, and annual review.
+      </p>
+
+      <figure class="visual-card">
+        <img
+          src="assets/roadmap.svg"
+          alt="Six-phase district implementation roadmap showing Design and adopt (Phase 1 Engage community, Phase 2 Draft policy and plan, Phase 3 Board adoption) and Publish, engage, and sustain (Phase 4 Post and submit by July 1, 2027, Phase 5 Family acknowledgment by 2028-2029, Phase 6 Annual review), supported by Standards anchor and Single-source levels foundation bars."
+        >
+        <figcaption>
+          Phases 1 to 3 build community alignment and board adoption. Phases 4 to 6 launch public resources, family acknowledgment before device issuance, and annual review.
+        </figcaption>
+      </figure>
+
+      <ol class="steps-grid">
+        <li class="step-card">
+          <span class="step-num" aria-hidden="true">1</span>
+          <h3><a href="docs/implementation-roadmap.html#phase-1-engage-community">1. Engage community</a></h3>
+          <p>Consult families, caregivers, teachers, students, and specialists on local priorities, grade bands, and personal device routines.</p>
+          <div class="step-card-links">
+            <a href="docs/implementation-roadmap.html">Roadmap guide</a>
+          </div>
+        </li>
+
+        <li class="step-card">
+          <span class="step-num" aria-hidden="true">2</span>
+          <h3><a href="docs/index.html">2. Draft policy and plan</a></h3>
+          <p>Configure grade bands in <code>data/levels.json</code> and adapt staff tables, student guides, skills grid, and printable cards.</p>
+          <div class="step-card-links">
+            <a href="docs/staff-guidelines.html">Staff guide</a>
+            <a href="docs/student-guidelines.html">Student guide</a>
+            <a href="docs/scope-and-sequence.html">Skills grid</a>
+          </div>
+        </li>
+
+        <li class="step-card">
+          <span class="step-num" aria-hidden="true">3</span>
+          <h3><a href="docs/board-policy-template.html">3. Board adoption</a></h3>
+          <p>Complete legal counsel review and present the model board policy template and presentation memo for board approval.</p>
+          <div class="step-card-links">
+            <a href="docs/board-policy-template.html">Policy template</a>
+            <a href="docs/board-memo-template.html">Board memo</a>
+          </div>
+        </li>
+
+        <li class="step-card step-card--adoption">
+          <span class="step-num" aria-hidden="true">4</span>
+          <h3><a href="docs/kansas-requirements.html">4. Post and submit</a></h3>
+          <p>Publish adopted policy and plan on the district website and submit to your state agency (in Kansas, by July 1, 2027).</p>
+          <div class="step-card-links">
+            <a href="docs/kansas-requirements.html">Kansas checklist</a>
+          </div>
+        </li>
+
+        <li class="step-card step-card--adoption">
+          <span class="step-num" aria-hidden="true">5</span>
+          <h3><a href="docs/family-faq.html">5. Family acknowledgment</a></h3>
+          <p>Share per-level family one-pagers and collect parent acknowledgment before issuing school devices (by 2028-2029 in Kansas).</p>
+          <div class="step-card-links">
+            <a href="docs/family-faq.html">Family FAQ</a>
+            <a href="docs/family-guide-grades-6-8.html">Sample one-pager</a>
+          </div>
+        </li>
+
+        <li class="step-card step-card--adoption">
+          <span class="step-num" aria-hidden="true">6</span>
+          <h3><a href="CUSTOMIZE.html">6. Annual review</a></h3>
+          <p>Revisit policy and plan each year with stakeholders, communicate substantive updates, and track state reauthorization dates.</p>
+          <div class="step-card-links">
+            <a href="CUSTOMIZE.html">Customization guide</a>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="home-section" aria-labelledby="domains-heading">
+      <h2 id="domains-heading" class="section-heading">Nine Named Technology Domains</h2>
+      <p class="section-intro">
+        Clear domain separation keeps expectations easy to navigate across staff handbooks, student guides, family resources, and school board policy.
+      </p>
+
+      <figure class="visual-card">
+        <img
+          src="assets/domains.svg"
+          alt="Nine named technology domains in a three-by-three grid: 01 Purpose and Intentional Use, 02 Device Access and Take-Home, 03 Daily Use and Balance, 04 Personal Devices, 05 Digital Citizenship and Well-Being, 06 Accounts, Communication and Social Media, 07 Artificial Intelligence, 08 Privacy, Security and Filtering, and 09 Expectations and Violations."
+        >
+        <figcaption>
+          Domains 2, 3, 5, 7, 8, and 9 map directly to Kansas Directive No. 2026-1 plan elements, while Domains 4 and 6 align with Kansas 2026 HB 2299.
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="home-section" aria-labelledby="tracks-heading">
+      <h2 id="tracks-heading" class="section-heading">Standards, State Alignment, and Classroom Tools</h2>
+      <div class="tracks-grid">
+        <article class="track-card">
+          <span class="track-badge">State Spotlight (Replaceable)</span>
+          <h3>Kansas Requirements &amp; Checklist</h3>
+          <p>
+            Separates Kansas State Board Directive No. 2026-1 (July 1, 2027 plan submission; 2028-2029 parent acknowledgment; no minute caps), 2026 HB 2299 (bell-to-bell personal devices and employee social media), and Blue Ribbon Task Force guidance.
+          </p>
+          <ul class="track-links">
+            <li><a href="docs/kansas-requirements.html">Read Kansas spotlight</a></li>
+            <li><a href="docs/board-policy-template.html">Board policy template</a></li>
+          </ul>
+        </article>
+
+        <article class="track-card track-card--standards">
+          <span class="track-badge">National Research Anchor</span>
+          <h3>CoSN, ISTE, APA, Common Sense &amp; AAP</h3>
+          <p>
+            Maps all nine domains across CoSN's three anchors and "purpose before minutes", ISTE Students age bands, APA social media (2023) and AI (2025) advisories, Common Sense Digital Literacy &amp; Well-Being, and AAP Family Media Plan.
+          </p>
+          <ul class="track-links">
+            <li><a href="docs/standards-crosswalk.html">Standards crosswalk</a></li>
+            <li><a href="docs/scope-and-sequence.html">K-12 skills grid</a></li>
+            <li><a href="docs/sources.html">All verified sources</a></li>
+          </ul>
+        </article>
+
+        <article class="track-card track-card--guidelines">
+          <span class="track-badge">Classroom Ready</span>
+          <h3>Staff Tables &amp; Student AI Cards</h3>
+          <p>
+            Includes two-column staff tables per level (with screens-down norms for Grades 6 to 12), high-quality examples, an account and filter ladder, four leveled Student AI Cards, and the Student AI-Use Statement Card.
+          </p>
+          <ul class="track-links">
+            <li><a href="docs/staff-guidelines.html">Staff guidelines</a></li>
+            <li><a href="docs/student-guidelines.html">Student guidelines</a></li>
+            <li><a href="docs/student-ai-cards.html">Student AI cards</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="home-section" aria-labelledby="printables-heading">
+      <h2 id="printables-heading" class="section-heading">Print-Ready Cards and One-Pagers</h2>
+      <p class="section-intro">
+        Every printable is generated from the same data source in HTML, US Letter PDF, and PNG formats for classroom walls, desk cards, staff binders, and family packets.
+      </p>
+
+      <div class="printables-grid">
+        <article class="printable-item" style="--lvl-color:#0F172A">
+          <h3>Staff Quick Reference Card</h3>
+          <p>Five-question quality test, active/transitional/passive frame, five grade-band rhythms, Assignment AI Levels 0 to 3, and incident steps.</p>
+          <div class="printable-links">
+            <a class="chip-link" href="printables/quick-reference-staff.html">HTML</a>
+            <a class="chip-link" href="printables/quick-reference-staff.pdf">PDF</a>
+            <a class="chip-link" href="docs/quick-reference-staff.html">Web</a>
+          </div>
+        </article>
+
+        <article class="printable-item" style="--lvl-color:#92400E">
+          <h3>Grade-Band Quick-Reference Cards (5)</h3>
+          <p>Color-coded one-page cards for Kindergarten, Grades 1-2, Grades 3-5, Grades 6-8, and Grades 9-12.</p>
+          <div class="printable-links">
+            <a class="chip-link" href="printables/quick-reference-kindergarten.html">K</a>
+            <a class="chip-link" href="printables/quick-reference-grades-1-2.html">1-2</a>
+            <a class="chip-link" href="printables/quick-reference-grades-3-5.html">3-5</a>
+            <a class="chip-link" href="printables/quick-reference-grades-6-8.html">6-8</a>
+            <a class="chip-link" href="printables/quick-reference-grades-9-12.html">9-12</a>
+          </div>
+        </article>
+
+        <article class="printable-item" style="--lvl-color:#166534">
+          <h3>Per-Level Family One-Pagers (5)</h3>
+          <p>Device in one sentence, what families should and should not see, one dinner-table question, home tips, and partnership line.</p>
+          <div class="printable-links">
+            <a class="chip-link" href="printables/family-guide-kindergarten.html">K</a>
+            <a class="chip-link" href="printables/family-guide-grades-1-2.html">1-2</a>
+            <a class="chip-link" href="printables/family-guide-grades-3-5.html">3-5</a>
+            <a class="chip-link" href="printables/family-guide-grades-6-8.html">6-8</a>
+            <a class="chip-link" href="printables/family-guide-grades-9-12.html">9-12</a>
+          </div>
+        </article>
+
+        <article class="printable-item" style="--lvl-color:#6D28D9">
+          <h3>Student AI Cards &amp; Statement Card (5)</h3>
+          <p>Four poster/desk cards (K-2, 3-5, 6-8, 9-12) plus the writable Student AI-Use Statement Card.</p>
+          <div class="printable-links">
+            <a class="chip-link" href="docs/student-ai-cards.html">Overview</a>
+            <a class="chip-link" href="printables/student-ai-card-middle.html">6-8 Card</a>
+            <a class="chip-link" href="printables/student-ai-card-high.html">9-12 Card</a>
+            <a class="chip-link" href="printables/student-ai-statement-card.html">Statement Card</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="home-section" aria-labelledby="credits-heading">
+      <h2 id="credits-heading" class="section-heading">Verified Sources and Independence</h2>
+      <div class="credits-card">
+        <p>
+          Every statutory reference, health advisory, and standards citation in this kit is linked to its verified public publisher in <a href="docs/sources.html">Sources and Attribution</a>. Local operational defaults are labeled <strong>Kit default (set locally)</strong>.
+        </p>
+        <p class="independence-note">
+          <strong>Independence notice:</strong> This kit is an independent open-source resource (MIT license for code, CC BY 4.0 for written content). It is not affiliated with, sponsored by, or endorsed by CoSN, ISTE+ASCD, APA, Common Sense Media, AAP, or the Kansas State Department of Education.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Content: CC BY 4.0. Code: MIT.</p>
+      <div class="footer-links">
+        <a href="LICENSE">Code License (MIT)</a>
+        <a href="LICENSE-CONTENT.html">Content License (CC BY 4.0)</a>
+        <a href="CONTRIBUTING.html">Contributing</a>
+        <a href="CHANGELOG.html">Changelog</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

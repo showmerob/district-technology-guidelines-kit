@@ -1,0 +1,119 @@
+# District Technology Guidelines Kit
+
+An open-source, district-neutral K-12 technology guidelines kit built for real schools. It brings together five leveled K-12 grade bands framed around rhythms and proportions rather than stopwatch minute caps, separate staff and student guidelines across nine named technology domains, a skills-grid K-12 scope and sequence, printable quick-reference cards, per-level family one-pagers, student AI intention cards, a standards crosswalk, and school board policy templates.
+
+This kit is a sibling to the District AI Guidelines Starter Kit, expanding the focus to all instructional and student technology while keeping expectations clear, purposeful, and locally adaptable.
+
+## How to Use This Kit
+
+<img src="assets/roadmap.svg" alt="Six-phase implementation roadmap for the District Technology Guidelines Kit. Row 1, Design and adopt (Phases 1 to 3), connects Phase 1 Engage community (consult families, caregivers, teachers, students, and stakeholders on local priorities, grade bands, and existing personal device rules), Phase 2 Draft policy and plan (set grade-band levels in data/levels.json and adapt staff and student guides, screen-time crosswalk, scope and sequence, and printable cards), and Phase 3 Board adoption (legal and community review, board memo, and local board vote). Row 2, Publish, engage, and sustain (Phases 4 to 6), connects Phase 4 Post and submit by July 1, 2027 (publish on district website, submit plan to KSDE or state agency, launch rollout), Phase 5 Family acknowledgment by 2028-2029 (share plan with families and collect parent acknowledgment before issuing devices with concern and opt-out procedures), and Phase 6 Annual review (review yearly, communicate substantive updates, and track the July 1, 2030 Kansas sunset check). Two supporting foundation bars sit underneath: Standards anchor (CoSN, ISTE, APA, Common Sense Media, and AAP) and Single-source levels (data/levels.json and data/crosswalk.json).">
+
+Follow six practical phases, adapting dates to match your state and district calendar:
+
+1. **Engage community ([docs/implementation-roadmap.md](docs/implementation-roadmap.md)):** Gather input from families, caregivers, teachers, students, and community partners on what purposeful technology looks like in each grade band. Confirm existing personal device rules (for Kansas districts, 2026 HB 2299 certification was due September 1, 2026).
+2. **Draft policy and plan ([docs/index.md](docs/index.md)):** Customize your grade-band levels once in `data/levels.json` and `data/crosswalk.json`, then adapt [Staff Guidelines](docs/staff-guidelines.md), [Student Guidelines](docs/student-guidelines.md), [Daily Use and Screen-Time Crosswalk](docs/screen-time-by-grade-band.md), and the [K-12 Scope and Sequence](docs/scope-and-sequence.md).
+3. **Board adoption ([docs/board-policy-template.md](docs/board-policy-template.md)):** Complete legal counsel and stakeholder review, then bring the [Board Policy Template](docs/board-policy-template.md) and [Board Memo Template](docs/board-memo-template.md) to your governing board.
+4. **Post and submit ([docs/kansas-requirements.md](docs/kansas-requirements.md)):** Publish your adopted policy and plan on the district website and submit the plan to your state education agency (in Kansas, due to KSDE no later than **July 1, 2027** under Board Directive No. 2026-1).
+5. **Family acknowledgment ([docs/family-faq.md](docs/family-faq.md)):** Give parents and caregivers access to the plan and per-level family one-pagers, and collect parent/guardian acknowledgment before issuing school devices, alongside clear concern and opt-out procedures (required in Kansas no later than the **2028-2029** school year).
+6. **Annual review ([CUSTOMIZE.md](CUSTOMIZE.md)):** Review the policy and plan every year, communicate substantive revisions to families, students, and staff, and submit updates as required.
+
+<details>
+<summary>Text-friendly version of the roadmap</summary>
+
+```mermaid
+flowchart LR
+    subgraph D["Design and adopt"]
+        P1["1. Engage community<br/>Families, staff, students"]
+        P2["2. Draft policy and plan<br/>Levels, 9 domains, cards"]
+        P3["3. Board adoption<br/>Legal review and vote"]
+        P1 --> P2 --> P3
+    end
+
+    subgraph S["Publish, engage, and sustain"]
+        P4["4. Post and submit<br/>By July 1, 2027 (KS)"]
+        P5["5. Family acknowledgment<br/>By 2028-2029 (KS)"]
+        P6["6. Annual review<br/>Yearly check and updates"]
+        P4 --> P5 --> P6
+    end
+
+    P3 --> P4
+    P6 -.-> P1
+
+    classDef design fill:#0F766E,stroke:#115E59,color:#FFFFFF
+    classDef sustain fill:#1D4ED8,stroke:#1E3A8A,color:#FFFFFF
+    class P1,P2,P3 design
+    class P4,P5,P6 sustain
+```
+
+*Diagram description: A horizontal six-step flowchart grouped into two stages. Design and adopt links Phase 1 Engage community to Phase 2 Draft policy and plan and Phase 3 Board adoption. Publish, engage, and sustain links Phase 4 Post and submit (by July 1, 2027 in Kansas) to Phase 5 Family acknowledgment (by 2028-2029 in Kansas) and Phase 6 Annual review, with a dashed feedback line returning from Annual review to Engage community.*
+
+</details>
+
+## What Is Inside
+
+### Single-Source Grade-Band Levels
+
+All grade-band levels live in one configuration file (`data/levels.json`) paired with sourced crosswalk content (`data/crosswalk.json`). The five default K-12 levels are:
+
+1. **Kindergarten (`kindergarten`):** Minimal technology
+2. **Grades 1-2 (`grades-1-2`):** Building foundations
+3. **Grades 3-5 (`grades-3-5`):** Expanding skills
+4. **Grades 6-8 (`grades-6-8`):** Developing independence
+5. **Grades 9-12 (`grades-9-12`):** Future-ready application
+
+If your district uses different grade bands (such as K to 4, 5 to 6, 7 to 8, 9 to 12), edit `data/levels.json` and `data/crosswalk.json` and run `node tools/build-site.mjs` to regenerate crosswalk tables, per-level staff tables, account and filter ladders, skills grids, student sections, per-level quick-reference cards, and per-level family one-pagers automatically. See [CUSTOMIZE.md](CUSTOMIZE.md) for step-by-step instructions.
+
+### Core Documents
+
+| File | What it provides |
+| :--- | :--- |
+| [docs/index.md](docs/index.md) | Guidelines hub introducing the nine named technology domains, five grade-band levels, and document map. |
+| [docs/screen-time-by-grade-band.md](docs/screen-time-by-grade-band.md) | Sourced grade-band crosswalk framed around rhythms and proportions (not minute caps), "purpose before minutes", the 5-question quality test, active/transitional/passive frame, four kinds of screen time, and a Mermaid lesson decision flow. |
+| [docs/staff-guidelines.md](docs/staff-guidelines.md) | Complete staff expectations across all nine domains, per-level two-column staff tables, high-quality classroom examples, account and filter ladder, educator AI rules, and high school Assignment AI Use Levels 0 to 3. |
+| [docs/student-guidelines.md](docs/student-guidelines.md) | Student-friendly expectations built on the four digital citizenship pillars (Be Safe, Be Responsible, Be Kind, Be Balanced) with a tailored section for every grade band. |
+| [docs/student-ai-cards.md](docs/student-ai-cards.md) | Four leveled student AI cards (K-2, 3-5, 6-8, 9-12) plus the Student AI-Use Statement card, formatted for classroom posters or half-size desk cards. |
+| [docs/scope-and-sequence.md](docs/scope-and-sequence.md) | Required K-12 digital citizenship and technology skills grid (`I` / `D` / `M`) mapped to ISTE Students indicators, ISTE age bands, and Common Sense Digital Literacy & Well-Being topic areas. |
+| [docs/kansas-requirements.md](docs/kansas-requirements.md) | State spotlight explaining Kansas State Board Directive 2026-1, 2026 HB 2299, Blue Ribbon Task Force guidance, and a compliance checklist (replaceable for other states). |
+| [docs/standards-crosswalk.md](docs/standards-crosswalk.md) | Alignment matrix mapping all nine domains across CoSN, ISTE, APA (2023 and 2025), Common Sense Media, AAP, and Kansas. |
+| [docs/family-faq.md](docs/family-faq.md) | Plain-language answers for parents and caregivers, plus links to all five per-level family one-pagers. |
+| [docs/board-policy-template.md](docs/board-policy-template.md) | Model school board policy template ready for local adaptation and legal review. |
+| [docs/board-memo-template.md](docs/board-memo-template.md) | Ready-to-edit superintendent or staff memo presenting the policy and plan to the board. |
+| [docs/implementation-roadmap.md](docs/implementation-roadmap.md) | Phase-by-phase rollout guide from community engagement through annual review. |
+| [docs/sources.md](docs/sources.md) | Complete directory of every verified source, publisher, date, usage note, and license note. |
+
+### Print-Ready Cards and One-Pagers
+
+Every printable resource has a web Markdown/HTML page in `docs/` and a color-coded, print-ready layout in `printables/` (HTML, PDF, and PNG):
+
+| Audience or Level | Quick-Reference Page | Quick-Reference Printable | Family One-Pager | Family Printable |
+| :--- | :--- | :--- | :--- | :--- |
+| Kindergarten | [Web](docs/quick-reference-kindergarten.md) | [HTML](printables/quick-reference-kindergarten.html) / [PDF](printables/quick-reference-kindergarten.pdf) | [Web](docs/family-guide-kindergarten.md) | [HTML](printables/family-guide-kindergarten.html) / [PDF](printables/family-guide-kindergarten.pdf) |
+| Grades 1-2 | [Web](docs/quick-reference-grades-1-2.md) | [HTML](printables/quick-reference-grades-1-2.html) / [PDF](printables/quick-reference-grades-1-2.pdf) | [Web](docs/family-guide-grades-1-2.md) | [HTML](printables/family-guide-grades-1-2.html) / [PDF](printables/family-guide-grades-1-2.pdf) |
+| Grades 3-5 | [Web](docs/quick-reference-grades-3-5.md) | [HTML](printables/quick-reference-grades-3-5.html) / [PDF](printables/quick-reference-grades-3-5.pdf) | [Web](docs/family-guide-grades-3-5.md) | [HTML](printables/family-guide-grades-3-5.html) / [PDF](printables/family-guide-grades-3-5.pdf) |
+| Grades 6-8 | [Web](docs/quick-reference-grades-6-8.md) | [HTML](printables/quick-reference-grades-6-8.html) / [PDF](printables/quick-reference-grades-6-8.pdf) | [Web](docs/family-guide-grades-6-8.md) | [HTML](printables/family-guide-grades-6-8.html) / [PDF](printables/family-guide-grades-6-8.pdf) |
+| Grades 9-12 | [Web](docs/quick-reference-grades-9-12.md) | [HTML](printables/quick-reference-grades-9-12.html) / [PDF](printables/quick-reference-grades-9-12.pdf) | [Web](docs/family-guide-grades-9-12.md) | [HTML](printables/family-guide-grades-9-12.html) / [PDF](printables/family-guide-grades-9-12.pdf) |
+| Staff (All Grades) | [Web](docs/quick-reference-staff.md) | [HTML](printables/quick-reference-staff.html) / [PDF](printables/quick-reference-staff.pdf) | See [Family FAQ](docs/family-faq.md) | Per-level guides above |
+
+Plus five print-ready **Student AI Cards** (see [docs/student-ai-cards.md](docs/student-ai-cards.md)): [K-2](printables/student-ai-card-k-2.html), [Grades 3-5](printables/student-ai-card-3-5.html), [Grades 6-8](printables/student-ai-card-middle.html), [Grades 9-12](printables/student-ai-card-high.html), and the [Student AI-Use Statement Card](printables/student-ai-statement-card.html).
+
+## Grounded in Verified National and State Sources
+
+This kit synthesizes and links to verified guidance from:
+
+- **CoSN (Consortium for School Networking):** Purposeful technology policies, three anchors (Centered on Learning, Students Are Protected Online, Locally Led), "purpose before minutes", Screens in Balance, student cell phone guidance, and responsible use conditions (summarized only; no text copied).
+- **ISTE (ISTE+ASCD):** Standards for Students (1.1 through 1.7) with approximate age-band articulations (ages 4 to 7, 8 to 11, 12 to 14, and full standards 15+), Educators, Education Leaders, and Essential Conditions.
+- **APA (American Psychological Association):** Health Advisory on Social Media Use in Adolescence (April 2023) and Health Advisory on AI and Adolescent Well-being (June 2025).
+- **Common Sense Media and Common Sense Education:** Screen-time quality guidance (four kinds of screen time) and the K-12 Digital Literacy & Well-Being Curriculum.
+- **AAP (American Academy of Pediatrics):** Screen Time Guidelines Q&A (updated 2025), Family Media Plan (2024), and Media and Young Minds (2016).
+- **Kansas Public Policy (replaceable state spotlight):** Kansas State Board of Education Instructional Technology Policy (Board Directive No. 2026-1, approved November 9 to 10, 2026), 2026 HB 2299, and the Kansas Blue Ribbon Task Force on Student Screen Time report (November 8, 2024).
+
+Where the kit offers a starting operational setting not mandated by law or a cited framework, it is clearly marked **Kit default (set locally)**. Full citations and links appear in [docs/sources.md](docs/sources.md).
+
+> **Independence notice:** This kit is an independent open-source project. It is not affiliated with, sponsored by, or endorsed by CoSN, ISTE+ASCD, APA, Common Sense Media, AAP, or the Kansas State Department of Education.
+
+## License Summary
+
+This repository uses two open licenses:
+
+- **Code, static site generator, stylesheets, and HTML (`index.html`, `404.html`, `assets/`, `tools/`):** MIT License. See [LICENSE](LICENSE).
+- **Written guidelines, crosswalks, templates, and cards (`docs/`, `data/`, Markdown guides):** Creative Commons Attribution 4.0 International (CC BY 4.0). See [LICENSE-CONTENT.md](LICENSE-CONTENT.md).

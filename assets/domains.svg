@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 578" role="img" aria-labelledby="domains-title domains-desc">
+  <title id="domains-title">Nine Named Technology Domains in the District Technology Guidelines Kit</title>
+  <desc id="domains-desc">A three-by-three grid of nine color-coded cards showing the nine technology domains covered by the kit: 01 Purpose and Intentional Use (deep teal), 02 Device Access and Take-Home (blue, Kansas plan element), 03 Daily Use and Balance (forest green, Kansas plan element), 04 Personal Devices (crimson, HB 2299 bell-to-bell rule), 05 Digital Citizenship and Well-Being (burnt orange, Kansas plan element), 06 Accounts, Communication and Social Media (cyan, COPPA and HB 2299 Sec. 3), 07 Artificial Intelligence (violet, Kansas plan element), 08 Privacy, Security and Filtering (indigo, Kansas plan element), and 09 Expectations and Violations (amber, Kansas plan element).</desc>
+
+  <defs>
+    <style>
+      .font-base { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .header-title { font-size: 22px; font-weight: 700; fill: #0F172A; }
+      .header-sub { font-size: 13.5px; font-weight: 400; fill: #475569; }
+      .num-text { font-size: 12px; font-weight: 800; fill: #FFFFFF; }
+      .card-title { font-size: 15px; font-weight: 700; fill: #0F172A; }
+      .card-desc { font-size: 12.6px; font-weight: 400; fill: #334155; }
+      .tag-text { font-size: 10.5px; font-weight: 700; fill: #92400E; }
+      .footer-note { font-size: 12px; font-weight: 500; fill: #475569; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="1116" height="574" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <text x="30" y="40" class="font-base header-title">Nine Separate Technology Domains</text>
+  <text x="30" y="62" class="font-base header-sub">Clear domain boundaries keep staff, student, and family expectations practical. Domains 2, 3, 5, 7, 8, and 9 map directly to Kansas Directive 2026-1 plan elements.</text>
+
+  <!-- Row 1 -->
+  <!-- 01 Purpose and Intentional Use (#0F766E) -->
+  <rect x="30" y="82" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="30" y="82" width="10" height="140" rx="5" fill="#0F766E"/>
+  <rect x="54" y="96" width="32" height="24" rx="6" fill="#0F766E"/>
+  <text x="70" y="112" text-anchor="middle" class="font-base num-text">01</text>
+  <text x="96" y="113" class="font-base card-title">Purpose and Intentional Use</text>
+  <text x="54" y="142" class="font-base card-desc">Purpose before minutes and the 5-question</text>
+  <text x="54" y="160" class="font-base card-desc">quality test. Choose non-digital options when</text>
+  <text x="54" y="178" class="font-base card-desc">screens do not add clear learning value.</text>
+  <rect x="54" y="191" width="116" height="20" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1"/>
+  <text x="112" y="205" text-anchor="middle" class="font-base tag-text">KS Plan Element 1</text>
+
+  <!-- 02 Device Access and Take-Home (#1D4ED8) -->
+  <rect x="390" y="82" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="390" y="82" width="10" height="140" rx="5" fill="#1D4ED8"/>
+  <rect x="414" y="96" width="32" height="24" rx="6" fill="#1D4ED8"/>
+  <text x="430" y="112" text-anchor="middle" class="font-base num-text">02</text>
+  <text x="456" y="113" class="font-base card-title">Device Access and Take-Home</text>
+  <text x="414" y="142" class="font-base card-desc">Leveled device progression (K through 9-12),</text>
+  <text x="414" y="160" class="font-base card-desc">take-home conditions, family acknowledgment,</text>
+  <text x="414" y="178" class="font-base card-desc">opt-out options, care, and tech support.</text>
+  <rect x="414" y="191" width="128" height="20" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1"/>
+  <text x="478" y="205" text-anchor="middle" class="font-base tag-text">KS Plan Element 2</text>
+
+  <!-- 03 Daily Use and Balance (#166534) -->
+  <rect x="750" y="82" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="750" y="82" width="10" height="140" rx="5" fill="#166534"/>
+  <rect x="774" y="96" width="32" height="24" rx="6" fill="#166534"/>
+  <text x="790" y="112" text-anchor="middle" class="font-base num-text">03</text>
+  <text x="816" y="113" class="font-base card-title">Daily Use and Balance</text>
+  <text x="774" y="142" class="font-base card-desc">Rhythms and proportions, not minute caps.</text>
+  <text x="774" y="160" class="font-base card-desc">Active vs. transitional vs. passive use, screen</text>
+  <text x="774" y="178" class="font-base card-desc">breaks, screens-down cues, IEP/504 access.</text>
+  <rect x="774" y="191" width="128" height="20" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1"/>
+  <text x="838" y="205" text-anchor="middle" class="font-base tag-text">KS Plan Element 2</text>
+
+  <!-- Row 2 -->
+  <!-- 04 Personal Devices (#BE123C) -->
+  <rect x="30" y="238" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="30" y="238" width="10" height="140" rx="5" fill="#BE123C"/>
+  <rect x="54" y="252" width="32" height="24" rx="6" fill="#BE123C"/>
+  <text x="70" y="268" text-anchor="middle" class="font-base num-text">04</text>
+  <text x="96" y="269" class="font-base card-title">Personal Devices</text>
+  <text x="54" y="298" class="font-base card-desc">One constant rule across all grades: phones,</text>
+  <text x="54" y="316" class="font-base card-desc">watches, and earbuds off and stored bell to</text>
+  <text x="54" y="334" class="font-base card-desc">bell. Narrow IEP, 504, and medical exceptions.</text>
+  <rect x="54" y="347" width="128" height="20" rx="10" fill="#FFE4E6" stroke="#BE123C" stroke-width="1"/>
+  <text x="118" y="361" text-anchor="middle" class="font-base tag-text" fill="#9F1239">KS HB 2299 Sec. 2</text>
+
+  <!-- 05 Digital Citizenship and Well-Being (#C2410C) -->
+  <rect x="390" y="238" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="390" y="238" width="10" height="140" rx="5" fill="#C2410C"/>
+  <rect x="414" y="252" width="32" height="24" rx="6" fill="#C2410C"/>
+  <text x="430" y="268" text-anchor="middle" class="font-base num-text">05</text>
+  <text x="456" y="269" class="font-base card-title">Digital Citizenship &amp; Well-Being</text>
+  <text x="414" y="298" class="font-base card-desc">Four pillars (Be Safe, Be Responsible, Be</text>
+  <text x="414" y="316" class="font-base card-desc">Kind, Be Balanced), K-12 skills grid, Common</text>
+  <text x="414" y="334" class="font-base card-desc">Sense lessons, persuasive design, and sleep.</text>
+  <rect x="414" y="347" width="128" height="20" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1"/>
+  <text x="478" y="361" text-anchor="middle" class="font-base tag-text">KS Plan Element 3</text>
+
+  <!-- 06 Accounts, Communication and Social Media (#0E7490) -->
+  <rect x="750" y="238" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="750" y="238" width="10" height="140" rx="5" fill="#0E7490"/>
+  <rect x="774" y="252" width="32" height="24" rx="6" fill="#0E7490"/>
+  <text x="790" y="268" text-anchor="middle" class="font-base num-text">06</text>
+  <text x="816" y="269" class="font-base card-title">Accounts &amp; Social Media</text>
+  <text x="774" y="298" class="font-base card-desc">Leveled district account ladder, COPPA</text>
+  <text x="774" y="316" class="font-base card-desc">protections, no private staff-student social</text>
+  <text x="774" y="334" class="font-base card-desc">media DMs, APA early-adolescence coaching.</text>
+  <rect x="774" y="347" width="128" height="20" rx="10" fill="#FFE4E6" stroke="#BE123C" stroke-width="1"/>
+  <text x="838" y="361" text-anchor="middle" class="font-base tag-text" fill="#9F1239">KS HB 2299 Sec. 3</text>
+
+  <!-- Row 3 -->
+  <!-- 07 Artificial Intelligence (#6D28D9) -->
+  <rect x="30" y="394" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="30" y="394" width="10" height="140" rx="5" fill="#6D28D9"/>
+  <rect x="54" y="408" width="32" height="24" rx="6" fill="#6D28D9"/>
+  <text x="70" y="424" text-anchor="middle" class="font-base num-text">07</text>
+  <text x="96" y="425" class="font-base card-title">Artificial Intelligence</text>
+  <text x="54" y="454" class="font-base card-desc">Student AI ladder (K-2 none, 3-5 teacher-led,</text>
+  <text x="54" y="472" class="font-base card-desc">6-8 supervised, 9-12 Levels 0 to 3), educator</text>
+  <text x="54" y="490" class="font-base card-desc">AI rules, AI-use statement, APA 2025 safety.</text>
+  <rect x="54" y="503" width="128" height="20" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1"/>
+  <text x="118" y="517" text-anchor="middle" class="font-base tag-text">KS Plan Element 4</text>
+
+  <!-- 08 Privacy, Security and Filtering (#4338CA) -->
+  <rect x="390" y="394" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="390" y="394" width="10" height="140" rx="5" fill="#4338CA"/>
+  <rect x="414" y="408" width="32" height="24" rx="6" fill="#4338CA"/>
+  <text x="430" y="424" text-anchor="middle" class="font-base num-text">08</text>
+  <text x="456" y="425" class="font-base card-title">Privacy, Security &amp; Filtering</text>
+  <text x="414" y="454" class="font-base card-desc">FERPA, COPPA, CIPA, PPRA, state privacy law,</text>
+  <text x="414" y="472" class="font-base card-desc">leveled filter safeguards, MDM, app vetting,</text>
+  <text x="414" y="490" class="font-base card-desc">and CoSN "Students Are Protected Online."</text>
+  <rect x="414" y="503" width="128" height="20" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1"/>
+  <text x="478" y="517" text-anchor="middle" class="font-base tag-text">KS Plan Element 5</text>
+
+  <!-- 09 Expectations and Violations (#92400E) -->
+  <rect x="750" y="394" width="340" height="140" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="750" y="394" width="10" height="140" rx="5" fill="#92400E"/>
+  <rect x="774" y="408" width="32" height="24" rx="6" fill="#92400E"/>
+  <text x="790" y="424" text-anchor="middle" class="font-base num-text">09</text>
+  <text x="816" y="425" class="font-base card-title">Expectations and Violations</text>
+  <text x="774" y="454" class="font-base card-desc">Plain-language expectations, family plan</text>
+  <text x="774" y="472" class="font-base card-desc">acknowledgment, concern and site-block</text>
+  <text x="774" y="490" class="font-base card-desc">reporting, and fair review and response.</text>
+  <rect x="774" y="503" width="128" height="20" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1"/>
+  <text x="838" y="517" text-anchor="middle" class="font-base tag-text">KS Plan Element 6</text>
+
+  <text x="30" y="558" class="font-base footer-note">Districts outside Kansas keep the same nine domains and map badges to their own state statutes or board rules.</text>
+</svg>

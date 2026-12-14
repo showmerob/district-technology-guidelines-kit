@@ -1,0 +1,76 @@
+{
+  "version": "0.1.0",
+  "note": "Single source of truth for district grade-band levels. Edit this file and data/crosswalk.json, then run `node tools/build-site.mjs` to regenerate crosswalk tables, staff level tables, account and filter ladders, skills grids, student guideline sections, per-level quick-reference pages, family one-pagers, and printable cards.",
+  "levels": [
+    {
+      "id": "kindergarten",
+      "name": "Kindergarten",
+      "shortName": "K",
+      "subtitle": "Minimal technology",
+      "grades": "Kindergarten",
+      "ages": "Ages 5 to 6",
+      "isteAgeBand": "Ages 4 to 7 (approximate)",
+      "color": "#0E7490",
+      "bg": "#ECFEFF",
+      "border": "#A5F3FC",
+      "label": "Level 1: Kindergarten (Minimal technology)",
+      "summary": "Hands-on play, books, movement, and conversation lead the day. Technology is minimal, whole-group, and teacher-directed."
+    },
+    {
+      "id": "grades-1-2",
+      "name": "Grades 1-2",
+      "shortName": "1-2",
+      "subtitle": "Building foundations",
+      "grades": "Grades 1 to 2",
+      "ages": "Ages 6 to 8",
+      "isteAgeBand": "Ages 4 to 7, with late Grade 2 entering 8 to 11 (approximate)",
+      "color": "#166534",
+      "bg": "#F0FDF4",
+      "border": "#BBF7D0",
+      "label": "Level 2: Grades 1-2 (Building foundations)",
+      "summary": "Shared tablets support brief, purposeful rotations while most of the school day stays hands-on, active, and teacher-led."
+    },
+    {
+      "id": "grades-3-5",
+      "name": "Grades 3-5",
+      "shortName": "3-5",
+      "subtitle": "Expanding skills",
+      "grades": "Grades 3 to 5",
+      "ages": "Ages 8 to 11",
+      "isteAgeBand": "Ages 8 to 11 (approximate)",
+      "color": "#1D4ED8",
+      "bg": "#EFF6FF",
+      "border": "#BFDBFE",
+      "label": "Level 3: Grades 3-5 (Expanding skills)",
+      "summary": "Shared classroom devices support creation, research, and collaboration with clear learning objectives, built-in breaks, and teacher-led AI literacy."
+    },
+    {
+      "id": "grades-6-8",
+      "name": "Grades 6-8",
+      "shortName": "6-8",
+      "subtitle": "Developing independence",
+      "grades": "Grades 6 to 8",
+      "ages": "Ages 11 to 14",
+      "isteAgeBand": "Ages 12 to 14; Grade 6 straddles 8 to 11 (approximate)",
+      "color": "#92400E",
+      "bg": "#FFFBEB",
+      "border": "#FDE68A",
+      "label": "Level 4: Grades 6-8 (Developing independence)",
+      "summary": "Individual school-day laptops stay at school. Students build focus, screens-down routines, social media literacy, and supervised, transparent AI habits."
+    },
+    {
+      "id": "grades-9-12",
+      "name": "Grades 9-12",
+      "shortName": "9-12",
+      "subtitle": "Future-ready application",
+      "grades": "Grades 9 to 12",
+      "ages": "Ages 14 to 18",
+      "isteAgeBand": "Full ISTE Standards, ages 15+; Grade 9 straddles 12 to 14 (approximate)",
+      "color": "#6D28D9",
+      "bg": "#F5F3FF",
+      "border": "#DDD6FE",
+      "label": "Level 5: Grades 9-12 (Future-ready application)",
+      "summary": "Individual laptops travel between school and home. Students balance digital and offline learning across the week and use AI as a transparent thinking partner."
+    }
+  ]
+}

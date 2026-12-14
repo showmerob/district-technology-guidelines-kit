@@ -1,0 +1,766 @@
+{
+  "version": "0.1.0",
+  "note": "Per-level crosswalk, staff tables, examples, family one-pagers, account/filter ladder, student AI cards, and skills-grid scope and sequence keyed by level id from data/levels.json. Every external claim cites verified sources; local operational defaults are labeled 'Kit default (set locally)'.",
+  "sourceCatalog": {
+    "aap-young-minds": {
+      "label": "AAP Media and Young Minds (2016)",
+      "url": "https://publications.aap.org/pediatrics/article/138/5/e20162591/60503/"
+    },
+    "aap-qa": {
+      "label": "AAP Screen Time Guidelines Q&A (2025)",
+      "url": "https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/screen-time-guidelines/"
+    },
+    "aap-fmp": {
+      "label": "AAP Family Media Plan",
+      "url": "https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx"
+    },
+    "aap-fmp-policy": {
+      "label": "AAP The Family Media Plan (2024)",
+      "url": "https://publications.aap.org/pediatrics/article/154/6/e2024067417/199968/The-Family-Media-Plan"
+    },
+    "apa-social": {
+      "label": "APA Social Media Advisory (2023)",
+      "url": "https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use"
+    },
+    "apa-ai": {
+      "label": "APA AI & Adolescent Well-being (2025)",
+      "url": "https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-ai-adolescent-well-being"
+    },
+    "cosn-purposeful": {
+      "label": "CoSN Purposeful Tech Guidance (2026)",
+      "url": "https://www.cosn.org/from-screen-time-mandates-to-purposeful-technology-policies-and-guidance/"
+    },
+    "cosn-blaschke": {
+      "label": "CoSN Screens in Balance (2025)",
+      "url": "https://www.cosn.org/2025-blaschke-report-toolkit/"
+    },
+    "cosn-phones": {
+      "label": "CoSN Student Cell Phone Guide (2024)",
+      "url": "https://www.cosn.org/new-resource-navigating-student-cell-phone-use-in-k-12-schools/"
+    },
+    "cosn-conditions": {
+      "label": "CoSN Setting Conditions for Success (2026)",
+      "url": "https://www.cosn.org/tools-and-resources/resource/setting-conditions-for-success-guidelines-for-responsible-use-of-technology-for-schools/"
+    },
+    "csm-screen": {
+      "label": "Common Sense Media Screen Time (2024)",
+      "url": "https://www.commonsensemedia.org/articles/how-much-screen-time-is-ok-for-my-kids"
+    },
+    "cse-curriculum": {
+      "label": "Common Sense Digital Literacy & Well-Being",
+      "url": "https://www.commonsense.org/education/digital-literacy"
+    },
+    "iste-students": {
+      "label": "ISTE Standards for Students",
+      "url": "https://iste.org/standards/students"
+    },
+    "iste-age-bands": {
+      "label": "ISTE Practical Guide (Brooks-Young)",
+      "url": "https://www.perlego.com/book/858101/iste-standards-for-students-a-practical-guide-for-learning-with-technology-pdf"
+    },
+    "ks-board": {
+      "label": "KS State Board Policy (Directive 2026-1)",
+      "url": "https://www.ksde.gov/docs/default-source/state-board/kboe-draft-of-instructional-tech-policy-v-final-ii.pdf"
+    },
+    "ks-hb2299": {
+      "label": "KS HB 2299 (2026)",
+      "url": "https://sos.ks.gov/publications/sessionlaws/2026/Chapter-08-HB-2299.html"
+    },
+    "ks-blueribbon": {
+      "label": "KS Blue Ribbon Task Force (2024)",
+      "url": "https://sunflowerstatejournal.com/wp-content/uploads/2025/11/Blue-Ribbon-Task-Force-on-Student-Screen-Time-Report.pdf"
+    }
+  },
+  "domains": [
+    { "num": 1, "name": "Purpose and Intentional Use", "kansasPlanElement": "Plan Element 1 (Purpose and rationale)", "color": "#0F766E" },
+    { "num": 2, "name": "Device Access and Take-Home", "kansasPlanElement": "Plan Element 2(a) and 2(c) (Access and take-home)", "color": "#1D4ED8" },
+    { "num": 3, "name": "Daily Use and Balance", "kansasPlanElement": "Plan Element 2(b) (Developmental expectations)", "color": "#166534" },
+    { "num": 4, "name": "Personal Devices", "kansasPlanElement": "Kansas 2026 HB 2299 Sec. 2 (Bell-to-bell statute)", "color": "#BE123C" },
+    { "num": 5, "name": "Digital Citizenship and Well-Being", "kansasPlanElement": "Plan Element 3 (Digital citizenship and well-being)", "color": "#C2410C" },
+    { "num": 6, "name": "Accounts, Communication and Social Media", "kansasPlanElement": "Kansas 2026 HB 2299 Sec. 3 and COPPA", "color": "#0E7490" },
+    { "num": 7, "name": "Artificial Intelligence", "kansasPlanElement": "Plan Element 4(a) and 4(b) (Educator and student AI)", "color": "#6D28D9" },
+    { "num": 8, "name": "Privacy, Security and Filtering", "kansasPlanElement": "Plan Element 5 (Privacy and security laws)", "color": "#4338CA" },
+    { "num": 9, "name": "Expectations and Violations", "kansasPlanElement": "Plan Element 6 (Expectations, reporting, response)", "color": "#92400E" }
+  ],
+  "pillars": [
+    { "name": "Be Safe", "summary": "Protect personal information, accounts, passwords, and physical or emotional safety online; ask a trusted adult early." },
+    { "name": "Be Responsible", "summary": "Care for devices, use approved tools, credit sources and AI assistance honestly, and own your digital footprint." },
+    { "name": "Be Kind", "summary": "Communicate with empathy and respect, protect peers' likenesses and dignity, and stand up against cyberbullying." },
+    { "name": "Be Balanced", "summary": "Protect sleep, movement, face-to-face connection, and offline learning; notice persuasive design and take screen breaks." }
+  ],
+  "qualityTest": [
+    "Name the specific learning objective the technology serves.",
+    "Ask whether a non-digital approach would accomplish the same learning goal just as well.",
+    "Check whether students are actively thinking, creating, or communicating rather than only clicking or watching.",
+    "Plan how the teacher will actively circulate, monitor, and support students during the activity.",
+    "Define what happens before and after the technology portion so the screen connects to human instruction."
+  ],
+  "useFrame": [
+    {
+      "category": "Active (The Goal)",
+      "tone": "green",
+      "description": "Students create, write, design, solve problems, collaborate, code, investigate data, or explain their thinking using technology that unlocks something paper alone cannot."
+    },
+    {
+      "category": "Transitional (Allowed with Purpose)",
+      "tone": "amber",
+      "description": "Targeted skill practice, adaptive checks, quick formative feedback, or short teacher-framed media clips tied directly to a lesson goal and followed by discussion."
+    },
+    {
+      "category": "Passive (Minimize)",
+      "tone": "rose",
+      "description": "Extended watching, unguided scrolling, digital worksheets that merely replicate paper, or screens used as a routine time-filler or behavior reward."
+    }
+  ],
+  "personalDeviceRule": {
+    "summary": "One consistent rule across every grade band (not a ladder): personal phones, tablets, computers, smartwatches, and wireless earbuds stay turned off and securely stored away from the student during the school day unless a documented legal exception applies.",
+    "kansasDetail": "Under Kansas 2026 HB 2299 Sec. 2, this applies bell to bell (start of school to dismissal, including class, recess, lunch, and passing periods). Students may leave devices at home or in a vehicle and contact families through a school-designated phone. Exceptions apply only when required by an IEP or 504 plan or approved by a licensed physician as a medical necessity and intervention of last resort. The law does not apply to travel to off-site learning (CTE, postsecondary, work-based) or virtual schools.",
+    "sources": ["ks-hb2299", "cosn-phones", "ks-blueribbon"]
+  },
+  "aiUseLevels": [
+    { "level": "0", "title": "No AI", "color": "#BE123C", "bg": "#FFF1F2", "border": "#FECDD3", "summary": "All thinking, planning, drafting, and editing are the student's own without AI tools." },
+    { "level": "1", "title": "Brainstorming and Planning", "color": "#C2410C", "bg": "#FFF7ED", "border": "#FED7AA", "summary": "Approved AI may help generate questions, ideas, or outlines; student writes all final work and notes AI help." },
+    { "level": "2", "title": "Feedback and Revision", "color": "#1D4ED8", "bg": "#EFF6FF", "border": "#BFDBFE", "summary": "Student creates the original draft first; approved AI provides clarity, structure, or study feedback. Keep version history and disclose." },
+    { "level": "3", "title": "Guided Co-Creation", "color": "#0F766E", "bg": "#F0FDFA", "border": "#99F6E4", "summary": "Approved AI may help produce specific parts as directed by the teacher, paired with a full AI-use statement and the student's verified judgment." }
+  ],
+  "studentAiCards": [
+    {
+      "id": "k-2",
+      "slug": "student-ai-card-k-2",
+      "title": "Kindergarten to Grade 2: Computers Follow Instructions",
+      "grades": "Kindergarten to Grade 2",
+      "color": "#0E7490",
+      "bg": "#ECFEFF",
+      "border": "#A5F3FC",
+      "badge": "K-2 Student AI Card",
+      "why": "Your brain is growing fast. We learn best by talking, drawing, reading, building, and trying ideas ourselves.",
+      "askOrTool": "We do not use AI tools in K to 2. Ask your teacher how computers follow instructions that people write.",
+      "checkOrConsequence": "If something new pops up on a shared screen, stop and call your teacher right away.",
+      "whatStaysMine": "Every story, picture, answer, and idea in our classroom comes from our own minds and our classmates."
+    },
+    {
+      "id": "3-5",
+      "slug": "student-ai-card-3-5",
+      "title": "Grades 3 to 5: Try First, Explore Together",
+      "grades": "Grades 3 to 5",
+      "color": "#1D4ED8",
+      "bg": "#EFF6FF",
+      "border": "#BFDBFE",
+      "badge": "3-5 Student AI Card",
+      "why": "Learning happens when you stretch your own brain first before comparing with a computer.",
+      "askOrTool": "AI exploration is teacher-led only (no independent student AI accounts). Try the task yourself first, then compare as a class.",
+      "checkOrConsequence": "Remember: AI predicts words and can make confident mistakes. Always check facts with books, trusted sites, and your teacher.",
+      "whatStaysMine": "Your thinking, your voice, and your final work belong to you. Never type your full name, school, or private info into a tool."
+    },
+    {
+      "id": "middle",
+      "slug": "student-ai-card-middle",
+      "title": "Grades 6 to 8: Supervised Tools and Honest Credit",
+      "grades": "Grades 6 to 8",
+      "color": "#92400E",
+      "bg": "#FFFBEB",
+      "border": "#FDE68A",
+      "badge": "6-8 Student AI Card",
+      "why": "Understanding how AI generates answers helps you spot errors, bias, and when AI is the wrong tool for the job.",
+      "askOrTool": "Use only district-approved AI tools when your teacher explicitly permits them. Never bypass school filters or treat chatbots as human companions.",
+      "checkOrConsequence": "Verify every fact, quote, and source independently. Submitting uncredited AI work hides what you need to learn and violates academic integrity.",
+      "whatStaysMine": "Say clearly when AI helped you. Your reasoning, evidence checks, and final words must always reflect your own understanding."
+    },
+    {
+      "id": "high",
+      "slug": "student-ai-card-high",
+      "title": "Grades 9 to 12: AI as a Transparent Thinking Partner",
+      "grades": "Grades 9 to 12",
+      "color": "#6D28D9",
+      "bg": "#F5F3FF",
+      "border": "#DDD6FE",
+      "badge": "9-12 Student AI Card",
+      "why": "College and career readiness means knowing when AI sharpens your work and when independent human judgment matters most.",
+      "askOrTool": "Check the assignment AI Use Level (0 to 3) before you begin. Use only approved tools and protect personal data and peers' likenesses.",
+      "checkOrConsequence": "Audit outputs for fabricated citations, bias, and inaccurate health or factual claims. You are accountable for every word you turn in.",
+      "whatStaysMine": "Include an AI-use statement explaining what AI helped with, how you verified it, and what thinking and writing are fully yours."
+    }
+  ],
+  "aiStatementCard": {
+    "slug": "student-ai-statement-card",
+    "title": "Student AI-Use Statement Card",
+    "subtitle": "Attach this quick reflection whenever your teacher permits AI on an assignment (Levels 1 to 3).",
+    "prompts": [
+      {
+        "label": "1. What AI helped with",
+        "guide": "Name the approved tool you used and the exact step (for example: brainstorming inquiry questions, outlining sections, or checking clarity)."
+      },
+      {
+        "label": "2. How I checked and verified it",
+        "guide": "Describe what you fact-checked against class readings or trusted sources, what errors or weak suggestions you rejected, and what you changed."
+      },
+      {
+        "label": "3. What part is mine",
+        "guide": "Explain the thesis, analysis, evidence selection, creative choices, and final phrasing that come directly from your own thinking."
+      }
+    ],
+    "exampleStatement": "Example: I used [Approved Tool] at Level 2 to check paragraph transitions after writing my full draft. I verified all historical dates against our textbook, rejected two overly vague rewrites, and kept my own argument and evidence."
+  },
+  "digitalCitizenshipTable": [
+    {
+      "band": "Kindergarten to Grade 2",
+      "focusAreas": "Device care, asking a trusted adult before clicking, kindness toward classmates, and recognizing when to take a screen break.",
+      "classroomIdeas": "Practice clean-hands tablet routines; role-play pausing screens calmly when a timer chimes; read picture books about kindness and asking for help; draw offline vs. online daily balance wheels.",
+      "commonSenseMapping": "Healthy Habits, Privacy & Safety, Relationships & Communication (K to 2 lessons)."
+    },
+    {
+      "band": "Grades 3 to 5",
+      "focusAreas": "Strong passwords, evaluating sources, respecting other people's work, understanding digital footprints, what AI is, and media balance.",
+      "classroomIdeas": "Build passphrases without personal details; practice crediting photo and article authors; compare a student-written answer with a teacher-projected AI output; sort active vs. passive screen habits.",
+      "commonSenseMapping": "Healthy Habits, Privacy & Safety, Digital Footprint & Identity, Information & Media Literacy, Cyberbullying & Online Harms (3 to 5 lessons)."
+    },
+    {
+      "band": "Grades 6 to 8",
+      "focusAreas": "Preventing cyberbullying, guarding privacy, AI literacy, media literacy (algorithms and persuasive design), healthy screen habits, and academic integrity.",
+      "classroomIdeas": "Audit how autoplay, streaks, and notifications pull attention; analyze synthetic or manipulated media; practice upstander scripts; write transparent AI-use disclosures on approved assignments.",
+      "commonSenseMapping": "All six topic areas (Healthy Habits, Privacy & Safety, Digital Footprint & Identity, Relationships & Communication, Cyberbullying & Online Harms, Information & Media Literacy) plus AI literacy (6 to 8 lessons)."
+    },
+    {
+      "band": "Grades 9 to 12",
+      "focusAreas": "Digital identity and reputation, ethical AI use, rigorous information literacy, professional communication, and college and career expectations.",
+      "classroomIdeas": "Verify complex claims and health information across independent sources; evaluate algorithmic bias and youth likeness rights (APA 2025); craft professional emails and portfolios; apply Level 0 to 3 AI transparency.",
+      "commonSenseMapping": "All six topic areas plus advanced AI ethics and information literacy (9 to 12 lessons)."
+    }
+  ],
+  "skillsGrid": [
+    {
+      "group": "Pillar 1: Be Safe",
+      "color": "#0E7490",
+      "rows": [
+        { "skill": "Ask a trusted adult before tapping pop-ups, links, or unfamiliar prompts", "iste": "1.2.d Digital Privacy", "cs": "Privacy & Safety", "kindergarten": "I", "grades-1-2": "D", "grades-3-5": "M", "grades-6-8": "M", "grades-9-12": "M" },
+        { "skill": "Keep personal information private (name, address, school, photos, login)", "iste": "1.2.d Digital Privacy", "cs": "Privacy & Safety", "kindergarten": "I", "grades-1-2": "D", "grades-3-5": "D", "grades-6-8": "M", "grades-9-12": "M" },
+        { "skill": "Create and protect strong passwords and manage district account security", "iste": "1.2.d Digital Privacy", "cs": "Privacy & Safety", "kindergarten": "", "grades-1-2": "I", "grades-3-5": "D", "grades-6-8": "M", "grades-9-12": "M" },
+        { "skill": "Recognize phishing, scams, manipulative interactions, and unsafe contact", "iste": "1.2.b, 1.2.d", "cs": "Privacy & Safety", "kindergarten": "", "grades-1-2": "I", "grades-3-5": "D", "grades-6-8": "D", "grades-9-12": "M" }
+      ]
+    },
+    {
+      "group": "Pillar 2: Be Responsible",
+      "color": "#1D4ED8",
+      "rows": [
+        { "skill": "Handle shared or assigned school devices with care and follow storage rules", "iste": "1.1.d Technology Operations", "cs": "Healthy Habits", "kindergarten": "I", "grades-1-2": "D", "grades-3-5": "M", "grades-6-8": "M", "grades-9-12": "M" },
+        { "skill": "Respect others' creative work and credit sources accurately", "iste": "1.2.b, 1.3.b", "cs": "Information & Media Literacy", "kindergarten": "", "grades-1-2": "I", "grades-3-5": "D", "grades-6-8": "D", "grades-9-12": "M" },
+        { "skill": "Manage digital footprint, online identity, and professional communication", "iste": "1.2.a Digital Footprint", "cs": "Digital Footprint & Identity", "kindergarten": "", "grades-1-2": "I", "grades-3-5": "D", "grades-6-8": "D", "grades-9-12": "M" },
+        { "skill": "Evaluate source credibility, persuasive design, and recommendation algorithms", "iste": "1.3.b Evaluate Info", "cs": "Information & Media Literacy", "kindergarten": "", "grades-1-2": "", "grades-3-5": "I", "grades-6-8": "D", "grades-9-12": "M" }
+      ]
+    },
+    {
+      "group": "Pillar 3: Be Kind",
+      "color": "#C2410C",
+      "rows": [
+        { "skill": "Practice respectful words and turn-taking in shared and collaborative tools", "iste": "1.2.b Online Interactions", "cs": "Relationships & Communication", "kindergarten": "I", "grades-1-2": "D", "grades-3-5": "D", "grades-6-8": "M", "grades-9-12": "M" },
+        { "skill": "Recognize cyberbullying, act as an upstander, and report online harm", "iste": "1.2.b Online Interactions", "cs": "Cyberbullying & Online Harms", "kindergarten": "", "grades-1-2": "I", "grades-3-5": "D", "grades-6-8": "M", "grades-9-12": "M" },
+        { "skill": "Respect consent, peers' privacy, and youth likeness protections online", "iste": "1.2.b, 1.2.d", "cs": "Relationships & Communication", "kindergarten": "", "grades-1-2": "I", "grades-3-5": "D", "grades-6-8": "D", "grades-9-12": "M" }
+      ]
+    },
+    {
+      "group": "Pillar 4: Be Balanced",
+      "color": "#166534",
+      "rows": [
+        { "skill": "Transition calmly away from screens and take regular eye and movement breaks", "iste": "1.2.c Safeguard Well-being", "cs": "Healthy Habits", "kindergarten": "I", "grades-1-2": "D", "grades-3-5": "M", "grades-6-8": "M", "grades-9-12": "M" },
+        { "skill": "Distinguish active creation from passive viewing and protect sleep and offline time", "iste": "1.2.c Safeguard Well-being", "cs": "Healthy Habits", "kindergarten": "I", "grades-1-2": "I", "grades-3-5": "D", "grades-6-8": "D", "grades-9-12": "M" },
+        { "skill": "Follow screens-down focus routines and notice signs of problematic screen use", "iste": "1.2.c Safeguard Well-being", "cs": "Healthy Habits", "kindergarten": "", "grades-1-2": "", "grades-3-5": "I", "grades-6-8": "D", "grades-9-12": "M" }
+      ]
+    },
+    {
+      "group": "Technology Fundamentals",
+      "color": "#4338CA",
+      "rows": [
+        { "skill": "Navigate approved learning tools, accessibility features, and basic troubleshooting", "iste": "1.1 Empowered Learner", "cs": "Healthy Habits", "kindergarten": "I", "grades-1-2": "D", "grades-3-5": "D", "grades-6-8": "M", "grades-9-12": "M" },
+        { "skill": "Create, revise, and publish original work across text, audio, visual, or data tools", "iste": "1.4, 1.6 Creative Communicator", "cs": "Information & Media Literacy", "kindergarten": "I", "grades-1-2": "D", "grades-3-5": "D", "grades-6-8": "D", "grades-9-12": "M" },
+        { "skill": "Use computational thinking, digital organization, and collaborative workflows", "iste": "1.5, 1.7 Global Collaborator", "cs": "Relationships & Communication", "kindergarten": "", "grades-1-2": "I", "grades-3-5": "D", "grades-6-8": "D", "grades-9-12": "M" }
+      ]
+    },
+    {
+      "group": "AI Literacy",
+      "color": "#6D28D9",
+      "rows": [
+        { "skill": "Understand how computers follow human instructions and what AI is (and is not)", "iste": "1.1, 1.5 Computational Thinker", "cs": "Information & Media Literacy (AI)", "kindergarten": "I", "grades-1-2": "I", "grades-3-5": "D", "grades-6-8": "M", "grades-9-12": "M" },
+        { "skill": "Compare human work with AI output, spot inaccuracies, and verify facts independently", "iste": "1.3 Knowledge Constructor", "cs": "Information & Media Literacy (AI)", "kindergarten": "", "grades-1-2": "", "grades-3-5": "I", "grades-6-8": "D", "grades-9-12": "M" },
+        { "skill": "Maintain healthy boundaries with chatbots (no simulated human relationships or unverified health advice)", "iste": "1.2.c Safeguard Well-being", "cs": "Healthy Habits (AI)", "kindergarten": "", "grades-1-2": "", "grades-3-5": "I", "grades-6-8": "D", "grades-9-12": "M" },
+        { "skill": "Follow assignment AI levels (0 to 3) and write honest AI-use statements", "iste": "1.2.b, 1.6 Creative Communicator", "cs": "Digital Footprint & Identity (AI)", "kindergarten": "", "grades-1-2": "", "grades-3-5": "", "grades-6-8": "I", "grades-9-12": "M" }
+      ]
+    }
+  ],
+  "levels": {
+    "kindergarten": {
+      "screenTimeRhythm": "Minimal to none. Brief, purposeful whole-group moments controlled by the teacher; no stopwatch minute caps. Curriculum-required platforms and assistive technology on a learning plan sit outside daily-use guidance (access, not discretionary screen time).",
+      "screenTimeHome": "AAP (via Common Sense Media, 2024; 2016 young-minds guidance): for age 5, aim for high-quality programs co-viewed with an adult (about 1 hour/day reference for ages 2 to 5); transitioning into school age, focus on a Family Media Plan protecting sleep, meals, and active play. Note: Kansas State Board policy sets no school minute cap.",
+      "deviceModel": "Kit default (set locally): No individually assigned student devices. Short, teacher-directed whole-group use of a shared classroom display.",
+      "takeHome": "Kit default (set locally): No take-home devices. Families receive offline read-aloud, play, and conversation ideas.",
+      "supervision": "The teacher controls pacing, screen activation, and transitions at all times.",
+      "personalDevices": "Constant rule across all grades: turned off and securely stored away bell to bell (Kansas 2026 HB 2299 Sec. 2; narrow IEP/504/physician exceptions only).",
+      "accountsAndFiltering": "Kit default (set locally): Shared or teacher-managed class logins (or QR/picture logins if ever needed), district-managed apps only, strictest CIPA-compliant content filter, no student email or chat. COPPA protections apply (under 13).",
+      "digitalCitizenship": "Four pillars (Be Safe, Be Responsible, Be Kind, Be Balanced): device care, asking before clicking, kindness, and knowing when to take a break (Common Sense K lessons; ISTE 1.2).",
+      "aiUse": "Kit default (set locally): No student AI tool use. Talk simply about how computers follow human instructions. Educators follow district AI privacy rules (never enter student PII into unapproved tools).",
+      "supervisionWellness": "Analog play, movement, and interpersonal learning come first (CoSN). Teacher models smooth screen transitions and regular breaks (Kansas Blue Ribbon guidance).",
+      "sources": {
+        "screenTimeRhythm": ["cosn-purposeful", "ks-board", "ks-blueribbon"],
+        "screenTimeHome": ["aap-young-minds", "aap-qa", "csm-screen"],
+        "deviceModel": ["cosn-purposeful", "ks-board"],
+        "takeHome": ["ks-board"],
+        "personalDevices": ["ks-hb2299", "cosn-phones"],
+        "accountsAndFiltering": ["cosn-purposeful", "ks-board", "ks-blueribbon", "ks-hb2299"],
+        "digitalCitizenship": ["cse-curriculum", "iste-students"],
+        "aiUse": ["ks-board", "apa-ai"],
+        "supervisionWellness": ["cosn-purposeful", "ks-blueribbon"]
+      },
+      "staffTable": {
+        "dailyUse": "Minimal to none. Brief, purposeful whole-group display use only; most of the day stays hands-on, play-based, and face-to-face. Assistive technology on a learning plan is access, not discretionary screen time.",
+        "acceptableUses": "Short read-aloud visuals, songs, movement prompts, or real-world photos projected on a shared display to spark conversation and hands-on work.",
+        "teacherRoleLabel": "What to Look For",
+        "teacherRole": "Teacher controls pacing from start to finish; students are talking, moving, or interacting with each other rather than staring silently at a screen; transitions off the display are calm and predictable.",
+        "screensDown": null,
+        "digitalCitizenship": "Model the four pillars daily: gentle device care, asking a grown-up before touching or clicking, kind words, and stopping cleanly when screen time ends.",
+        "keyPrinciple": "Protect hands-on play, language, and human relationships first. Use a screen only when it adds something a book, manipulative, or live demonstration cannot."
+      },
+      "highQualityExample": {
+        "example": "Teacher projects a 90-second close-up video of a butterfly emerging, pauses to ask observation questions, then turns the display off so students draw and label life-cycle stages on paper.",
+        "whyItWorks": "Brief, teacher-paced, and active: the screen shows something students cannot observe live in the room, then immediately hands learning back to talk and hands-on creation."
+      },
+      "familyOnePager": {
+        "deviceInOneSentence": "In Kindergarten, students do not have individual devices; technology is brief, whole-group, and always led by the teacher.",
+        "whatYouShouldSee": [
+          "Hands-on learning with books, blocks, art, music, and outdoor play driving the day.",
+          "Occasional short whole-group visuals or songs on a shared classroom screen.",
+          "Assistive technology used seamlessly whenever listed in a child's IEP or 504 plan."
+        ],
+        "whatYouShouldNotSee": [
+          "Kindergartners working alone on personal laptops or sitting in front of long videos.",
+          "School devices sent home for evening screen homework.",
+          "Student use of AI tools or personal phones during the school day."
+        ],
+        "questionToAsk": "What did you build, draw, or talk about with your classmates today?",
+        "talkAboutAtHome": [
+          "Keep bedrooms and mealtimes screen-free and protect bedtime sleep (AAP).",
+          "Watch high-quality shows together and talk about the story rather than solo viewing.",
+          "Practice pausing screens calmly when it is time to play, eat, or read."
+        ],
+        "partnershipLine": "Together, we protect early play, conversation, and joyful offline habits while introducing screens gently and purposefully."
+      },
+      "studentSummary": "In Kindergarten, we learn by playing, reading, drawing, singing, and talking with friends. Our teacher leads the big screen for short learning moments, and we always ask a grown-up first.",
+      "studentHabits": [
+        "Ask your teacher or a grown-up before touching any screen.",
+        "Stop and look at your teacher right away when screen time is finished.",
+        "Use gentle, clean hands and keep food and water away from classroom tech.",
+        "Use kind words with classmates and tell a grown-up if anything on a screen looks strange.",
+        "Enjoy books, art, movement, and playing with friends every day."
+      ],
+      "studentHelp": "Tell your teacher, classroom helper, or family right away if a screen pops up something unexpected or makes you feel confused.",
+      "quickRef": {
+        "tagline": "Minimal technology. Play, books, movement, and teacher-led moments come first.",
+        "atSchool": [
+          "No individually assigned devices; brief whole-group shared display only (Kit default, set locally).",
+          "Teacher controls pacing; assistive technology on an IEP/504 plan is always supported.",
+          "Personal devices off and stored bell to bell (Kansas HB 2299)."
+        ],
+        "atHome": [
+          "Co-view high-quality media and talk together (AAP via Common Sense Media).",
+          "Keep bedrooms and mealtimes screen-free; protect sleep and active play.",
+          "Practice calm transitions away from screens when a grown-up gives a cue."
+        ],
+        "askFirst": [
+          "Is my teacher leading this screen activity right now?",
+          "Are my hands clean and gentle around classroom equipment?",
+          "Am I ready to pause and switch back to hands-on play?"
+        ],
+        "aiRule": "No student AI tool use. Talk about how computers follow instructions people write.",
+        "pillarsNote": "Be Safe (ask first), Be Responsible (gentle care), Be Kind (kind words), Be Balanced (play offline)."
+      },
+      "scope": {
+        "isteFocus": "Ages 4 to 7 articulation (approximate): 1.1 Empowered Learner (naming tools with adult help), 1.2.c Safeguard Well-being (calm screen transitions), 1.2.d Digital Privacy (asking an adult before tapping).",
+        "commonSenseTopics": "Healthy Habits, Privacy & Safety, Relationships & Communication (Common Sense K lessons).",
+        "learningGoals": [
+          "Demonstrate gentle care around shared classroom technology.",
+          "Pause and transition calmly away from a screen when a teacher signals.",
+          "Ask a trusted adult before clicking or tapping unfamiliar prompts.",
+          "Explain in simple words that computers follow instructions people give them."
+        ]
+      }
+    },
+    "grades-1-2": {
+      "screenTimeRhythm": "A small part of the day, in short segments. Most of the day remains hands-on and teacher-led, with regular screen breaks (Kansas Blue Ribbon guidance). Curriculum-required platforms and assistive technology sit outside daily-use guidance.",
+      "screenTimeHome": "AAP (2025 Q&A): no fixed daily hour cap for school-age children; use an AAP Family Media Plan emphasizing quality, co-viewing, screen-free bedrooms and meals, and active play. Kansas State Board policy sets no school minute limit.",
+      "deviceModel": "Kit default (set locally): Shared classroom tablets used in short, purposeful station rotations rather than continuous individual use.",
+      "takeHome": "Kit default (set locally): Shared tablets stay at school. Any unusual take-home exception includes clear family instructions and tech support contacts.",
+      "supervision": "The teacher circulates actively during rotations. Technology is never set-and-forget.",
+      "personalDevices": "Constant rule across all grades: turned off and securely stored away bell to bell (Kansas 2026 HB 2299 Sec. 2; narrow IEP/504/physician exceptions only).",
+      "accountsAndFiltering": "Kit default (set locally): Shared or teacher-managed class logins (QR or picture badges), district-managed apps only, strictest CIPA-compliant content filter, no student email or chat. COPPA protections apply (under 13).",
+      "digitalCitizenship": "Four pillars (Be Safe, Be Responsible, Be Kind, Be Balanced): device care, asking before clicking, kindness, and knowing when to take a break (Common Sense K to 2 lessons; ISTE 1.2).",
+      "aiUse": "Kit default (set locally): No student AI tool use. Discuss how computers follow instructions and why human thinking comes first.",
+      "supervisionWellness": "Direct teacher circulation, regular eye and movement breaks, protective filter defaults, and priority for physical manipulatives, writing on paper, and peer talk.",
+      "sources": {
+        "screenTimeRhythm": ["cosn-purposeful", "ks-blueribbon", "ks-board"],
+        "screenTimeHome": ["aap-qa", "aap-fmp", "csm-screen"],
+        "deviceModel": ["cosn-purposeful", "ks-board"],
+        "takeHome": ["ks-board"],
+        "personalDevices": ["ks-hb2299", "cosn-phones"],
+        "accountsAndFiltering": ["cosn-purposeful", "ks-board", "ks-blueribbon", "ks-hb2299"],
+        "digitalCitizenship": ["cse-curriculum", "iste-students"],
+        "aiUse": ["ks-board", "apa-ai"],
+        "supervisionWellness": ["ks-blueribbon", "cosn-purposeful"]
+      },
+      "staffTable": {
+        "dailyUse": "A small part of the school day, delivered in short, clearly bounded segments with built-in movement or eye breaks. Most instruction stays hands-on and teacher-led.",
+        "acceptableUses": "Short literacy or math station rotations, audio recording of student reading fluency, simple photo documentation of hands-on models, or accessible read-aloud supports.",
+        "teacherRoleLabel": "Teacher Role",
+        "teacherRole": "Circulate actively, check student understanding during station work, and connect the digital task back to whole-group or hands-on learning. Technology is never set-and-forget.",
+        "screensDown": null,
+        "digitalCitizenship": "Teach and reinforce the four pillars: careful tablet handling, asking before tapping unknown prompts, kindness in shared work, and taking regular screen breaks.",
+        "keyPrinciple": "Build strong early literacy, numeracy, and social habits offline; use shared tablets in brief bursts where immediate audio, visual, or creation features add real value."
+      },
+      "highQualityExample": {
+        "example": "During a 12-minute literacy station, students record themselves reading a short paper book aloud on a shared tablet, listen back to check expression, and then share one favorite sentence with a partner.",
+        "whyItWorks": "Short, active, and purposeful: the tablet lets students hear their own fluency in a way paper alone cannot, while keeping real books and human conversation at the center."
+      },
+      "familyOnePager": {
+        "deviceInOneSentence": "In Grades 1 and 2, students use shared classroom tablets for short, teacher-guided rotations while most of the day stays hands-on.",
+        "whatYouShouldSee": [
+          "Short, focused tablet activities mixed with paper writing, real books, math manipulatives, and group talk.",
+          "Teachers circulating during screen stations and building in movement and eye breaks.",
+          "Simple habits around device care, asking before clicking, and staying only in teacher-approved apps."
+        ],
+        "whatYouShouldNotSee": [
+          "Long stretches of quiet solo screen time or tablets used as a default filler.",
+          "Shared school tablets sent home routinely for evening screen work.",
+          "Student AI chatbots, personal social media, or personal phones out during the school day."
+        ],
+        "questionToAsk": "What did you create, read, or practice today without a screen, and did you use a tablet for anything new?",
+        "talkAboutAtHome": [
+          "Build a simple AAP Family Media Plan covering mealtime, bedroom, and homework routines.",
+          "Ask what your child made or learned on a screen, not only how long they watched.",
+          "Reinforce never sharing full names, addresses, or birthdays online and telling a grown-up right away if something feels off."
+        ],
+        "partnershipLine": "By keeping early screen use brief, active, and closely guided, we help children build strong foundational skills and healthy lifelong habits."
+      },
+      "studentSummary": "In Grades 1 and 2, we share classroom tablets for short, fun learning bursts like reading aloud or showing our thinking. Most of our day is spent with real books, pencils, friends, and hands-on projects.",
+      "studentHabits": [
+        "Carry shared tablets with two hands and use only the apps your teacher opens.",
+        "Take breaks to blink, stretch, and put the tablet down when your teacher signals.",
+        "Keep personal phones, watches, and earbuds turned off and stored away all school day.",
+        "Never share your full name, address, birthday, or login badge with strangers.",
+        "Ask a trusted adult right away if something pops up or feels unkind or confusing."
+      ],
+      "studentHelp": "Raise your hand or tell your teacher, librarian, or family right away if a screen shows something odd or if someone uses unkind words.",
+      "quickRef": {
+        "tagline": "Building foundations through short, shared tablet rotations and hands-on learning.",
+        "atSchool": [
+          "Shared classroom tablets used in short, teacher-circulated bursts; devices stay at school (Kit default, set locally).",
+          "Regular screen breaks and offline alternatives throughout the day.",
+          "Personal devices off and stored bell to bell (Kansas HB 2299)."
+        ],
+        "atHome": [
+          "Use an AAP Family Media Plan instead of chasing one fixed minute number.",
+          "Keep bedrooms and mealtimes screen-free and protect sleep and outdoor play.",
+          "Talk together about creative vs. passive screen choices (Common Sense Media)."
+        ],
+        "askFirst": [
+          "Did my teacher approve this app or activity?",
+          "Am I keeping my name and private details safe?",
+          "Is it time to rest my eyes and return to hands-on work?"
+        ],
+        "aiRule": "No student AI tool use. Talk about how computers follow instructions and why your own brain leads.",
+        "pillarsNote": "Be Safe (ask before clicking), Be Responsible (care for shared tablets), Be Kind (respect classmates), Be Balanced (take breaks)."
+      },
+      "scope": {
+        "isteFocus": "Ages 4 to 7 articulation, with late Grade 2 entering ages 8 to 11 (approximate): 1.1 Empowered Learner, 1.2.a Digital Footprint, 1.2.b Online Interactions, 1.2.c Safeguard Well-being, 1.2.d Digital Privacy.",
+        "commonSenseTopics": "Healthy Habits, Privacy & Safety, Digital Footprint & Identity, Relationships & Communication (Common Sense K to 2 lessons).",
+        "learningGoals": [
+          "Explain why balancing screens with reading, movement, and sleep keeps bodies and minds healthy.",
+          "Keep private information off public sites and ask an adult before tapping unfamiliar prompts.",
+          "Use respectful words during shared classroom activities and know trusted adults to tell for help.",
+          "Demonstrate basic navigation and responsible care of shared classroom tablets."
+        ]
+      }
+    },
+    "grades-3-5": {
+      "screenTimeRhythm": "Used more often than in primary grades, always with a clear learning objective and built-in screen breaks. Technology should not dominate a subject block or replace an entire day of non-digital work. Curriculum-required platforms and assistive technology sit outside daily-use guidance.",
+      "screenTimeHome": "AAP (2025 Q&A): prioritize quality, balance, communication, and an AAP Family Media Plan over rigid minute totals. Common Sense Media: help students shift from passive watching toward interactive or content-creation projects while protecting sleep and physical play.",
+      "deviceModel": "Kit default (set locally): Shared classroom tablets or cart devices used purposefully for writing, research, collaboration, and creative projects.",
+      "takeHome": "Kit default (set locally): Devices stay at school by default, or go home only for a specific instructional purpose with family notice, clear care expectations, and a family opt-out option (Kansas Blue Ribbon guidance).",
+      "supervision": "The teacher frames the task before screens open, models the digital skill, monitors actively, and debriefs the learning (not only the finished product).",
+      "personalDevices": "Constant rule across all grades: turned off and securely stored away bell to bell (Kansas 2026 HB 2299 Sec. 2; narrow IEP/504/physician exceptions only).",
+      "accountsAndFiltering": "Kit default (set locally): Individual district accounts with explicit password-safety instruction, limited district-internal email or chat only (no external messaging), strict CIPA-compliant filter, no student social media. COPPA applies under age 13; HB 2299 Sec. 3 bars staff from private social media DMs or requiring social media.",
+      "digitalCitizenship": "Four pillars (Be Safe, Be Responsible, Be Kind, Be Balanced): passwords, evaluating sources, respecting other people's work, digital footprints, what AI is, and media balance (Common Sense 3 to 5 lessons; ISTE 1.2 and 1.3).",
+      "aiUse": "Kit default (set locally): Teacher-led AI literacy only; no independent student AI accounts or unsupervised chatbot use. Students try the task themselves first, then compare as a class under teacher guidance.",
+      "supervisionWellness": "Active teacher monitoring, age-appropriate acceptable use language, protective filter defaults, regular screen breaks, and clear reporting channels.",
+      "sources": {
+        "screenTimeRhythm": ["cosn-purposeful", "ks-blueribbon", "ks-board"],
+        "screenTimeHome": ["aap-qa", "aap-fmp", "csm-screen"],
+        "deviceModel": ["cosn-purposeful", "ks-board"],
+        "takeHome": ["ks-board", "ks-blueribbon"],
+        "personalDevices": ["ks-hb2299", "cosn-phones"],
+        "accountsAndFiltering": ["cosn-purposeful", "ks-board", "ks-blueribbon", "ks-hb2299"],
+        "digitalCitizenship": ["cse-curriculum", "iste-students"],
+        "aiUse": ["ks-board", "apa-ai", "cse-curriculum"],
+        "supervisionWellness": ["ks-blueribbon", "cosn-purposeful"]
+      },
+      "staffTable": {
+        "dailyUse": "Used more frequently for targeted learning goals, with explicit breaks built in. Screens should not dominate a subject block or replace hands-on labs, discussions, and paper drafting.",
+        "acceptableUses": "Multi-draft writing and revision, guided research using vetted databases, collaborative slides or multimedia explanations, data charting, and teacher-led AI comparison lessons.",
+        "teacherRoleLabel": "Teacher Role",
+        "teacherRole": "Frame the learning goal before devices come out, model the workflow and safety habits, circulate to monitor thinking, and debrief what students learned rather than only collecting a digital product.",
+        "screensDown": null,
+        "digitalCitizenship": "Teach the four pillars explicitly: strong passwords, checking sources, crediting others' work, understanding digital footprints, exploring what AI is, and practicing media balance.",
+        "keyPrinciple": "Shift students from passive consumers to active, reflective creators while keeping teacher framing and offline thinking at the center."
+      },
+      "highQualityExample": {
+        "example": "After conducting a hands-on science experiment and recording notes on paper, small groups graph their class data in a spreadsheet, compare patterns, and present one evidence-backed takeaway with sources credited.",
+        "whyItWorks": "Students think and investigate offline first, then use technology for analysis and visual communication that paper alone makes slower, followed by a teacher-led debrief."
+      },
+      "familyOnePager": {
+        "deviceInOneSentence": "In Grades 3 to 5, students use shared school devices more regularly to create, research, and collaborate under active teacher guidance.",
+        "whatYouShouldSee": [
+          "Devices used for active writing, research, and creative projects rather than endless passive clicking.",
+          "Clear breaks, offline notebooks, group discussions, and hands-on science or math work every day.",
+          "Lessons on strong passwords, crediting sources, digital footprints, media balance, and what AI is (teacher-led only)."
+        ],
+        "whatYouShouldNotSee": [
+          "Devices dominating the whole school day or replacing teacher instruction.",
+          "Students creating personal AI chatbot accounts or using social media for class assignments.",
+          "Personal phones, smartwatches, or wireless earbuds out during the school day."
+        ],
+        "questionToAsk": "How did you use technology to create or check something today, and what did you do offline?",
+        "talkAboutAtHome": [
+          "Review your Family Media Plan together and protect bedtime sleep, outdoor play, and device-free meals (AAP).",
+          "Talk about the difference between passive scrolling and active creating (Common Sense Media).",
+          "Practice spotting unreliable websites and keeping passwords and personal details private (COPPA under-13 rules)."
+        ],
+        "partnershipLine": "Together, we help upper-elementary learners build curiosity, kindness, privacy habits, and healthy balance before adolescence."
+      },
+      "studentSummary": "In Grades 3 to 5, you use school technology to research, write, collaborate, and create. You are building strong habits for passwords, kindness, checking sources, and trying your own ideas first.",
+      "studentHabits": [
+        "Choose active learning and creating on screens, and take eye and movement breaks when planned.",
+        "Keep personal phones, smartwatches, and wireless earbuds turned off and stored away all school day.",
+        "Protect your password and digital footprint; never share private details online.",
+        "Try every task with your own brain first; AI exploration happens only with your teacher leading the class.",
+        "Credit other people's work, check whether sources are trustworthy, and report unkind behavior right away."
+      ],
+      "studentHelp": "Talk to your teacher, school librarian, counselor, or family right away if you see cyberbullying, suspicious links, or anything that feels uncomfortable.",
+      "quickRef": {
+        "tagline": "Expanding skills: create actively, check your sources, and try your own thinking first.",
+        "atSchool": [
+          "Shared classroom devices used purposefully with clear learning goals and built-in breaks (Kit default, set locally).",
+          "Personal devices off and stored bell to bell (Kansas HB 2299).",
+          "Teacher-led AI exploration only: try first, then compare; no independent student AI accounts."
+        ],
+        "atHome": [
+          "Use an AAP Family Media Plan protecting sleep, activity, and device-free meals.",
+          "Shift screen time from passive watching toward creative or interactive learning (Common Sense Media).",
+          "Talk about strong passwords, under-13 privacy rules (COPPA), and checking sources."
+        ],
+        "askFirst": [
+          "Did I try my own thinking before comparing with a digital tool?",
+          "Am I protecting my password, privacy, and digital footprint?",
+          "Did I credit the sources and images I used?"
+        ],
+        "aiRule": "Teacher-led only. No independent student AI use. Try first, then compare together.",
+        "pillarsNote": "Be Safe (passwords, privacy), Be Responsible (credit work, footprints), Be Kind (upstander habits), Be Balanced (media balance)."
+      },
+      "scope": {
+        "isteFocus": "Ages 8 to 11 articulation (approximate): 1.2 Digital Citizen (1.2.a footprint, 1.2.b positive interactions, 1.2.c intentional time, 1.2.d privacy), 1.3 Knowledge Constructor (evaluating sources), 1.6 Creative Communicator.",
+        "commonSenseTopics": "Healthy Habits, Privacy & Safety, Digital Footprint & Identity, Relationships & Communication, Cyberbullying & Online Harms, Information & Media Literacy including introductory AI literacy (Common Sense 3 to 5 lessons).",
+        "learningGoals": [
+          "Distinguish active, transitional, and passive screen use and manage classroom screen breaks.",
+          "Create strong passwords, guard personal data under COPPA under-13 rules, and credit others' work.",
+          "Recognize cyberbullying and practice concrete steps to support peers and report harm.",
+          "Explain what AI is in plain language, why students try first, and how to check facts with reliable sources."
+        ]
+      }
+    },
+    "grades-6-8": {
+      "screenTimeRhythm": "Varies by lesson rather than following a fixed minute quota. Not every lesson uses a device, and daily non-tech time is expected. Classes use explicit 'screens down' or lids-partly-closed cues during discussion, direct instruction, and group work that does not need a laptop. Curriculum-required platforms and assistive technology sit outside daily-use guidance.",
+      "screenTimeHome": "APA Social Media Advisory (2023): in early adolescence (typically ages 10 to 14), adult monitoring and active coaching are advised, with social media literacy training before use. Protect sleep and physical activity and limit social comparison content. Pair with an AAP Family Media Plan.",
+      "deviceModel": "Kit default (set locally): One laptop per student, carried during the school day and stored at school overnight.",
+      "takeHome": "Kit default (set locally): Laptops stay at school overnight by default. Where a district chooses take-home access, Kansas Board Directive 2026-1 requires parent access to the plan and acknowledgment before issuance (by 2028-2029), plus clear responsibilities, tech support, and a family opt-out option (Blue Ribbon Task Force).",
+      "supervision": "The teacher designs tasks that genuinely require the device, enforces screens-down transitions, redirects off-task use calmly, and builds daily non-tech work into the schedule.",
+      "personalDevices": "Constant rule across all grades: turned off and securely stored away bell to bell (Kansas 2026 HB 2299 Sec. 2; narrow IEP/504/physician exceptions only; families reached via school-designated phone).",
+      "accountsAndFiltering": "Kit default (set locally): Individual district accounts with district email and collaboration tools, supervised access to district-approved AI tools, moderate CIPA-compliant filter with safe search enforced, and strict no-bypassing rules. Kansas HB 2299 Sec. 3 bars staff from private social media DMs or requiring social media; APA advises adult monitoring in early adolescence.",
+      "digitalCitizenship": "Four pillars (Be Safe, Be Responsible, Be Kind, Be Balanced): cyberbullying prevention, privacy, AI literacy, media literacy (persuasive design and algorithms), healthy screen habits, and academic integrity (Common Sense 6 to 8 lessons; ISTE 1.2 and 1.3; APA 2023 and 2025).",
+      "aiUse": "Kit default (set locally): Students learn how AI makes answers, how to spot AI-made content, and when AI is the wrong tool. Supervised classroom use of district-approved tools only; students must say when AI helped. Prohibit AI companions and simulated human relationships (APA 2025).",
+      "supervisionWellness": "Screen for signs of problematic media use (APA Rec. 6), enforce screens-down classroom norms, share parental controls and oversight options with families (Blue Ribbon Task Force), and maintain district MDM, filtering, and app vetting (CoSN).",
+      "sources": {
+        "screenTimeRhythm": ["cosn-purposeful", "ks-board", "ks-blueribbon"],
+        "screenTimeHome": ["apa-social", "aap-qa", "aap-fmp"],
+        "deviceModel": ["cosn-purposeful", "ks-board"],
+        "takeHome": ["ks-board", "ks-blueribbon"],
+        "personalDevices": ["ks-hb2299", "cosn-phones"],
+        "accountsAndFiltering": ["cosn-purposeful", "ks-hb2299", "apa-social", "ks-blueribbon"],
+        "digitalCitizenship": ["ks-board", "apa-social", "cse-curriculum", "iste-students"],
+        "aiUse": ["ks-board", "apa-ai", "cse-curriculum"],
+        "supervisionWellness": ["apa-social", "ks-blueribbon", "cosn-purposeful"]
+      },
+      "staffTable": {
+        "dailyUse": "Varies by lesson; not every class period uses a laptop, and daily non-tech learning time is expected. Curriculum-required platforms and IEP/504 assistive tech sit outside discretionary daily-use guidance.",
+        "acceptableUses": "Structured research, drafting and peer feedback, data labs, coding, multimedia presentations, and supervised classroom activities with district-approved AI tools.",
+        "teacherRoleLabel": "Teacher Role",
+        "teacherRole": "Design tasks the laptop genuinely improves, state expectations clearly before devices open, redirect off-task tabs consistently, and build daily offline discussion, labs, and writing into instruction.",
+        "screensDown": "Use a clear 'screens down' or lids-at-45-degrees routine during direct instruction, class discussion, peer talk, and group work that does not require a device.",
+        "digitalCitizenship": "Integrate the four pillars across subjects: cyberbullying prevention, privacy boundaries, persuasive design and algorithms, media literacy, AI verification, healthy screen habits, and academic integrity.",
+        "keyPrinciple": "Build developing independence inside strong human guardrails: clear screens-down cues, active redirection, honest AI disclosure, and daily offline connection."
+      },
+      "highQualityExample": {
+        "example": "In social studies, students debate a historical primary source with laptops closed ('screens down'), then open devices for 15 minutes to fact-check two modern articles using lateral reading and record their source checks.",
+        "whyItWorks": "Separates face-to-face thinking from targeted digital verification so the laptop sharpens information literacy without pulling attention away from class discussion."
+      },
+      "familyOnePager": {
+        "deviceInOneSentence": "In Grades 6 to 8, each student uses an individual school laptop during the school day (stored at school overnight by Kit default) while building independence and focus.",
+        "whatYouShouldSee": [
+          "Laptops used when they add clear learning value, paired with daily offline discussions, labs, and 'screens down' routines.",
+          "Bell-to-bell storage of personal phones, smartwatches, and wireless earbuds (Kansas HB 2299).",
+          "Explicit teaching on cyberbullying, privacy, persuasive algorithms, media literacy, and supervised, honest use of approved AI tools."
+        ],
+        "whatYouShouldNotSee": [
+          "Every class period glued to screens with no face-to-face talk or hands-on work.",
+          "Students bypassing school filters, using unapproved AI chatbots or companions, or teachers messaging students privately on social media.",
+          "Unmonitored social media access without family coaching during early adolescence (APA advises adult monitoring for ages 10 to 14)."
+        ],
+        "questionToAsk": "Which classes had 'screens down' today, and how did you stay focused when laptops were open?",
+        "talkAboutAtHome": [
+          "APA (2023) advises active adult monitoring and social media literacy coaching during early adolescence (ages 10 to 14).",
+          "Protect sleep and physical activity: charge personal devices outside the bedroom overnight and limit social comparison feeds (APA).",
+          "Talk openly about AI boundaries (APA 2025): chatbots are software tools, never human friends or medical/mental health counselors."
+        ],
+        "partnershipLine": "Early adolescence is a pivotal window; steady routines at school and engaged coaching at home help students stay in charge of their attention and well-being."
+      },
+      "studentSummary": "In Grades 6 to 8, you carry a school laptop during the day and build real independence. You will practice screens-down focus, spot persuasive algorithms, follow approved AI rules honestly, and protect your privacy and sleep.",
+      "studentHabits": [
+        "Follow 'screens down' cues right away during discussion, direct instruction, and offline group work.",
+        "Keep personal phones, smartwatches, and wireless earbuds turned off and stored away bell to bell.",
+        "Use only district-approved AI tools when your teacher allows them, verify facts, and say clearly when AI helped.",
+        "Never bypass school filters, share private data, or treat AI chatbots as human companions.",
+        "Notice how algorithms and notifications compete for your attention, protect your sleep, and report cyberbullying."
+      ],
+      "studentHelp": "Reach out to a teacher, school counselor, administrator, or trusted family adult if online pressure, cyberbullying, or screen habits feel overwhelming. Asking early helps.",
+      "quickRef": {
+        "tagline": "Developing independence: stay in control of focus, spot algorithms, and disclose AI honestly.",
+        "atSchool": [
+          "One laptop per student carried during the day, staying at school overnight (Kit default, set locally).",
+          "Daily non-tech time and 'screens down' cues during talk and offline group work.",
+          "Personal devices off and stored bell to bell (Kansas HB 2299); no bypassing school filters."
+        ],
+        "atHome": [
+          "APA (2023) advises adult monitoring and social media literacy coaching for ages 10 to 14.",
+          "Protect sleep and physical activity; limit social comparison feeds and charge phones outside bedrooms.",
+          "Review district family oversight options and talk about healthy AI boundaries (APA 2025)."
+        ],
+        "askFirst": [
+          "Does this task need my laptop right now, or should my screen be down?",
+          "Did my teacher allow an approved AI tool here, and how will I verify and disclose help?",
+          "Is an app or feed using persuasive design to keep me scrolling longer than I chose?"
+        ],
+        "aiRule": "Supervised use of approved tools only. Learn how AI works, spot AI content, and always say when AI helped.",
+        "pillarsNote": "Be Safe (privacy, no filter bypass), Be Responsible (academic integrity, AI honesty), Be Kind (stop cyberbullying), Be Balanced (screens down, protect sleep)."
+      },
+      "scope": {
+        "isteFocus": "Ages 12 to 14 articulation; Grade 6 straddles ages 8 to 11 (approximate): 1.2 Digital Citizen (1.2.a to 1.2.d), 1.3 Knowledge Constructor, 1.4 Innovative Designer, 1.6 Creative Communicator.",
+        "commonSenseTopics": "All six topic areas (Healthy Habits, Privacy & Safety, Digital Footprint & Identity, Relationships & Communication, Cyberbullying & Online Harms, Information & Media Literacy) plus AI literacy (Common Sense 6 to 8 lessons).",
+        "learningGoals": [
+          "Analyze how persuasive design, notifications, and recommendation algorithms influence attention and mood.",
+          "Apply social media literacy before opening accounts and maintain privacy and consent boundaries.",
+          "Evaluate AI outputs for errors, distinguish approved classroom AI from prohibited companions, and disclose AI help.",
+          "Follow screens-down norms, recognize signs of problematic screen use, and seek adult support early."
+        ]
+      }
+    },
+    "grades-9-12": {
+      "screenTimeRhythm": "Fluid by subject and balanced across the week rather than measured in daily minutes. Some days are tech-heavy (labs, coding, research) while others are intentionally low-tech (seminars, Socratic discussions, hands-on labs, performances). Screens-down norms still apply during conversation and offline work. Assistive technology and required platforms sit outside daily-use guidance.",
+      "screenTimeHome": "APA Social Media Advisory (2023): gradually increase youth autonomy as developmental readiness grows, balanced with privacy and open communication. Continue protecting sleep, physical activity, and mental well-being alongside an AAP Family Media Plan.",
+      "deviceModel": "Kit default (set locally): One laptop per student, carried during the school day and taken home to support research, technical workflows, and college/career readiness (CoSN).",
+      "takeHome": "Kit default (set locally): Take-home access with parent/guardian access to the plan and acknowledgment prior to issuance (required in Kansas by 2028-2029 under Directive 2026-1), clear student and parent care responsibilities, tech support resources, and a family opt-out process (Blue Ribbon Task Force).",
+      "supervision": "The teacher coaches students to decide when a device is the right tool and when an offline method is stronger, states assignment AI use levels (0 to 3), and checks learning through process and conversation.",
+      "personalDevices": "Constant rule across all grades: turned off and securely stored away bell to bell (Kansas 2026 HB 2299 Sec. 2; exceptions only for IEP, 504, or physician-approved medical necessity of last resort; statute does not apply to travel to off-site CTE, postsecondary, or work-based learning, or to virtual schools).",
+      "accountsAndFiltering": "Kit default (set locally): Full district accounts including approved external collaboration tools and broader research access, while maintaining CIPA-compliant filtering and district cybersecurity safeguards (CoSN). Kansas HB 2299 Sec. 3 bars staff private social media DMs or requiring social media; official board-approved one-way public announcements are permitted.",
+      "digitalCitizenship": "Four pillars (Be Safe, Be Responsible, Be Kind, Be Balanced): digital identity, ethical AI, rigorous information literacy, professional communication, youth likeness protection (APA 2025), and college and career expectations (Common Sense 9 to 12; ISTE 1.1 to 1.7).",
+      "aiUse": "Kit default (set locally): AI as a transparent thinking partner governed by explicit assignment AI Use Levels 0 to 3 (0 = no AI, 1 = brainstorming/planning, 2 = feedback/revision on student draft, 3 = guided co-creation with full AI-use statement and student judgment). Students state what AI helped with, how they checked it, and what part is theirs. Protect privacy and likenesses; never rely on AI for unverified health advice or simulated relationships (APA 2025).",
+      "supervisionWellness": "Student self-regulation, periodic wellness check-ins, screening and referral pathways for problematic media use (APA Rec. 6), and district cybersecurity, filtering, and app vetting (CoSN).",
+      "sources": {
+        "screenTimeRhythm": ["cosn-purposeful", "ks-board"],
+        "screenTimeHome": ["apa-social", "aap-qa", "aap-fmp"],
+        "deviceModel": ["cosn-purposeful", "ks-board"],
+        "takeHome": ["ks-board", "ks-blueribbon"],
+        "personalDevices": ["ks-hb2299", "cosn-phones"],
+        "accountsAndFiltering": ["cosn-purposeful", "ks-hb2299", "iste-students", "ks-blueribbon"],
+        "digitalCitizenship": ["cse-curriculum", "iste-students", "apa-ai", "ks-board"],
+        "aiUse": ["ks-board", "apa-ai", "cosn-purposeful"],
+        "supervisionWellness": ["apa-social", "apa-ai", "cosn-purposeful"]
+      },
+      "staffTable": {
+        "dailyUse": "Fluid across subjects; balance happens across the week so tech-heavy research, writing, or CTE days pair with seminars, hands-on labs, discussions, and offline problem solving.",
+        "acceptableUses": "College- and career-grade writing, data analysis, CAD/coding, primary-source research, collaborative production, and transparent AI-supported inquiry governed by Assignment Levels 0 to 3.",
+        "teacherRoleLabel": "Teacher Role",
+        "teacherRole": "Coach students to judge when technology helps and when offline work is stronger, label every assignment with an AI Use Level (0 to 3), and evaluate learning through process, drafts, and dialogue rather than standalone AI detectors.",
+        "screensDown": "Use intentional 'screens down' norms during Socratic seminars, peer critique, lab briefings, and class discussions where full human presence matters.",
+        "digitalCitizenship": "Reinforce the four pillars at an adult-ready level: digital identity and career footprint, ethical AI and likeness consent, rigorous fact-checking, professional communication, and sustainable personal focus.",
+        "keyPrinciple": "Graduate students who can choose the right tool, verify complex claims, use AI transparently and ethically, and protect their own attention and integrity."
+      },
+      "highQualityExample": {
+        "example": "On a Level 2 research essay, students draft their own argument from verified academic sources, use a district-approved AI tool to critique clarity and counterarguments, verify every suggested revision, and submit a brief AI-use statement alongside a live seminar defense.",
+        "whyItWorks": "Builds authentic college and workplace judgment: students own the thesis and evidence, practice transparent AI disclosure, and demonstrate genuine understanding face to face."
+      },
+      "familyOnePager": {
+        "deviceInOneSentence": "In Grades 9 to 12, each student carries an individual school laptop between school and home to build college, career, and civic digital fluency.",
+        "whatYouShouldSee": [
+          "A weekly rhythm mixing research, coding, and digital production with seminars, hands-on labs, and 'screens down' discussions.",
+          "Clear Assignment AI Use Levels (0 to 3) and student AI-use statements showing what AI helped with, how it was checked, and what work is the student's.",
+          "Parent access to the technology plan, family acknowledgment prior to device issuance, tech support info, and opt-out options."
+        ],
+        "whatYouShouldNotSee": [
+          "Personal phones, watches, or earbuds used during the school day (Kansas HB 2299 bell-to-bell rule; off-site CTE/postsecondary travel excluded).",
+          "Unverified AI outputs submitted as original student work or staff contacting students privately on social media.",
+          "AI used for simulated human relationships, unverified medical/mental health advice, or non-consensual likeness generation (APA 2025)."
+        ],
+        "questionToAsk": "How did you decide when to use your laptop or approved AI this week, and when did working offline serve you better?",
+        "talkAboutAtHome": [
+          "APA (2023) recommends gradually expanding autonomy while keeping open conversations about online risks, sleep, and mental well-being.",
+          "Discuss college, scholarship, and employer digital footprints alongside professional email and online communication habits.",
+          "Check in on stress, late-night screen habits, and credible health information versus AI or social media claims (APA 2025)."
+        ],
+        "partnershipLine": "High school is the runway to adult independence; together we coach teenagers to own their focus, integrity, and digital choices."
+      },
+      "studentSummary": "In Grades 9 to 12, you prepare for college, careers, and adult civic life. You manage a take-home laptop, balance digital and offline focus across the week, verify information critically, and use approved AI transparently under Assignment Levels 0 to 3.",
+      "studentHabits": [
+        "Follow 'screens down' norms during seminars, discussions, and labs, and balance tech-heavy days with offline focus.",
+        "Keep personal devices turned off and stored away bell to bell (note statutory exclusions for off-site CTE/postsecondary travel).",
+        "Check the Assignment AI Use Level (0 to 3) before starting, verify every factual claim, and attach an honest AI-use statement.",
+        "Protect personal data, never bypass CIPA filters, and never generate or share non-consensual images or likenesses of peers (APA 2025).",
+        "Monitor your own sleep, stress, and screen habits, verify health claims with trusted sources, and reach out for support early."
+      ],
+      "studentHelp": "Connect with a teacher, counselor, administrator, or trusted adult if you encounter harassment, impersonation, non-consensual media, privacy issues, or tech-related stress.",
+      "quickRef": {
+        "tagline": "Future-ready application: choose the right tool, verify every claim, and lead with integrity.",
+        "atSchool": [
+          "One laptop per student carried at school and taken home with parent acknowledgment and opt-out options (Kit default, set locally).",
+          "Weekly balance across tech-heavy workflows and 'screens down' seminars, labs, and discussions.",
+          "Personal devices off and stored bell to bell (Kansas HB 2299; off-site CTE/postsecondary travel excluded)."
+        ],
+        "atHome": [
+          "Gradually expand self-regulation while keeping open family conversations about sleep, stress, and risks (APA 2023).",
+          "Curate a positive digital footprint and professional communication habits for college and work.",
+          "Never use AI for simulated relationships or unverified health/mental health advice (APA 2025)."
+        ],
+        "askFirst": [
+          "What AI Use Level (0 to 3) did my teacher set, and have I written my AI-use statement?",
+          "Have I verified every citation, claim, and health or news fact independently?",
+          "Am I respecting privacy, consent, others' likenesses, and my own sleep?"
+        ],
+        "aiRule": "AI as a transparent thinking partner: follow Levels 0 to 3 and state what AI helped with, how you checked it, and what part is yours.",
+        "pillarsNote": "Be Safe (security, likeness consent), Be Responsible (AI levels 0 to 3, career identity), Be Kind (professional ethics), Be Balanced (weekly offline rhythm, sleep)."
+      },
+      "scope": {
+        "isteFocus": "Full ISTE Standards for Students (ages 15+); Grade 9 straddles ages 12 to 14 (approximate): 1.1 Empowered Learner through 1.7 Global Collaborator (including 1.2.a to 1.2.d Digital Citizen).",
+        "commonSenseTopics": "All six topic areas (Healthy Habits, Privacy & Safety, Digital Footprint & Identity, Relationships & Communication, Cyberbullying & Online Harms, Information & Media Literacy) plus advanced AI ethics (Common Sense 9 to 12 lessons).",
+        "learningGoals": [
+          "Evaluate complex online claims, algorithmic bias, synthetic media, and health information credibility.",
+          "Use district-approved AI transparently across Assignment Levels 0 to 3 with verified AI-use statements.",
+          "Protect personal data, security credentials, and the digital likenesses and consent rights of peers.",
+          "Manage weekly screen balance, sleep, and digital reputation ready for college, career, and civic life."
+        ]
+      }
+    }
+  }
+}

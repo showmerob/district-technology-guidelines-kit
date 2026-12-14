@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student AI-Use Statement Card | District Technology Guidelines Kit</title>
+  <style>
+    :root { --accent: #0F766E; --accent-bg: #F0FDFA; --accent-border: #99F6E4; }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    @page { size: letter portrait; margin: 0.35in; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.28;
+      color: #0F172A;
+      background: #E2E8F0;
+    }
+    @media screen {
+      body { min-height: 100vh; display: flex; justify-content: center; align-items: flex-start; padding: 20px 14px; }
+      .page { width: 8.5in; min-height: 11in; background: #FFFFFF; padding: 0.35in; display: flex; flex-direction: column; box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16); border-radius: 6px; }
+    }
+    @media print {
+      body { background: #FFFFFF; }
+      .page { width: 100%; min-height: 10.25in; padding: 0; display: flex; flex-direction: column; }
+    }
+    .card-header {
+      background: var(--accent, #0F766E);
+      color: #FFFFFF;
+      border-radius: 10px 10px 0 0;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .badge {
+      display: inline-block;
+      background: #FFFFFF;
+      color: var(--accent, #0F766E);
+      font-size: 8.2pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+    }
+    h1 { font-size: 18pt; font-weight: 800; line-height: 1.12; color: #FFFFFF; }
+    .meta { font-size: 8.5pt; color: rgba(255,255,255,0.9); margin-top: 3px; }
+    .tagline-box {
+      background: rgba(15, 23, 42, 0.22);
+      border: 1.5px solid rgba(255,255,255,0.35);
+      border-radius: 8px;
+      padding: 7px 10px;
+      width: 2.5in;
+      flex-shrink: 0;
+      font-size: 9pt;
+      line-height: 1.25;
+      color: #FFFFFF;
+    }
+    .stripe { height: 5px; background: var(--accent-border, #99F6E4); margin-bottom: 11px; border-radius: 0 0 4px 4px; }
+    main { flex: 1; display: flex; flex-direction: column; gap: 10px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .panel {
+      border: 1.5px solid #CBD5E1;
+      border-top: 4px solid var(--panel-accent, var(--accent, #0F766E));
+      border-radius: 8px;
+      padding: 10px 12px;
+      background: #FFFFFF;
+    }
+    .panel--tint { background: var(--accent-bg, #F0FDFA); border-color: var(--accent-border, #99F6E4); }
+    .panel--rose { background: #FFF1F2; border-color: #FECDD3; --panel-accent: #BE123C; }
+    .panel--green { background: #F0FDF4; border-color: #BBF7D0; --panel-accent: #166534; }
+    .panel--amber { background: #FFFBEB; border-color: #FDE68A; --panel-accent: #B45309; }
+    .panel-head {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 10.5pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--panel-accent, var(--accent, #0F766E));
+      margin-bottom: 6px;
+    }
+    .panel-head svg { width: 18px; height: 18px; flex-shrink: 0; }
+    ul.list, ol.list { padding-left: 16px; display: flex; flex-direction: column; gap: 5px; font-size: 10.2pt; }
+    .big-quote {
+      font-size: 12pt;
+      font-weight: 700;
+      color: #0F172A;
+      line-height: 1.3;
+    }
+    .strip {
+      border-radius: 8px;
+      padding: 9px 12px;
+      border: 1.5px solid #CBD5E1;
+      background: #F8FAFC;
+      font-size: 9.8pt;
+      line-height: 1.28;
+    }
+    .strip strong { color: #0F172A; }
+    .pillars-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+    .pillar-chip {
+      border-radius: 6px;
+      padding: 6px 8px;
+      text-align: center;
+      font-size: 9pt;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+    .card-footer {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1.5px solid #CBD5E1;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 8.2pt;
+      color: #475569;
+    }
+    .card-footer a { color: #0F766E; font-weight: 700; }
+
+    .meta-row { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 10px; margin-bottom: 4px; }
+    .meta-field { border: 1.5px solid #CBD5E1; border-radius: 6px; padding: 7px 10px; font-size: 9.5pt; color: #475569; background: #F8FAFC; }
+    .level-checks { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; border: 1.5px solid #99F6E4; background: #F0FDFA; border-radius: 8px; padding: 8px 12px; font-size: 9.8pt; font-weight: 700; color: #0F172A; }
+    .box-q { border: 1.5px solid #94A3B8; border-top: 4px solid #0F766E; border-radius: 8px; padding: 10px 12px; background: #FFFFFF; }
+    .box-q h2 { font-size: 11pt; color: #0F766E; margin-bottom: 3px; }
+    .box-q p { font-size: 9.2pt; color: #475569; margin-bottom: 10px; }
+    .write-line { border-bottom: 1.25px solid #CBD5E1; height: 24px; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="card-header">
+      <div>
+        <span class="badge">Student Reflection &amp; Disclosure</span>
+        <h1>Student AI-Use Statement Card</h1>
+        <div class="meta">{{DISTRICT_SHORT_NAME}} | Attach when AI is permitted on an assignment | {{SCHOOL_YEAR}}</div>
+      </div>
+      <div class="tagline-box"><strong>Honesty &amp; Ownership</strong><br>State what AI helped with, how you checked it, and what is yours.</div>
+    </header>
+    <div class="stripe" aria-hidden="true"></div>
+
+    <main style="gap:10px">
+      <div class="meta-row">
+        <div class="meta-field"><strong>Student Name:</strong></div>
+        <div class="meta-field"><strong>Course / Assignment:</strong></div>
+        <div class="meta-field"><strong>Date:</strong></div>
+      </div>
+
+      <div class="level-checks">
+        <span>Assignment AI Level:</span>
+        <span>[ ] Level 1: Planning</span>
+        <span>[ ] Level 2: Feedback &amp; Revision</span>
+        <span>[ ] Level 3: Guided Co-Creation</span>
+        <span>Tool Used: _________________</span>
+      </div>
+
+      <section class="box-q">
+        <h2>1. What AI helped with</h2>
+        <p>Name the approved tool you used and the exact step (for example: brainstorming inquiry questions, outlining sections, or checking clarity).</p>
+        <div class="write-line"></div>
+        <div class="write-line"></div>
+        <div class="write-line"></div>
+      </section>
+      <section class="box-q">
+        <h2>2. How I checked and verified it</h2>
+        <p>Describe what you fact-checked against class readings or trusted sources, what errors or weak suggestions you rejected, and what you changed.</p>
+        <div class="write-line"></div>
+        <div class="write-line"></div>
+        <div class="write-line"></div>
+      </section>
+      <section class="box-q">
+        <h2>3. What part is mine</h2>
+        <p>Explain the thesis, analysis, evidence selection, creative choices, and final phrasing that come directly from your own thinking.</p>
+        <div class="write-line"></div>
+        <div class="write-line"></div>
+        <div class="write-line"></div>
+      </section>
+
+      <section class="strip" style="background:#FFFBEB;border-color:#FDE68A">
+        <p style="font-size:9.3pt;color:#334155"><strong>Example: I used [Approved Tool] at Level 2 to check paragraph transitions after writing my full draft. I verified all historical dates against our textbook, rejected two overly vague rewrites, and kept my own argument and evidence.</strong></p>
+      </section>
+    </main>
+
+    <footer class="card-footer">
+      <div>Adapted from District Technology Guidelines Kit, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</div>
+      <div>Approved Tools: {{APPROVED_TOOLS_URL}} | Integrity Policy: {{STUDENT_HANDBOOK_POLICY}}</div>
+    </footer>
+  </div>
+</body>
+</html>
