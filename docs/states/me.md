@@ -35,10 +35,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Maine Learning Results - English Language Arts (2020)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/b4f319c2-1844-11eb-8a57-0242c0a85003) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Maine Learning Results for Social Studies](https://satchelcommons.com/ims/case/v1p0/CFDocuments/42d65f35-8e33-433b-8089-258e7c81b70b) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Maine Learning Results - Mathematics K-12 (2020)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/2094f59e-0e57-11eb-8494-0242c0a84003) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Maine Science Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/80c7e624-8474-4b5a-84b0-c37c9c3d61e8) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Maine Learning Results - English Language Arts (2020)](https://opensalt.net/ims/case/v1p0/CFDocuments/b4f319c2-1844-11eb-8a57-0242c0a85003) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Maine Learning Results for Social Studies](https://opensalt.net/ims/case/v1p0/CFDocuments/42d65f35-8e33-433b-8089-258e7c81b70b) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Maine Learning Results - Mathematics K-12 (2020)](https://opensalt.net/ims/case/v1p0/CFDocuments/2094f59e-0e57-11eb-8494-0242c0a84003) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Maine Science Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/80c7e624-8474-4b5a-84b0-c37c9c3d61e8) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Maine Standards
 
@@ -75,9 +75,9 @@ Matched **8** related statement(s) across K-12. Mapped kit pages: [Staff Guideli
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.2.9-D.b](https://satchelcommons.com/ims/case/v1p0/CFItems/eaede4da-2e9c-11eb-a55f-0242c0a85003) | Grades 9-12 | English Language Arts | Use technology and ongoing feedback, including new arguments and information, to produce increasingly dynamic writing products. |
-| [W.2.5.b](https://satchelcommons.com/ims/case/v1p0/CFItems/8335077a-2c3e-11eb-8330-0242c0a85003) | Grades 3-5 | English Language Arts | With some guidance and support from adults, use technology to produce writing, as well as to interact and collaborate with others. |
-| [W.2.2.b](https://satchelcommons.com/ims/case/v1p0/CFItems/d26b07be-25a3-11eb-9e26-0242c0a85003) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including peer collaboration |
+| [W.2.9-D.b](https://opensalt.net/ims/case/v1p0/CFItems/eaede4da-2e9c-11eb-a55f-0242c0a85003) | Grades 9-12 | English Language Arts | Use technology and ongoing feedback, including new arguments and information, to produce increasingly dynamic writing products. |
+| [W.2.5.b](https://opensalt.net/ims/case/v1p0/CFItems/8335077a-2c3e-11eb-8330-0242c0a85003) | Grades 3-5 | English Language Arts | With some guidance and support from adults, use technology to produce writing, as well as to interact and collaborate with others. |
+| [W.2.2.b](https://opensalt.net/ims/case/v1p0/CFItems/d26b07be-25a3-11eb-9e26-0242c0a85003) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including peer collaboration |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -87,9 +87,9 @@ Matched **8** related statement(s) across K-12. Mapped kit pages: [K-12 Scope an
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [L.4.3.d](https://satchelcommons.com/ims/case/v1p0/CFItems/d1ac533e-2a56-11eb-9079-0242c0a85003) | Grades 3-5 | English Language Arts | Use glossaries or beginning dictionaries, both print and digital, to determine or clarify the precise meaning of key words and phrases. |
-| [L.4.2.e](https://satchelcommons.com/ims/case/v1p0/CFItems/fe9b8600-25a4-11eb-af53-0242c0a85003) | Grades 1-2 | English Language Arts | Use glossaries and beginning dictionaries, both print and digital, to determine or clarify the meaning of words and phrases. |
-| [L.4.5.c](https://satchelcommons.com/ims/case/v1p0/CFItems/831d1bce-2c3e-11eb-a317-0242c0a85003) | Grades 3-5 | English Language Arts | Consult reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation and determine or clarify the precise meaning of key words and phrases. |
+| [L.4.3.d](https://opensalt.net/ims/case/v1p0/CFItems/d1ac533e-2a56-11eb-9079-0242c0a85003) | Grades 3-5 | English Language Arts | Use glossaries or beginning dictionaries, both print and digital, to determine or clarify the precise meaning of key words and phrases. |
+| [L.4.2.e](https://opensalt.net/ims/case/v1p0/CFItems/fe9b8600-25a4-11eb-af53-0242c0a85003) | Grades 1-2 | English Language Arts | Use glossaries and beginning dictionaries, both print and digital, to determine or clarify the meaning of words and phrases. |
+| [L.4.5.c](https://opensalt.net/ims/case/v1p0/CFItems/831d1bce-2c3e-11eb-a317-0242c0a85003) | Grades 3-5 | English Language Arts | Consult reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation and determine or clarify the precise meaning of key words and phrases. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -99,9 +99,9 @@ Matched **7** related statement(s) across K-12. Mapped kit pages: [Daily Use & S
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SL.2.4.a](https://satchelcommons.com/ims/case/v1p0/CFItems/18d4a1e6-2c0d-11eb-a709-0242c0a85003) | Grades 3-5 | English Language Arts | Paraphrase portions of a text read aloud or information presented in diverse media and formats. |
-| [SL.2.3.a](https://satchelcommons.com/ims/case/v1p0/CFItems/d1b0331e-2a56-11eb-9f6c-0242c0a85003) | Grades 3-5 | English Language Arts | Determine the main ideas and supporting details of a text read aloud or information presented in diverse media and formats. |
-| [SL.2.1.a](https://satchelcommons.com/ims/case/v1p0/CFItems/963cfaf0-24df-11eb-9fa3-0242c0a85003) | Grades 1-2 | English Language Arts | Ask and answer questions about key details in a text read aloud or information presented orally or through other media. |
+| [SL.2.4.a](https://opensalt.net/ims/case/v1p0/CFItems/18d4a1e6-2c0d-11eb-a709-0242c0a85003) | Grades 3-5 | English Language Arts | Paraphrase portions of a text read aloud or information presented in diverse media and formats. |
+| [SL.2.3.a](https://opensalt.net/ims/case/v1p0/CFItems/d1b0331e-2a56-11eb-9f6c-0242c0a85003) | Grades 3-5 | English Language Arts | Determine the main ideas and supporting details of a text read aloud or information presented in diverse media and formats. |
+| [SL.2.1.a](https://opensalt.net/ims/case/v1p0/CFItems/963cfaf0-24df-11eb-9fa3-0242c0a85003) | Grades 1-2 | English Language Arts | Ask and answer questions about key details in a text read aloud or information presented orally or through other media. |
 
 ### Technology and its impact on society (Social Studies)
 

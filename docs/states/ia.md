@@ -35,10 +35,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Iowa English Language Arts & Literacy in History/Social Studies, Science, and Technical Subjects (2024)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/466ed0fb-5e62-4f64-a859-266baafec15a) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Iowa Academic Standards for Social Studies (2026)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/99c31d61-0e8b-4c7c-af97-6a239d21f48f) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Iowa Academic Standards for Mathematics (2024)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/df958208-cf73-47dc-bd23-cb4a58b886ba) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Iowa Academic Standards for Science (2025)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/2ce4747e-1309-441b-af1c-4a12bde27d57) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Iowa English Language Arts & Literacy in History/Social Studies, Science, and Technical Subjects (2024)](https://educate.iowa.gov/media/8158/download?inline=) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Iowa Academic Standards for Social Studies (2026)](https://educate.iowa.gov/media/5527/download?inline) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Iowa Academic Standards for Mathematics (2024)](https://educate.iowa.gov/media/9845/download?inline=) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Iowa Academic Standards for Science (2025)](https://opensalt.net/ims/case/v1p0/CFDocuments/2ce4747e-1309-441b-af1c-4a12bde27d57) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Iowa Standards
 
@@ -75,9 +75,9 @@ Matched **14** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [WHST.11-12.6](https://satchelcommons.com/ims/case/v1p0/CFItems/b5286bc8-b27e-4b35-aa5d-a06893611e97) | Grades 9-12 | English Language Arts | Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
-| [W.1.6](https://satchelcommons.com/ims/case/v1p0/CFItems/388633a1-7b88-418d-977f-86c723c1fbd8) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
-| [WHST.9-10.6](https://satchelcommons.com/ims/case/v1p0/CFItems/91feab5e-7470-4509-bfdc-5b68ebdce214) | Grades 9-12 | English Language Arts | Use technology to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically. |
+| [WHST.11-12.6](https://educate.iowa.gov/media/8158/download?inline=) | Grades 9-12 | English Language Arts | Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [W.1.6](https://educate.iowa.gov/media/8158/download?inline=) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
+| [WHST.9-10.6](https://educate.iowa.gov/media/8158/download?inline=) | Grades 9-12 | English Language Arts | Use technology to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -87,9 +87,9 @@ Matched **21** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [WHST.11-12.8](https://satchelcommons.com/ims/case/v1p0/CFItems/5298e783-63b4-4b83-a8e5-c0b432c91aae) | Grades 9-12 | English Language Arts | Gather relevant information from multiple credible primary and secondary print and digital sources, using advanced searches effectively; assess the strengths and limitations of each source in terms of the specific task, purpose, and audience, including recognition of bias; integrate information into |
-| [W.1.6](https://satchelcommons.com/ims/case/v1p0/CFItems/388633a1-7b88-418d-977f-86c723c1fbd8) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
-| [WHST.6-8.8](https://satchelcommons.com/ims/case/v1p0/CFItems/304f9353-655a-4c67-944b-dcfe996fbf55) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation. |
+| [WHST.11-12.8](https://educate.iowa.gov/media/8158/download?inline=) | Grades 9-12 | English Language Arts | Gather relevant information from multiple credible primary and secondary print and digital sources, using advanced searches effectively; assess the strengths and limitations of each source in terms of the specific task, purpose, and audience, including recognition of bias; integrate information into |
+| [W.1.6](https://educate.iowa.gov/media/8158/download?inline=) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
+| [WHST.6-8.8](https://educate.iowa.gov/media/8158/download?inline=) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -99,9 +99,9 @@ Matched **25** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [RH.11-12.7](https://satchelcommons.com/ims/case/v1p0/CFItems/4ccdee23-62f8-472b-a642-0d7b6aea3965) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, as well as in words) in order to address a question or solve a problem. |
-| [WHST.6-8.6](https://satchelcommons.com/ims/case/v1p0/CFItems/113ff622-e0b9-44c2-beb7-d47f12912834) | Grades 6-8 | English Language Arts | Use technology to produce and publish writing to interact and collaborate with others through a variety of media to present the relationships between information and ideas efficiently. |
-| [SL.11-12.5](https://satchelcommons.com/ims/case/v1p0/CFItems/c8ea2273-ec2c-4c71-8a84-0627bc45ee88) | Grades 9-12 | English Language Arts | Make strategic use of digital media (e.g., textual, graphical, audio, visual, and interactive elements) in presentations to enhance understanding of findings, reasoning, and evidence and to add interest. |
+| [RH.11-12.7](https://educate.iowa.gov/media/8158/download?inline=) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, as well as in words) in order to address a question or solve a problem. |
+| [WHST.6-8.6](https://educate.iowa.gov/media/8158/download?inline=) | Grades 6-8 | English Language Arts | Use technology to produce and publish writing to interact and collaborate with others through a variety of media to present the relationships between information and ideas efficiently. |
+| [SL.11-12.5](https://educate.iowa.gov/media/8158/download?inline=) | Grades 9-12 | English Language Arts | Make strategic use of digital media (e.g., textual, graphical, audio, visual, and interactive elements) in presentations to enhance understanding of findings, reasoning, and evidence and to add interest. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -111,9 +111,9 @@ Matched **10** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SS.9-12.WH.32](https://satchelcommons.com/ims/case/v1p0/CFItems/f4251ccc-96e5-4cb8-a959-03967a67c953) | Grades 9-12 | Social Studies | Analyze how new technology contributed to the major turning points in World War I and World War II. |
-| [SS.9-12.US.8](https://satchelcommons.com/ims/case/v1p0/CFItems/fe7c6682-5bfc-4787-a415-e6d2f443c644) | Grades 9-12 | Social Studies | Evaluate the impact of inventions and technological innovations on American society and culture. |
-| [SS.6.50](https://satchelcommons.com/ims/case/v1p0/CFItems/2c604d5a-791d-4409-919a-eab75bee0d11) | Grades 6-8 | Social Studies | Summarize major technological innovations of the Renaissance and their impacts on society |
+| [SS.9-12.WH.32](https://educate.iowa.gov/media/5527/download?inline) | Grades 9-12 | Social Studies | Analyze how new technology contributed to the major turning points in World War I and World War II. |
+| [SS.9-12.US.8](https://educate.iowa.gov/media/5527/download?inline) | Grades 9-12 | Social Studies | Evaluate the impact of inventions and technological innovations on American society and culture. |
+| [SS.6.50](https://educate.iowa.gov/media/5527/download?inline) | Grades 6-8 | Social Studies | Summarize major technological innovations of the Renaissance and their impacts on society |
 
 ### Explicit artificial intelligence references
 

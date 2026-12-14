@@ -196,10 +196,23 @@
           <h1 class="page-title">Changelog</h1>
         </div>
         
-        
+        <nav class="page-toc" aria-label="On this page">
+  <h2 class="page-toc-title">On this page</h2>
+  <ul class="page-toc-list">
+    <li><a class="page-toc-link" href="#unreleased">[Unreleased]</a></li>
+<li><a class="page-toc-link" href="#0-2-0-2026-12-13">[0.2.0] - 2026-12-13</a></li>
+<li><a class="page-toc-link" href="#0-1-0-2026-12-13">[0.1.0] - 2026-12-13</a></li>
+  </ul>
+</nav>
         <div class="doc-content">
 <p>All notable changes to the District Technology Guidelines Kit are documented in this file.</p>
 <p>The format is based on <a href="https://keepachangelog.com/en/1.1.0/" rel="noopener">Keep a Changelog<span class="external-indicator" aria-hidden="true">&#8599;</span><span class="sr-only"> (opens external site)</span></a>.</p>
+<h2 id="unreleased">[Unreleased]<a class="heading-anchor" href="#unreleased" aria-label="Link to section: [Unreleased]">#</a></h2>
+<h3 id="fixed">Fixed<a class="heading-anchor" href="#fixed" aria-label="Link to section: Fixed">#</a></h3>
+<ul>
+<li>State alignment pages: replaced about 500 dead standards links (CASE records on the bare satchelcommons.com host now return 404). Each record now points to a verified working CASE record (the state&#39;s own Satchel Commons or CommonGood host where it still exists, otherwise the public OpenSALT CASE resolver). Where a record no longer exists anywhere, the link goes to the state education agency&#39;s official standards page.</li>
+<li>tools/refresh-learning-commons.mjs now applies data/case-link-map.json so a data refresh does not bring the dead links back.</li>
+</ul>
 <h2 id="0-2-0-2026-12-13">[0.2.0] - 2026-12-13<a class="heading-anchor" href="#0-2-0-2026-12-13" aria-label="Link to section: [0.2.0] - 2026-12-13">#</a></h2>
 <h3 id="added">Added<a class="heading-anchor" href="#added" aria-label="Link to section: Added">#</a></h3>
 <ul>

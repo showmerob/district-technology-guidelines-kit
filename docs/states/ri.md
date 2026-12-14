@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Rhode Island Core Standards for English Language Arts/Literacy (2021)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/552d4bf4-6675-11ec-b0ca-0242ac1c0003) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Rhode Island Social Studies Standards (2023)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/a40eb59d-b230-4326-b83b-f24760df58d1) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Rhode Island Core Standards for Mathematics (2021)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/7fa2ac78-4b98-11ec-bd09-0242ac1a0003) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Rhode Island Next Generation Science Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/1d1396c5-4a7a-48e6-9692-52082cee29f8) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Rhode Island Core Standards for English Language Arts/Literacy (2021)](https://opensalt.net/ims/case/v1p0/CFDocuments/552d4bf4-6675-11ec-b0ca-0242ac1c0003) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Rhode Island Social Studies Standards (2023)](https://opensalt.net/ims/case/v1p0/CFDocuments/a40eb59d-b230-4326-b83b-f24760df58d1) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Rhode Island Core Standards for Mathematics (2021)](https://opensalt.net/ims/case/v1p0/CFDocuments/7fa2ac78-4b98-11ec-bd09-0242ac1a0003) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Rhode Island Next Generation Science Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/1d1396c5-4a7a-48e6-9692-52082cee29f8) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Rhode Island Standards
 
@@ -74,9 +74,9 @@ Matched **22** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.9-10.6](https://satchelcommons.com/ims/case/v1p0/CFItems/962ec92a-6675-11ec-b05d-0242ac1c0003) | Grades 9-12 | English Language Arts | Use technology, including current Web-based communication platforms, to produce, publish, and update individual or shared writing products, taking advantage of technology’s capacity to link to other information and to display information flexibility and dynamically. |
-| [W.5.6](https://satchelcommons.com/ims/case/v1p0/CFItems/958f643e-6675-11ec-9790-0242ac1c0003) | Grades 3-5 | English Language Arts | Use technology, including current Web-based communication platforms, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of two pages in a single sitting. |
-| [SSHS.USII.8.4](https://satchelcommons.com/ims/case/v1p0/CFItems/c490ab43-c33c-4f94-9897-4b2e418707e3) | Grades 9-12 | Social Studies | **The internet and the connected society** Argue the ways the proliferation of online interactions both benefits global interconnectedness and contributes to the American political divide |
+| [W.9-10.6](https://opensalt.net/ims/case/v1p0/CFItems/962ec92a-6675-11ec-b05d-0242ac1c0003) | Grades 9-12 | English Language Arts | Use technology, including current Web-based communication platforms, to produce, publish, and update individual or shared writing products, taking advantage of technology’s capacity to link to other information and to display information flexibility and dynamically. |
+| [W.5.6](https://opensalt.net/ims/case/v1p0/CFItems/958f643e-6675-11ec-9790-0242ac1c0003) | Grades 3-5 | English Language Arts | Use technology, including current Web-based communication platforms, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of two pages in a single sitting. |
+| [SSHS.USII.8.4](https://opensalt.net/ims/case/v1p0/CFItems/c490ab43-c33c-4f94-9897-4b2e418707e3) | Grades 9-12 | Social Studies | **The internet and the connected society** Argue the ways the proliferation of online interactions both benefits global interconnectedness and contributes to the American political divide |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **46** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.9-10.8](https://satchelcommons.com/ims/case/v1p0/CFItems/962f93fa-6675-11ec-ace7-0242ac1c0003) | Grades 9-12 | English Language Arts | When conducting research, gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the usefulness of each source in answering the research question; integrate information into the text selectively to maintain the flow of ideas, av |
-| [L.11-12.4.c](https://satchelcommons.com/ims/case/v1p0/CFItems/9662329c-6675-11ec-9c49-0242ac1c0003) | Grades 9-12 | English Language Arts | Consult general and specialized reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning, its part of speech, its etymology, or its standard usage. |
-| [W.11-12.8](https://satchelcommons.com/ims/case/v1p0/CFItems/9658ecb4-6675-11ec-b56b-0242ac1c0003) | Grades 9-12 | English Language Arts | When conducting research, gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the strength and limitations of each source in terms of the task, purpose, and audience; integrate information into the text selectively to maintai |
+| [W.9-10.8](https://opensalt.net/ims/case/v1p0/CFItems/962f93fa-6675-11ec-ace7-0242ac1c0003) | Grades 9-12 | English Language Arts | When conducting research, gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the usefulness of each source in answering the research question; integrate information into the text selectively to maintain the flow of ideas, av |
+| [L.11-12.4.c](https://opensalt.net/ims/case/v1p0/CFItems/9662329c-6675-11ec-9c49-0242ac1c0003) | Grades 9-12 | English Language Arts | Consult general and specialized reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning, its part of speech, its etymology, or its standard usage. |
+| [W.11-12.8](https://opensalt.net/ims/case/v1p0/CFItems/9658ecb4-6675-11ec-b56b-0242ac1c0003) | Grades 9-12 | English Language Arts | When conducting research, gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the strength and limitations of each source in terms of the task, purpose, and audience; integrate information into the text selectively to maintai |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **40** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [RI.11-12.7](https://satchelcommons.com/ims/case/v1p0/CFItems/965043a2-6675-11ec-ba43-0242ac1c0003) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in different media or formats (e.g., in charts, graphs, photographs, videos, or maps) as well as in words in order to address a question or solve a problem. |
-| [SL.9-10.5](https://satchelcommons.com/ims/case/v1p0/CFItems/9634028c-6675-11ec-934b-0242ac1c0003) | Grades 9-12 | English Language Arts | Make strategic use of digital media (e.g., audio, visual, and interactive elements) in presentations to enhance understanding of findings, reasoning, and evidence and to add interest. |
-| [SLCA.9-10.2](https://satchelcommons.com/ims/case/v1p0/CFItems/2a659894-730a-11ec-b230-0242ac1c0003) | Grades 9-12 | English Language Arts | Integrate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, orally) evaluating the credibility and accuracy of each source. |
+| [RI.11-12.7](https://opensalt.net/ims/case/v1p0/CFItems/965043a2-6675-11ec-ba43-0242ac1c0003) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in different media or formats (e.g., in charts, graphs, photographs, videos, or maps) as well as in words in order to address a question or solve a problem. |
+| [SL.9-10.5](https://opensalt.net/ims/case/v1p0/CFItems/9634028c-6675-11ec-934b-0242ac1c0003) | Grades 9-12 | English Language Arts | Make strategic use of digital media (e.g., audio, visual, and interactive elements) in presentations to enhance understanding of findings, reasoning, and evidence and to add interest. |
+| [SLCA.9-10.2](https://opensalt.net/ims/case/v1p0/CFItems/2a659894-730a-11ec-b230-0242ac1c0003) | Grades 9-12 | English Language Arts | Integrate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, orally) evaluating the credibility and accuracy of each source. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **6** related statement(s) across K-12. Mapped kit pages: [K-12 Scope an
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SSHS.WHI.3.3](https://satchelcommons.com/ims/case/v1p0/CFItems/ee9f0a4c-235c-4821-993f-7ea0c9fc2be4) | Grades 9-12 | Social Studies | **Developments and expansion of ancient Greece** Argue the impacts major social and technological innovations of ancient Greece had throughout history |
-| [SSHS.USI.5.2](https://satchelcommons.com/ims/case/v1p0/CFItems/2fd6b6c9-8bf2-412c-8369-a2442c3ede7e) | Grades 9-12 | Social Studies | **Transformations of the Market Revolution** Argue the impacts of technological and financial developments and the expansion of markets in the Early Republic Era |
-| [SSHS.WHI.2.3](https://satchelcommons.com/ims/case/v1p0/CFItems/ca830479-3fab-4217-8c30-2b08e956f16b) | Grades 9-12 | Social Studies | **Major empires and achievements of ancient India** Argue the impact of technological achievements during the Gupta Golden Age on political, social, and economic developments in ancient India and on modern history |
+| [SSHS.WHI.3.3](https://opensalt.net/ims/case/v1p0/CFItems/ee9f0a4c-235c-4821-993f-7ea0c9fc2be4) | Grades 9-12 | Social Studies | **Developments and expansion of ancient Greece** Argue the impacts major social and technological innovations of ancient Greece had throughout history |
+| [SSHS.USI.5.2](https://opensalt.net/ims/case/v1p0/CFItems/2fd6b6c9-8bf2-412c-8369-a2442c3ede7e) | Grades 9-12 | Social Studies | **Transformations of the Market Revolution** Argue the impacts of technological and financial developments and the expansion of markets in the Early Republic Era |
+| [SSHS.WHI.2.3](https://opensalt.net/ims/case/v1p0/CFItems/ca830479-3fab-4217-8c30-2b08e956f16b) | Grades 9-12 | Social Studies | **Major empires and achievements of ancient India** Argue the impact of technological achievements during the Gupta Golden Age on political, social, and economic developments in ancient India and on modern history |
 
 ### Explicit artificial intelligence references
 

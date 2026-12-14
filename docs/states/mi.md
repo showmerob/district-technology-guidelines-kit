@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Michigan K-12 Standards English Language Arts](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c648bb7e-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Michigan K-12 Standards for Social Studies](https://satchelcommons.com/ims/case/v1p0/CFDocuments/d3ef043f-ddf4-4712-ab31-b89be5065bfa) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Michigan K-12 Standards Mathematics](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c648c128-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Michigan Science Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/21a7b3e7-b673-4d16-bece-54aee3f11749) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Michigan K-12 Standards English Language Arts](https://opensalt.net/ims/case/v1p0/CFDocuments/c648bb7e-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Michigan K-12 Standards for Social Studies](https://opensalt.net/ims/case/v1p0/CFDocuments/d3ef043f-ddf4-4712-ab31-b89be5065bfa) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Michigan K-12 Standards Mathematics](https://opensalt.net/ims/case/v1p0/CFDocuments/c648c128-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Michigan Science Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/21a7b3e7-b673-4d16-bece-54aee3f11749) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Michigan Standards
 
@@ -74,9 +74,9 @@ Matched **27** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.7.6](https://satchelcommons.com/ims/case/v1p0/CFItems/61bade8b-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and link to and cite sources as well as to interact and collaborate with others, including linking to and citing sources. |
-| [6-G4.2.1](https://satchelcommons.com/ims/case/v1p0/CFItems/52a44501-3971-403e-9596-715525368078) | Grades 6-8 | Social Studies | Identify and describe the advantages, disadvantages, and impacts of different technologies used to transport people and products, and spread ideas throughout the world. |
-| [W.11-12.6](https://satchelcommons.com/ims/case/v1p0/CFItems/61baaa96-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [W.7.6](https://opensalt.net/ims/case/v1p0/CFItems/61bade8b-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and link to and cite sources as well as to interact and collaborate with others, including linking to and citing sources. |
+| [6-G4.2.1](https://opensalt.net/ims/case/v1p0/CFItems/52a44501-3971-403e-9596-715525368078) | Grades 6-8 | Social Studies | Identify and describe the advantages, disadvantages, and impacts of different technologies used to transport people and products, and spread ideas throughout the world. |
+| [W.11-12.6](https://opensalt.net/ims/case/v1p0/CFItems/61baaa96-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **61** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [L.4.4.c](https://satchelcommons.com/ims/case/v1p0/CFItems/6216b36e-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Consult reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation and determine or clarify the precise meaning of key words and phrases. |
-| [W.7.6](https://satchelcommons.com/ims/case/v1p0/CFItems/61bade8b-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and link to and cite sources as well as to interact and collaborate with others, including linking to and citing sources. |
-| [W.7.8](https://satchelcommons.com/ims/case/v1p0/CFItems/61b870db-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation. |
+| [L.4.4.c](https://opensalt.net/ims/case/v1p0/CFItems/6216b36e-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Consult reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation and determine or clarify the precise meaning of key words and phrases. |
+| [W.7.6](https://opensalt.net/ims/case/v1p0/CFItems/61bade8b-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and link to and cite sources as well as to interact and collaborate with others, including linking to and citing sources. |
+| [W.7.8](https://opensalt.net/ims/case/v1p0/CFItems/61b870db-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **36** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [Unnumbered statement](https://satchelcommons.com/ims/case/v1p0/CFItems/0dc4b0f2-8098-47a8-8764-94a6637bfbc7) | Grades 6-8 | Social Studies | Individually and collaboratively, students present a summary of arguments and explanations to others outside the classroom using print and oral technologies (posters, essays, letters, debates, speeches, and reports) and digital technologies (Internet, social media, digital documentary). |
-| [SL.3.2](https://satchelcommons.com/ims/case/v1p0/CFItems/61b7fe83-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Determine the main ideas and supporting details of a text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
-| [RST.11-12.7](https://satchelcommons.com/ims/case/v1p0/CFItems/61b5b79d-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in diverse formats and media (e.g., quantitative data, video, multimedia) in order to address a question or solve a problem. |
+| [Unnumbered statement](https://opensalt.net/ims/case/v1p0/CFItems/0dc4b0f2-8098-47a8-8764-94a6637bfbc7) | Grades 6-8 | Social Studies | Individually and collaboratively, students present a summary of arguments and explanations to others outside the classroom using print and oral technologies (posters, essays, letters, debates, speeches, and reports) and digital technologies (Internet, social media, digital documentary). |
+| [SL.3.2](https://opensalt.net/ims/case/v1p0/CFItems/61b7fe83-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Determine the main ideas and supporting details of a text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
+| [RST.11-12.7](https://opensalt.net/ims/case/v1p0/CFItems/61b5b79d-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in diverse formats and media (e.g., quantitative data, video, multimedia) in order to address a question or solve a problem. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **30** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [Unnumbered statement](https://satchelcommons.com/ims/case/v1p0/CFItems/0dc4b0f2-8098-47a8-8764-94a6637bfbc7) | Grades 6-8 | Social Studies | Individually and collaboratively, students present a summary of arguments and explanations to others outside the classroom using print and oral technologies (posters, essays, letters, debates, speeches, and reports) and digital technologies (Internet, social media, digital documentary). |
-| [6-G4.2.1](https://satchelcommons.com/ims/case/v1p0/CFItems/52a44501-3971-403e-9596-715525368078) | Grades 6-8 | Social Studies | Identify and describe the advantages, disadvantages, and impacts of different technologies used to transport people and products, and spread ideas throughout the world. |
-| [C-5.2.2](https://satchelcommons.com/ims/case/v1p0/CFItems/e204153b-c0ea-4c87-84e8-609ed7f9a9f5) | Grades 9-12 | Social Studies | Analyze how international political, economic, technological, and cultural developments impact U.S. institutions and individuals. |
+| [Unnumbered statement](https://opensalt.net/ims/case/v1p0/CFItems/0dc4b0f2-8098-47a8-8764-94a6637bfbc7) | Grades 6-8 | Social Studies | Individually and collaboratively, students present a summary of arguments and explanations to others outside the classroom using print and oral technologies (posters, essays, letters, debates, speeches, and reports) and digital technologies (Internet, social media, digital documentary). |
+| [6-G4.2.1](https://opensalt.net/ims/case/v1p0/CFItems/52a44501-3971-403e-9596-715525368078) | Grades 6-8 | Social Studies | Identify and describe the advantages, disadvantages, and impacts of different technologies used to transport people and products, and spread ideas throughout the world. |
+| [C-5.2.2](https://opensalt.net/ims/case/v1p0/CFItems/e204153b-c0ea-4c87-84e8-609ed7f9a9f5) | Grades 9-12 | Social Studies | Analyze how international political, economic, technological, and cultural developments impact U.S. institutions and individuals. |
 
 ### Explicit artificial intelligence references
 

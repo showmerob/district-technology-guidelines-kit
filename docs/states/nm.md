@@ -35,10 +35,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [New Mexico Content Standards for English Language Arts](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c648dcb9-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [New Mexico Social Studies Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/31a8f4e3-125e-410e-9cef-4123c66128ce) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [New Mexico Content Standards for Mathematics](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c648e049-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [New Mexico STEM Ready! Science Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/ad431d86-c7f1-4b27-9140-c6e8e71c21bb) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [New Mexico Content Standards for English Language Arts](https://opensalt.net/ims/case/v1p0/CFDocuments/c648dcb9-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [New Mexico Social Studies Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/31a8f4e3-125e-410e-9cef-4123c66128ce) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [New Mexico Content Standards for Mathematics](https://opensalt.net/ims/case/v1p0/CFDocuments/c648e049-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [New Mexico STEM Ready! Science Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/ad431d86-c7f1-4b27-9140-c6e8e71c21bb) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to New Mexico Standards
 
@@ -75,9 +75,9 @@ Matched **23** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.5.6](https://satchelcommons.com/ims/case/v1p0/CFItems/636d20c3-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | With some guidance and support from adults, use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of two pages in a single sitting. |
-| [W.6.6](https://satchelcommons.com/ims/case/v1p0/CFItems/636d2778-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of three pages in a single sitting. |
-| [CCRA.W.6](https://satchelcommons.com/ims/case/v1p0/CFItems/636e8b49-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Use technology, including the Internet, to produce and publish writing and to interact and collaborate with others. |
+| [W.5.6](https://opensalt.net/ims/case/v1p0/CFItems/636d20c3-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | With some guidance and support from adults, use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of two pages in a single sitting. |
+| [W.6.6](https://opensalt.net/ims/case/v1p0/CFItems/636d2778-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of three pages in a single sitting. |
+| [CCRA.W.6](https://opensalt.net/ims/case/v1p0/CFItems/636e8b49-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Use technology, including the Internet, to produce and publish writing and to interact and collaborate with others. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -87,9 +87,9 @@ Matched **71** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SL.9-10.5](https://satchelcommons.com/ims/case/v1p0/CFItems/636b16ce-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Make strategic use of digital media (e.g., textual, graphical, audio, visual, and interactive elements) in presentations to enhance understanding of findings, reasoning, and evidence and to add interest. |
-| [W.5.6](https://satchelcommons.com/ims/case/v1p0/CFItems/636d20c3-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | With some guidance and support from adults, use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of two pages in a single sitting. |
-| [W.9-10.8](https://satchelcommons.com/ims/case/v1p0/CFItems/636b934b-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the usefulness of each source in answering the research question; integrate information into the text selectively to maintain the flow of ideas, avoiding plagiarism and foll |
+| [SL.9-10.5](https://opensalt.net/ims/case/v1p0/CFItems/636b16ce-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Make strategic use of digital media (e.g., textual, graphical, audio, visual, and interactive elements) in presentations to enhance understanding of findings, reasoning, and evidence and to add interest. |
+| [W.5.6](https://opensalt.net/ims/case/v1p0/CFItems/636d20c3-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | With some guidance and support from adults, use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of two pages in a single sitting. |
+| [W.9-10.8](https://opensalt.net/ims/case/v1p0/CFItems/636b934b-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the usefulness of each source in answering the research question; integrate information into the text selectively to maintain the flow of ideas, avoiding plagiarism and foll |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -99,9 +99,9 @@ Matched **52** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SL.9-10.5](https://satchelcommons.com/ims/case/v1p0/CFItems/636b16ce-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Make strategic use of digital media (e.g., textual, graphical, audio, visual, and interactive elements) in presentations to enhance understanding of findings, reasoning, and evidence and to add interest. |
-| [RI.11-12.7](https://satchelcommons.com/ims/case/v1p0/CFItems/63671b7f-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in different media or formats (e.g., visually, quantitatively) as well as in words in order to address a question or solve a problem. |
-| [RH.11-12.7](https://satchelcommons.com/ims/case/v1p0/CFItems/6366ed35-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, as well as in words) in order to address a question or solve a problem. |
+| [SL.9-10.5](https://opensalt.net/ims/case/v1p0/CFItems/636b16ce-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Make strategic use of digital media (e.g., textual, graphical, audio, visual, and interactive elements) in presentations to enhance understanding of findings, reasoning, and evidence and to add interest. |
+| [RI.11-12.7](https://opensalt.net/ims/case/v1p0/CFItems/63671b7f-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in different media or formats (e.g., visually, quantitatively) as well as in words in order to address a question or solve a problem. |
+| [RH.11-12.7](https://opensalt.net/ims/case/v1p0/CFItems/6366ed35-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, as well as in words) in order to address a question or solve a problem. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -111,9 +111,9 @@ Matched **23** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [9-12.Geo.9](https://satchelcommons.com/ims/case/v1p0/CFItems/d179c970-296c-4867-87a2-4773122ca21d) | Grades 9-12 | Social Studies | Present adaptations of arguments and explanations that feature evocative ideas and perspectives on issues and topics to reach a range of audiences and venues outside the classroom using print and oral technologies and digital technologies. |
-| [6.13](https://satchelcommons.com/ims/case/v1p0/CFItems/cf73241b-e61c-4ec5-a19c-c9ae57c01d40) | Grades 6-8 | Social Studies | Use applicable presentation technology to communicate research findings or other significant information. |
-| [9-12.ECI.9](https://satchelcommons.com/ims/case/v1p0/CFItems/2356dde7-5a94-4be9-b84a-d232c14af7ba) | Grades 9-12 | Social Studies | Present adaptations of arguments and explanations that feature evocative ideas and perspectives on issues and topics to reach a range of audiences and venues outside the classroom using print and oral technologies and digital technologies. |
+| [9-12.Geo.9](https://opensalt.net/ims/case/v1p0/CFItems/d179c970-296c-4867-87a2-4773122ca21d) | Grades 9-12 | Social Studies | Present adaptations of arguments and explanations that feature evocative ideas and perspectives on issues and topics to reach a range of audiences and venues outside the classroom using print and oral technologies and digital technologies. |
+| [6.13](https://opensalt.net/ims/case/v1p0/CFItems/cf73241b-e61c-4ec5-a19c-c9ae57c01d40) | Grades 6-8 | Social Studies | Use applicable presentation technology to communicate research findings or other significant information. |
+| [9-12.ECI.9](https://opensalt.net/ims/case/v1p0/CFItems/2356dde7-5a94-4be9-b84a-d232c14af7ba) | Grades 9-12 | Social Studies | Present adaptations of arguments and explanations that feature evocative ideas and perspectives on issues and topics to reach a range of audiences and venues outside the classroom using print and oral technologies and digital technologies. |
 
 ### Explicit artificial intelligence references
 

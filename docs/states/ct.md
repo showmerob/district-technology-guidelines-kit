@@ -35,10 +35,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Connecticut Literacy/English Language Arts Standards (2010)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c6487f78-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Connecticut K-12 Social Studies Standards (2023)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/4e4ff8f3-9756-4870-a28e-6bf207737001) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Connecticut Mathematics Standards (2023)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c6487bda-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Connecticut Next Generation Science Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/67c31e7f-244f-492d-9393-47b8cbb628f3) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Connecticut Literacy/English Language Arts Standards (2010)](https://opensalt.net/ims/case/v1p0/CFDocuments/c6487f78-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Connecticut K-12 Social Studies Standards (2023)](https://portal.ct.gov/-/media/sde/social-studies/socialstudiesstandards.pdf?rev=43eccfe02a944b3f82c438713245b89d&hash=F28446E81BEFDB0D6BD922B0DFFB5114) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Connecticut Mathematics Standards (2023)](https://opensalt.net/ims/case/v1p0/CFDocuments/c6487bda-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Connecticut Next Generation Science Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/67c31e7f-244f-492d-9393-47b8cbb628f3) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Connecticut Standards
 
@@ -75,9 +75,9 @@ Matched **23** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.2.6](https://satchelcommons.com/ims/case/v1p0/CFItems/5f3995d1-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
-| [3.Eco.13.a](https://satchelcommons.com/ims/case/v1p0/CFItems/daa4f153-0439-445f-a3e5-3b9d6a7f8b77) | Grades 3-5 | Social Studies | Describe the ways in which Connecticut industries increase productivity by investing in education and technology (e.g., clean energy, job training, machinery, computer technology, partnerships with schools). |
-| [W.6.6](https://satchelcommons.com/ims/case/v1p0/CFItems/5f39b827-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of three pages in a single sitting. |
+| [W.2.6](https://opensalt.net/ims/case/v1p0/CFItems/5f3995d1-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
+| [3.Eco.13.a](https://portal.ct.gov/-/media/sde/social-studies/socialstudiesstandards.pdf?rev=43eccfe02a944b3f82c438713245b89d&hash=F28446E81BEFDB0D6BD922B0DFFB5114) | Grades 3-5 | Social Studies | Describe the ways in which Connecticut industries increase productivity by investing in education and technology (e.g., clean energy, job training, machinery, computer technology, partnerships with schools). |
+| [W.6.6](https://opensalt.net/ims/case/v1p0/CFItems/5f39b827-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of three pages in a single sitting. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -87,9 +87,9 @@ Matched **61** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.2.6](https://satchelcommons.com/ims/case/v1p0/CFItems/5f3995d1-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
-| [W.11-12.8](https://satchelcommons.com/ims/case/v1p0/CFItems/5f376545-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the strengths and limitations of each source in terms of the task, purpose, and audience; integrate information into the text selectively to maintain the flow of ideas, avoi |
-| [WHST.9-10.8](https://satchelcommons.com/ims/case/v1p0/CFItems/5f37e57b-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the usefulness of each source in answering the research question; integrate information into the text selectively to maintain the flow of ideas, avoiding plagiarism and foll |
+| [W.2.6](https://opensalt.net/ims/case/v1p0/CFItems/5f3995d1-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
+| [W.11-12.8](https://opensalt.net/ims/case/v1p0/CFItems/5f376545-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the strengths and limitations of each source in terms of the task, purpose, and audience; integrate information into the text selectively to maintain the flow of ideas, avoi |
+| [WHST.9-10.8](https://opensalt.net/ims/case/v1p0/CFItems/5f37e57b-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the usefulness of each source in answering the research question; integrate information into the text selectively to maintain the flow of ideas, avoiding plagiarism and foll |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -99,9 +99,9 @@ Matched **44** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [US.His.4.d](https://satchelcommons.com/ims/case/v1p0/CFItems/636c3369-b61c-46c4-8991-904964e6b3bf) | Grades 9-12 | Social Studies | Analyze complex and interacting factors that influenced a debate over national identity in the United States in the 1920s (e.g., Scopes Trial, Jazz, flappers, Immigration Act of 1924, Marcus Garvey, mass media and advertising). |
-| [RI.6.7](https://satchelcommons.com/ims/case/v1p0/CFItems/5f331dbb-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Integrate information presented in different media or formats (e.g., visually, quantitatively) as well as in words to develop a coherent understanding of a topic or issue. |
-| [1.Geo.7.b](https://satchelcommons.com/ims/case/v1p0/CFItems/f27ffaf3-f2c1-4cb5-a1f4-ca1650debb8b) | Grades 1-2 | Social Studies | Give examples of how ideas are transmitted from person to person and from place to place (e.g., Internet, newspapers, social media, spoken word, popular culture). |
+| [US.His.4.d](https://portal.ct.gov/-/media/sde/social-studies/socialstudiesstandards.pdf?rev=43eccfe02a944b3f82c438713245b89d&hash=F28446E81BEFDB0D6BD922B0DFFB5114) | Grades 9-12 | Social Studies | Analyze complex and interacting factors that influenced a debate over national identity in the United States in the 1920s (e.g., Scopes Trial, Jazz, flappers, Immigration Act of 1924, Marcus Garvey, mass media and advertising). |
+| [RI.6.7](https://opensalt.net/ims/case/v1p0/CFItems/5f331dbb-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Integrate information presented in different media or formats (e.g., visually, quantitatively) as well as in words to develop a coherent understanding of a topic or issue. |
+| [1.Geo.7.b](https://portal.ct.gov/-/media/sde/social-studies/socialstudiesstandards.pdf?rev=43eccfe02a944b3f82c438713245b89d&hash=F28446E81BEFDB0D6BD922B0DFFB5114) | Grades 1-2 | Social Studies | Give examples of how ideas are transmitted from person to person and from place to place (e.g., Internet, newspapers, social media, spoken word, popular culture). |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -111,9 +111,9 @@ Matched **25** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [MW.Inq.4.d](https://satchelcommons.com/ims/case/v1p0/CFItems/d6abba9a-9cce-4235-be38-23f027053051) | Grades 9-12 | Social Studies | Present arguments and explanations that feature evocative ideas and multiple perspectives about modern world history topics to reach a range of audiences and venues outside the classroom using print, oral, and digital technologies. |
-| [3.Eco.13.a](https://satchelcommons.com/ims/case/v1p0/CFItems/daa4f153-0439-445f-a3e5-3b9d6a7f8b77) | Grades 3-5 | Social Studies | Describe the ways in which Connecticut industries increase productivity by investing in education and technology (e.g., clean energy, job training, machinery, computer technology, partnerships with schools). |
-| [4.Inq.4.d](https://satchelcommons.com/ims/case/v1p0/CFItems/bad7b653-0906-46f8-9e27-03645449e436) | Grades 3-5 | Social Studies | Present a summary of arguments and explanations with relevant information about a person, event, or issue in a United States region using print, oral, and digital technologies (e.g., reasoning, correct sequence, examples, data, details). |
+| [MW.Inq.4.d](https://portal.ct.gov/-/media/sde/social-studies/socialstudiesstandards.pdf?rev=43eccfe02a944b3f82c438713245b89d&hash=F28446E81BEFDB0D6BD922B0DFFB5114) | Grades 9-12 | Social Studies | Present arguments and explanations that feature evocative ideas and multiple perspectives about modern world history topics to reach a range of audiences and venues outside the classroom using print, oral, and digital technologies. |
+| [3.Eco.13.a](https://portal.ct.gov/-/media/sde/social-studies/socialstudiesstandards.pdf?rev=43eccfe02a944b3f82c438713245b89d&hash=F28446E81BEFDB0D6BD922B0DFFB5114) | Grades 3-5 | Social Studies | Describe the ways in which Connecticut industries increase productivity by investing in education and technology (e.g., clean energy, job training, machinery, computer technology, partnerships with schools). |
+| [4.Inq.4.d](https://portal.ct.gov/-/media/sde/social-studies/socialstudiesstandards.pdf?rev=43eccfe02a944b3f82c438713245b89d&hash=F28446E81BEFDB0D6BD922B0DFFB5114) | Grades 3-5 | Social Studies | Present a summary of arguments and explanations with relevant information about a person, event, or issue in a United States region using print, oral, and digital technologies (e.g., reasoning, correct sequence, examples, data, details). |
 
 ### Explicit artificial intelligence references
 
@@ -123,8 +123,8 @@ Matched **2** related statement(s) across K-12. Mapped kit pages: [Staff Guideli
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [MW.His.2.d](https://satchelcommons.com/ims/case/v1p0/CFItems/7ca63d98-1a0f-4194-852d-a6afb9cac267) | Grades 9-12 | Social Studies | Analyze the impact of scientific and technological change in the late 20th and early 21st century (e.g., International Space Station, computer technology, vaccines and public health, Global Positioning Systems, cellular technology, Artificial Intelligence). |
-| [US.Civ.14.b](https://satchelcommons.com/ims/case/v1p0/CFItems/70a5ada8-37ce-4ef1-9983-daf4e6af17f6) | Grades 9-12 | Social Studies | Analyze the impact of multimedia on American politics and public discourse (e.g., 24-hour news cycle, echo chambers, social media algorithms, live streaming, trolls, deep fakes, artificial intelligence). |
+| [MW.His.2.d](https://portal.ct.gov/-/media/sde/social-studies/socialstudiesstandards.pdf?rev=43eccfe02a944b3f82c438713245b89d&hash=F28446E81BEFDB0D6BD922B0DFFB5114) | Grades 9-12 | Social Studies | Analyze the impact of scientific and technological change in the late 20th and early 21st century (e.g., International Space Station, computer technology, vaccines and public health, Global Positioning Systems, cellular technology, Artificial Intelligence). |
+| [US.Civ.14.b](https://portal.ct.gov/-/media/sde/social-studies/socialstudiesstandards.pdf?rev=43eccfe02a944b3f82c438713245b89d&hash=F28446E81BEFDB0D6BD922B0DFFB5114) | Grades 9-12 | Social Studies | Analyze the impact of multimedia on American politics and public discourse (e.g., 24-hour news cycle, echo chambers, social media algorithms, live streaming, trolls, deep fakes, artificial intelligence). |
 
 ## How to Use This in Your District
 

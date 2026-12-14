@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Missouri Learning Standards: English Language Arts (2016)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c63aabba-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Missouri Learning Standards: Social Studies (2016)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/ef106d0a-ed75-4d87-a737-de1ea5bef9ca) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Missouri Learning Standards: Mathematics (2016)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c63aaddb-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Missouri Learning Standards: Science (2016)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/d9f6458a-fd27-4daf-987b-e2e925fa4e54) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Missouri Learning Standards: English Language Arts (2016)](https://opensalt.net/ims/case/v1p0/CFDocuments/c63aabba-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Missouri Learning Standards: Social Studies (2016)](https://opensalt.net/ims/case/v1p0/CFDocuments/ef106d0a-ed75-4d87-a737-de1ea5bef9ca) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Missouri Learning Standards: Mathematics (2016)](https://opensalt.net/ims/case/v1p0/CFDocuments/c63aaddb-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Missouri Learning Standards: Science (2016)](https://opensalt.net/ims/case/v1p0/CFDocuments/d9f6458a-fd27-4daf-987b-e2e925fa4e54) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Missouri Standards
 
@@ -74,9 +74,9 @@ Matched **13** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [2.W.1.D.a](https://satchelcommons.com/ims/case/v1p0/CFItems/5272c823-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | use a variety of conventional/digital tools to produce and publish writing |
-| [7.W.3.A.e](https://satchelcommons.com/ims/case/v1p0/CFItems/52e016af-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing, link to and cite sources, and interact and collaborate with others. |
-| [9-12.WH.5.G.C](https://satchelcommons.com/ims/case/v1p0/CFItems/022dc5fb-5410-4fd7-a7a7-62f82b2722ba) | Grades 9-12 | Social Studies | Evaluate the relationship between technological and scientific advancements and increasing global interaction. |
+| [2.W.1.D.a](https://opensalt.net/ims/case/v1p0/CFItems/5272c823-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | use a variety of conventional/digital tools to produce and publish writing |
+| [7.W.3.A.e](https://opensalt.net/ims/case/v1p0/CFItems/52e016af-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing, link to and cite sources, and interact and collaborate with others. |
+| [9-12.WH.5.G.C](https://opensalt.net/ims/case/v1p0/CFItems/022dc5fb-5410-4fd7-a7a7-62f82b2722ba) | Grades 9-12 | Social Studies | Evaluate the relationship between technological and scientific advancements and increasing global interaction. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **21** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [7.W.1.A](https://satchelcommons.com/ims/case/v1p0/CFItems/52dfcf43-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | a. Conduct research to answer a question; gather relevant sources, print and digital; integrate information using a standard citation system. b. Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source |
-| [2.W.1.D.a](https://satchelcommons.com/ims/case/v1p0/CFItems/5272c823-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | use a variety of conventional/digital tools to produce and publish writing |
-| [7.W.3.A.e](https://satchelcommons.com/ims/case/v1p0/CFItems/52e016af-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing, link to and cite sources, and interact and collaborate with others. |
+| [7.W.1.A](https://opensalt.net/ims/case/v1p0/CFItems/52dfcf43-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | a. Conduct research to answer a question; gather relevant sources, print and digital; integrate information using a standard citation system. b. Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source |
+| [2.W.1.D.a](https://opensalt.net/ims/case/v1p0/CFItems/5272c823-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | use a variety of conventional/digital tools to produce and publish writing |
+| [7.W.3.A.e](https://opensalt.net/ims/case/v1p0/CFItems/52e016af-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing, link to and cite sources, and interact and collaborate with others. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **40** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [7.RI.1.C](https://satchelcommons.com/ims/case/v1p0/CFItems/52df534c-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Interpret visual elements of a text including those from different media and draw conclusions from them (when applicable). |
-| [5.SL.4.A.a](https://satchelcommons.com/ims/case/v1p0/CFItems/527787ee-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | using efficient presentation skills with available resources using a variety of media |
-| [11-12.SL.1.C](https://satchelcommons.com/ims/case/v1p0/CFItems/52e074de-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Respond thoughtfully to diverse perspectives including those presented in diverse media; synthesize claims made on all sides of an issue, and, when warranted, qualify or justify their own views and understanding and make new connections in light of the evidence and reasoning presented. |
+| [7.RI.1.C](https://opensalt.net/ims/case/v1p0/CFItems/52df534c-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Interpret visual elements of a text including those from different media and draw conclusions from them (when applicable). |
+| [5.SL.4.A.a](https://opensalt.net/ims/case/v1p0/CFItems/527787ee-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | using efficient presentation skills with available resources using a variety of media |
+| [11-12.SL.1.C](https://opensalt.net/ims/case/v1p0/CFItems/52e074de-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Respond thoughtfully to diverse perspectives including those presented in diverse media; synthesize claims made on all sides of an issue, and, when warranted, qualify or justify their own views and understanding and make new connections in light of the evidence and reasoning presented. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **23** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [9-12.WH.5.G.B](https://satchelcommons.com/ims/case/v1p0/CFItems/02be900f-aa6a-46a5-95f9-0641cf51b20c) | Grades 9-12 | Social Studies | Explain how technology has reduced barriers and expanded peoples’ capacity to make use of, or modify, the physical environment. |
-| [9-12.AH.2.EC.B](https://satchelcommons.com/ims/case/v1p0/CFItems/09d126e5-c148-4b88-9bfd-54e38c5b52ad) | Grades 9-12 | Social Studies | Explain how the expansion of industrialization, transportation and technological developments influenced different regions and the relationship between those regions. |
-| [9-12.AH.5.PC.B](https://satchelcommons.com/ims/case/v1p0/CFItems/64557a02-2fe7-4582-9764-73ec264c0a7d) | Grades 9-12 | Social Studies | Analyze the scientific, technological, artistic, intellectual, economic, political, and cultural changes of the post-WWII period to determine their effects on individuals and groups. |
+| [9-12.WH.5.G.B](https://opensalt.net/ims/case/v1p0/CFItems/02be900f-aa6a-46a5-95f9-0641cf51b20c) | Grades 9-12 | Social Studies | Explain how technology has reduced barriers and expanded peoples’ capacity to make use of, or modify, the physical environment. |
+| [9-12.AH.2.EC.B](https://opensalt.net/ims/case/v1p0/CFItems/09d126e5-c148-4b88-9bfd-54e38c5b52ad) | Grades 9-12 | Social Studies | Explain how the expansion of industrialization, transportation and technological developments influenced different regions and the relationship between those regions. |
+| [9-12.AH.5.PC.B](https://opensalt.net/ims/case/v1p0/CFItems/64557a02-2fe7-4582-9764-73ec264c0a7d) | Grades 9-12 | Social Studies | Analyze the scientific, technological, artistic, intellectual, economic, political, and cultural changes of the post-WWII period to determine their effects on individuals and groups. |
 
 ### Explicit artificial intelligence references
 

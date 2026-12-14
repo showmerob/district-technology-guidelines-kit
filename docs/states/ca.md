@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [California Common Core State Standards - English Language Arts (2013)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c6486d6e-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [History-Social Science Content Standards for California Public Schools](https://satchelcommons.com/ims/case/v1p0/CFDocuments/0b48fd18-41de-46f7-b40c-10f522b57193) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [California Common Core State Standards - Mathematics](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c6487102-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [California Next Generation Science Standards (2013)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/d2ef5b18-b034-43fa-aeeb-03357e651070) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [California Common Core State Standards - English Language Arts (2013)](https://opensalt.net/ims/case/v1p0/CFDocuments/c6486d6e-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [History-Social Science Content Standards for California Public Schools](https://opensalt.net/ims/case/v1p0/CFDocuments/0b48fd18-41de-46f7-b40c-10f522b57193) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [California Common Core State Standards - Mathematics](https://opensalt.net/ims/case/v1p0/CFDocuments/c6487102-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [California Next Generation Science Standards (2013)](https://opensalt.net/ims/case/v1p0/CFDocuments/d2ef5b18-b034-43fa-aeeb-03357e651070) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to California Standards
 
@@ -74,9 +74,9 @@ Matched **23** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.4.6](https://satchelcommons.com/ims/case/v1p0/CFItems/5eb70258-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | With some guidance and support from adults, use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of one page in a single sitting. |
-| [WHST.6-8.6](https://satchelcommons.com/ims/case/v1p0/CFItems/5eb74969-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
-| [W.1.6](https://satchelcommons.com/ims/case/v1p0/CFItems/5eb6ea79-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
+| [W.4.6](https://opensalt.net/ims/case/v1p0/CFItems/5eb70258-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | With some guidance and support from adults, use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of one page in a single sitting. |
+| [WHST.6-8.6](https://opensalt.net/ims/case/v1p0/CFItems/5eb74969-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
+| [W.1.6](https://opensalt.net/ims/case/v1p0/CFItems/5eb6ea79-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **61** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [RH.6-8.7](https://satchelcommons.com/ims/case/v1p0/CFItems/5e359f07-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Integrate visual information (e.g., in charts, graphs, photographs, videos, or maps) with other information in print and digital texts. |
-| [W.6.8](https://satchelcommons.com/ims/case/v1p0/CFItems/5e3b7a5d-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources; assess the credibility of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and providing basic bibliographic information for sources. |
-| [W.4.6](https://satchelcommons.com/ims/case/v1p0/CFItems/5eb70258-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | With some guidance and support from adults, use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of one page in a single sitting. |
+| [RH.6-8.7](https://opensalt.net/ims/case/v1p0/CFItems/5e359f07-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Integrate visual information (e.g., in charts, graphs, photographs, videos, or maps) with other information in print and digital texts. |
+| [W.6.8](https://opensalt.net/ims/case/v1p0/CFItems/5e3b7a5d-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources; assess the credibility of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and providing basic bibliographic information for sources. |
+| [W.4.6](https://opensalt.net/ims/case/v1p0/CFItems/5eb70258-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | With some guidance and support from adults, use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of one page in a single sitting. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **38** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [12.7.6](https://satchelcommons.com/ims/case/v1p0/CFItems/6e91c711-d8ea-4a93-987a-ffceeb3ca628) | Grades 9-12 | Social Studies | Compare the processes of lawmaking at each of the three levels of government, including the role of lobbying and the media. |
-| [12.8.2](https://satchelcommons.com/ims/case/v1p0/CFItems/0bedce39-6c38-4dd6-85f3-566c3ab681a7) | Grades 9-12 | Social Studies | Describe the roles of broadcast, print, and electronic media, including the Internet, as means of communication in American politics. |
-| [CCRA.SL.5](https://satchelcommons.com/ims/case/v1p0/CFItems/5eb833bf-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Make strategic use of digital media and visual displays of data to express information and enhance understanding of presentations. |
+| [12.7.6](https://opensalt.net/ims/case/v1p0/CFItems/6e91c711-d8ea-4a93-987a-ffceeb3ca628) | Grades 9-12 | Social Studies | Compare the processes of lawmaking at each of the three levels of government, including the role of lobbying and the media. |
+| [12.8.2](https://opensalt.net/ims/case/v1p0/CFItems/0bedce39-6c38-4dd6-85f3-566c3ab681a7) | Grades 9-12 | Social Studies | Describe the roles of broadcast, print, and electronic media, including the Internet, as means of communication in American politics. |
+| [CCRA.SL.5](https://opensalt.net/ims/case/v1p0/CFItems/5eb833bf-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Make strategic use of digital media and visual displays of data to express information and enhance understanding of presentations. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **13** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [7.3.2](https://satchelcommons.com/ims/case/v1p0/CFItems/fefc4983-2140-4a10-a587-7560667794c3) | Grades 6-8 | Social Studies | Describe agricultural, technological, and commercial developments during the Tang and Sung periods. |
-| [11.8.7](https://satchelcommons.com/ims/case/v1p0/CFItems/036d5342-b5fd-441e-b671-d4e7afef322e) | Grades 9-12 | Social Studies | Describe the effects on society and the economy of technological developments since 1945, including the computer revolution, changes in communication, advances in medicine, and improvements in agricultural technology. |
-| [2](https://satchelcommons.com/ims/case/v1p0/CFItems/95d090ed-2fa6-4018-ad5b-b563236e2869) | Grades 9-12 | Social Studies | Students analyze how change happens at different rates at different times; understand that some aspects can change while others remain the same; and understand that change is complicated and affects not only technology and politics but also values and beliefs. |
+| [7.3.2](https://opensalt.net/ims/case/v1p0/CFItems/fefc4983-2140-4a10-a587-7560667794c3) | Grades 6-8 | Social Studies | Describe agricultural, technological, and commercial developments during the Tang and Sung periods. |
+| [11.8.7](https://opensalt.net/ims/case/v1p0/CFItems/036d5342-b5fd-441e-b671-d4e7afef322e) | Grades 9-12 | Social Studies | Describe the effects on society and the economy of technological developments since 1945, including the computer revolution, changes in communication, advances in medicine, and improvements in agricultural technology. |
+| [2](https://opensalt.net/ims/case/v1p0/CFItems/95d090ed-2fa6-4018-ad5b-b563236e2869) | Grades 9-12 | Social Studies | Students analyze how change happens at different rates at different times; understand that some aspects can change while others remain the same; and understand that change is complicated and affects not only technology and politics but also values and beliefs. |
 
 ### Explicit artificial intelligence references
 

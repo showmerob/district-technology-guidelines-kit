@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [New Jersey Student Learning Standards English Language Arts (2023)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/792b94da-70a2-4f37-9d3c-fcc21b98a5fb) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [2020 New Jersey Student Learning Standards for Social Studies](https://satchelcommons.com/ims/case/v1p0/CFDocuments/4986bf5b-89b9-4d58-8ee7-2a840f071c54) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [New Jersey Student Learning Standards for Mathematics (2023)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/3045a812-e0ee-4b0f-922a-ba3439c513a6) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [New Jersey Student Learning Standards: Science K-12 (2026)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/80aece86-3396-4783-9a3c-0a489f48bf9b) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [New Jersey Student Learning Standards English Language Arts (2023)](https://www.nj.gov/education/standards/ela/2023/) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [2020 New Jersey Student Learning Standards for Social Studies](https://opensalt.net/ims/case/v1p0/CFDocuments/4986bf5b-89b9-4d58-8ee7-2a840f071c54) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [New Jersey Student Learning Standards for Mathematics (2023)](https://www.nj.gov/education/standards/math/) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [New Jersey Student Learning Standards: Science K-12 (2026)](https://opensalt.net/ims/case/v1p0/CFDocuments/80aece86-3396-4783-9a3c-0a489f48bf9b) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to New Jersey Standards
 
@@ -74,8 +74,8 @@ Matched **2** related statement(s) across K-12. Mapped kit pages: [Staff Guideli
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [6.2.12.HistoryCC.4.h](https://satchelcommons.com/ims/case/v1p0/CFItems/ac652316-acab-40cc-92dc-36f31b3717b2) | Grades 9-12 | Social Studies | Compare and contrast World Wars I and II in terms of technological innovations (i.e., industrial production, scientific research, war tactics) and social impact (i.e., national mobilization, loss of life, and destruction of property). |
-| [6.3.5.GeoGI.1](https://satchelcommons.com/ims/case/v1p0/CFItems/6f84f0d7-aaff-4241-ae6f-464193e86049) | Grades 3-5 | Social Studies | Use technology to collaborate with others who have different perspectives to examine global issues, including climate change and propose possible solutions. |
+| [6.2.12.HistoryCC.4.h](https://opensalt.net/ims/case/v1p0/CFItems/ac652316-acab-40cc-92dc-36f31b3717b2) | Grades 9-12 | Social Studies | Compare and contrast World Wars I and II in terms of technological innovations (i.e., industrial production, scientific research, war tactics) and social impact (i.e., national mobilization, loss of life, and destruction of property). |
+| [6.3.5.GeoGI.1](https://opensalt.net/ims/case/v1p0/CFItems/6f84f0d7-aaff-4241-ae6f-464193e86049) | Grades 3-5 | Social Studies | Use technology to collaborate with others who have different perspectives to examine global issues, including climate change and propose possible solutions. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -85,9 +85,9 @@ Matched **26** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [L.VL.8.3.D](https://satchelcommons.com/ims/case/v1p0/CFItems/596d550a-8847-4cbc-8913-7f534b83a84a) | Grades 6-8 | English Language Arts | Consult reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning or its part of speech. |
-| [W.WP.5.4.D](https://satchelcommons.com/ims/case/v1p0/CFItems/d160ae84-6527-4d06-87a9-c74144120265) | Grades 3-5 | English Language Arts | With adult and peer feedback, and digital or print tools such as a dictionary, thesaurus, and/or spell checker, evaluate whether the writing achieved its goal and make changes in content or form as necessary. |
-| [L.VL.2.2.E](https://satchelcommons.com/ims/case/v1p0/CFItems/92202fd7-518f-48a9-892f-98bbebfacc67) | Grades 1-2 | English Language Arts | Use glossaries and beginning dictionaries, both print and digital, to determine or clarify the meaning of words and phrases. |
+| [L.VL.8.3.D](https://www.nj.gov/education/standards/ela/2023/) | Grades 6-8 | English Language Arts | Consult reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning or its part of speech. |
+| [W.WP.5.4.D](https://www.nj.gov/education/standards/ela/2023/) | Grades 3-5 | English Language Arts | With adult and peer feedback, and digital or print tools such as a dictionary, thesaurus, and/or spell checker, evaluate whether the writing achieved its goal and make changes in content or form as necessary. |
+| [L.VL.2.2.E](https://www.nj.gov/education/standards/ela/2023/) | Grades 1-2 | English Language Arts | Use glossaries and beginning dictionaries, both print and digital, to determine or clarify the meaning of words and phrases. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -97,9 +97,9 @@ Matched **24** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [6.1.12.HistoryCA.7.a](https://satchelcommons.com/ims/case/v1p0/CFItems/4684a8f1-460f-45df-bc86-eb10fd0ff431) | Grades 9-12 | Social Studies | Determine the extent to which propaganda, the media, and special interest groups shaped American public opinion and American foreign policy during World War I and compare those factors to contemporary American involvement in another country. |
-| [6.1.12.CivicsPD.16.a](https://satchelcommons.com/ims/case/v1p0/CFItems/21b2ffe6-b78b-4248-a7f3-617d764e730e) | Grades 9-12 | Social Studies | Construct a claim to describe how media and technology has impacted civic participation and deliberation. |
-| [6.1.12.CivicsDP.14.a](https://satchelcommons.com/ims/case/v1p0/CFItems/1aaeaacd-fbb5-4885-9c28-5866607a5dd3) | Grades 9-12 | Social Studies | Draw from multiple perspectives and cite evidence to determine the extent to which nongovernmental organizations, special interest groups, third party political groups, and the media affect public policy. |
+| [6.1.12.HistoryCA.7.a](https://opensalt.net/ims/case/v1p0/CFItems/4684a8f1-460f-45df-bc86-eb10fd0ff431) | Grades 9-12 | Social Studies | Determine the extent to which propaganda, the media, and special interest groups shaped American public opinion and American foreign policy during World War I and compare those factors to contemporary American involvement in another country. |
+| [6.1.12.CivicsPD.16.a](https://opensalt.net/ims/case/v1p0/CFItems/21b2ffe6-b78b-4248-a7f3-617d764e730e) | Grades 9-12 | Social Studies | Construct a claim to describe how media and technology has impacted civic participation and deliberation. |
+| [6.1.12.CivicsDP.14.a](https://opensalt.net/ims/case/v1p0/CFItems/1aaeaacd-fbb5-4885-9c28-5866607a5dd3) | Grades 9-12 | Social Studies | Draw from multiple perspectives and cite evidence to determine the extent to which nongovernmental organizations, special interest groups, third party political groups, and the media affect public policy. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -109,9 +109,9 @@ Matched **28** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [6.1.12.CivicsPR.16.a](https://satchelcommons.com/ims/case/v1p0/CFItems/9d1a6e90-d6f7-45ff-b45d-33d3f17a6fcf) | Grades 9-12 | Social Studies | Analyze government efforts to address intellectual property rights, personal privacy, and other ethical issues in science, medicine, and business that arise from the global use of new technologies. |
-| [6.1.12.CivicsPD.16.a](https://satchelcommons.com/ims/case/v1p0/CFItems/21b2ffe6-b78b-4248-a7f3-617d764e730e) | Grades 9-12 | Social Studies | Construct a claim to describe how media and technology has impacted civic participation and deliberation. |
-| [6.2.8.GeoPP.4.c](https://satchelcommons.com/ims/case/v1p0/CFItems/99166cc6-eb10-4846-b927-cd46db84b1bb) | Grades 6-8 | Social Studies | Use maps to show how the interaction between the Islamic world and medieval Europe increased trade, enhanced technology innovation and impacted science, thought, and the arts. |
+| [6.1.12.CivicsPR.16.a](https://opensalt.net/ims/case/v1p0/CFItems/9d1a6e90-d6f7-45ff-b45d-33d3f17a6fcf) | Grades 9-12 | Social Studies | Analyze government efforts to address intellectual property rights, personal privacy, and other ethical issues in science, medicine, and business that arise from the global use of new technologies. |
+| [6.1.12.CivicsPD.16.a](https://opensalt.net/ims/case/v1p0/CFItems/21b2ffe6-b78b-4248-a7f3-617d764e730e) | Grades 9-12 | Social Studies | Construct a claim to describe how media and technology has impacted civic participation and deliberation. |
+| [6.2.8.GeoPP.4.c](https://opensalt.net/ims/case/v1p0/CFItems/99166cc6-eb10-4846-b927-cd46db84b1bb) | Grades 6-8 | Social Studies | Use maps to show how the interaction between the Islamic world and medieval Europe increased trade, enhanced technology innovation and impacted science, thought, and the arts. |
 
 ### Explicit artificial intelligence references
 
@@ -121,7 +121,7 @@ Matched **1** related statement(s) across K-12. Mapped kit pages: [Staff Guideli
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [L.WF.2.1.B.ii](https://satchelcommons.com/ims/case/v1p0/CFItems/e52b7a79-fc2f-4d1f-9959-cdeb39fb1169) | Grades 1-2 | English Language Arts | *Write the most common graphemes (letters or letter groups) for each phoneme, for example* vowels: /ō/ = o, oe, oa, ow; /ā/ = a, a_e, ai, ay, eigh. |
+| [L.WF.2.1.B.ii](https://www.nj.gov/education/standards/ela/2023/) | Grades 1-2 | English Language Arts | *Write the most common graphemes (letters or letter groups) for each phoneme, for example* vowels: /ō/ = o, oe, oa, ow; /ā/ = a, a_e, ai, ay, eigh. |
 
 ## How to Use This in Your District
 

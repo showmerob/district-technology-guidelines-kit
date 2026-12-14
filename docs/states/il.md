@@ -74,9 +74,9 @@ Matched **21** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [CCRA.W.6](https://api.standards.isbe.net/server/api/v1/ISBOE/ims/case/v1p0/CFItems/609aa58f-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Use technology, including the Internet, to produce and publish writing and to interact and collaborate with others. |
-| [WHST.9-10.6](https://api.standards.isbe.net/server/api/v1/ISBOE/ims/case/v1p0/CFItems/609ab3c2-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically. |
-| [W.2.6](https://api.standards.isbe.net/server/api/v1/ISBOE/ims/case/v1p0/CFItems/6099630e-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
+| [CCRA.W.6](https://opensalt.net/ims/case/v1p0/CFItems/609aa58f-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Use technology, including the Internet, to produce and publish writing and to interact and collaborate with others. |
+| [WHST.9-10.6](https://opensalt.net/ims/case/v1p0/CFItems/609ab3c2-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically. |
+| [W.2.6](https://opensalt.net/ims/case/v1p0/CFItems/6099630e-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **61** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [WHST.11-12.8](https://api.standards.isbe.net/server/api/v1/ISBOE/ims/case/v1p0/CFItems/60972f19-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the strengths and limitations of each source in terms of the specific task, purpose, and audience; integrate information into the text selectively to maintain the flow of id |
-| [L.7.4.c](https://api.standards.isbe.net/server/api/v1/ISBOE/ims/case/v1p0/CFItems/609ccc5b-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Consult general and specialized reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning or its part of speech. |
-| [CCRA.W.6](https://api.standards.isbe.net/server/api/v1/ISBOE/ims/case/v1p0/CFItems/609aa58f-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Use technology, including the Internet, to produce and publish writing and to interact and collaborate with others. |
+| [WHST.11-12.8](https://opensalt.net/ims/case/v1p0/CFItems/60972f19-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the strengths and limitations of each source in terms of the specific task, purpose, and audience; integrate information into the text selectively to maintain the flow of id |
+| [L.7.4.c](https://opensalt.net/ims/case/v1p0/CFItems/609ccc5b-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Consult general and specialized reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning or its part of speech. |
+| [CCRA.W.6](https://opensalt.net/ims/case/v1p0/CFItems/609aa58f-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Use technology, including the Internet, to produce and publish writing and to interact and collaborate with others. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **37** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SL.11-12.2](https://api.standards.isbe.net/server/api/v1/ISBOE/ims/case/v1p0/CFItems/6054f6eb-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, orally) in order to make informed decisions and solve problems, evaluating the credibility and accuracy of each source and noting any discrepancies among the data. |
+| [SL.11-12.2](https://opensalt.net/ims/case/v1p0/CFItems/6054f6eb-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, orally) in order to make informed decisions and solve problems, evaluating the credibility and accuracy of each source and noting any discrepancies among the data. |
 | [SS.6-8.IS.4.MCa](https://casestandards.cps.edu/ims/case/v1p0/CFItems/ec5e092f-598f-4dad-b059-3e7ad05af7bf) | Grades 6-8 | Social Studies | Present arguments and explanations that would appeal to audiences and venues outside of the classroom, using a variety of media. |
-| [SL.4.2](https://api.standards.isbe.net/server/api/v1/ISBOE/ims/case/v1p0/CFItems/60550136-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Paraphrase portions of a text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
+| [SL.4.2](https://opensalt.net/ims/case/v1p0/CFItems/60550136-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Paraphrase portions of a text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
 
 ### Technology and its impact on society (Social Studies)
 

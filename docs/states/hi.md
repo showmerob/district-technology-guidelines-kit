@@ -35,10 +35,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Hawai'i Common Core Standards for English Language Arts (2024)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/14e9ac2e-38e7-46d1-98bf-473311dc9beb) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Hawaiʻi Core Standards in Social Studies](https://satchelcommons.com/ims/case/v1p0/CFDocuments/ea215d39-7654-49ec-9c58-4cfb5a2bb3ba) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Hawai'i Common Core State Standards for Mathematics](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c608afbe-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Hawai'i Next Generation Science Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/8f7aac52-16e5-431b-ad3b-0dde1861a149) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Hawai'i Common Core Standards for English Language Arts (2024)](https://www.hawaiipublicschools.org/TeachingAndLearning/StudentLearning/Pages/standards.aspx) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Hawaiʻi Core Standards in Social Studies](https://opensalt.net/ims/case/v1p0/CFDocuments/ea215d39-7654-49ec-9c58-4cfb5a2bb3ba) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Hawai'i Common Core State Standards for Mathematics](https://opensalt.net/ims/case/v1p0/CFDocuments/c608afbe-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Hawai'i Next Generation Science Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/8f7aac52-16e5-431b-ad3b-0dde1861a149) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Hawaii Standards
 
@@ -75,9 +75,9 @@ Matched **16** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [2.W.5](https://satchelcommons.com/ims/case/v1p0/CFItems/a5aff68e-741a-47f4-9461-425017f1682f) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
-| [8.W.5](https://satchelcommons.com/ims/case/v1p0/CFItems/ab304d46-4451-429b-8096-e4fdaf81e1be) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas efficiently as well as to interact and collaborate with others |
-| [W.5](https://satchelcommons.com/ims/case/v1p0/CFItems/76c689cf-0ec8-437e-bb3b-180c3a0fd6ef) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Use technology, including the Internet, to produce and publish writing, digital media, visual displays of data, and other presentations, and to interact and collaborate with others. |
+| [2.W.5](https://www.hawaiipublicschools.org/TeachingAndLearning/StudentLearning/Pages/standards.aspx) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
+| [8.W.5](https://www.hawaiipublicschools.org/TeachingAndLearning/StudentLearning/Pages/standards.aspx) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas efficiently as well as to interact and collaborate with others |
+| [W.5](https://www.hawaiipublicschools.org/TeachingAndLearning/StudentLearning/Pages/standards.aspx) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Use technology, including the Internet, to produce and publish writing, digital media, visual displays of data, and other presentations, and to interact and collaborate with others. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -87,9 +87,9 @@ Matched **59** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [2.W.5](https://satchelcommons.com/ims/case/v1p0/CFItems/a5aff68e-741a-47f4-9461-425017f1682f) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
-| [8.L.3.c](https://satchelcommons.com/ims/case/v1p0/CFItems/5bcee0f8-80fe-47a1-bd3b-65a72615ac95) | Grades 6-8 | English Language Arts | Consult general and specialized reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning or its part of speech. |
-| [3.RI.4.3.L.3.d](https://satchelcommons.com/ims/case/v1p0/CFItems/39b16556-0e12-4251-ae30-c23056268f4a) | Grades 3-5 | English Language Arts | Use glossaries or beginning dictionaries, both print and digital, to determine or clarify the precise meaning of key words and phrases. |
+| [2.W.5](https://www.hawaiipublicschools.org/TeachingAndLearning/StudentLearning/Pages/standards.aspx) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
+| [8.L.3.c](https://www.hawaiipublicschools.org/TeachingAndLearning/StudentLearning/Pages/standards.aspx) | Grades 6-8 | English Language Arts | Consult general and specialized reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning or its part of speech. |
+| [3.RI.4.3.L.3.d](https://www.hawaiipublicschools.org/TeachingAndLearning/StudentLearning/Pages/standards.aspx) | Grades 3-5 | English Language Arts | Use glossaries or beginning dictionaries, both print and digital, to determine or clarify the precise meaning of key words and phrases. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -99,9 +99,9 @@ Matched **54** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [6.SL.2](https://satchelcommons.com/ims/case/v1p0/CFItems/f734ada7-0a8e-42f8-8656-5d1c67a3ca50) | Grades 6-8 | English Language Arts | Interpret information presented in diverse media and formats (e.g., visually, quantitatively, orally) and explain how it contributes to a topic, text, or issue under study. |
-| [SS.6-8.4.2](https://satchelcommons.com/ims/case/v1p0/CFItems/a6eea002-604f-42fb-a387-784b119bb439) | Grades 6-8 | Social Studies | Present arguments and explanations using a variety of print and oral technologies (e.g., posters, essays, letters, debates, speeches, reports, maps) and digital technologies (e.g., Internet, social media, digital documentary) |
-| [SS.PID.5.7.1](https://satchelcommons.com/ims/case/v1p0/CFItems/6d152705-7c2c-47e0-a0aa-0eb5094a8450) | Grades 9-12 | Social Studies | Plan and demonstrate some ways in which an active citizen can effect change in the community, state, nation, or world - Citizen Engagement Actions: forming a club, peaceful protesting, providing a forum for debate, providing public testimony, running for office, volunteering, voting, writing letters |
+| [6.SL.2](https://www.hawaiipublicschools.org/TeachingAndLearning/StudentLearning/Pages/standards.aspx) | Grades 6-8 | English Language Arts | Interpret information presented in diverse media and formats (e.g., visually, quantitatively, orally) and explain how it contributes to a topic, text, or issue under study. |
+| [SS.6-8.4.2](https://opensalt.net/ims/case/v1p0/CFItems/a6eea002-604f-42fb-a387-784b119bb439) | Grades 6-8 | Social Studies | Present arguments and explanations using a variety of print and oral technologies (e.g., posters, essays, letters, debates, speeches, reports, maps) and digital technologies (e.g., Internet, social media, digital documentary) |
+| [SS.PID.5.7.1](https://opensalt.net/ims/case/v1p0/CFItems/6d152705-7c2c-47e0-a0aa-0eb5094a8450) | Grades 9-12 | Social Studies | Plan and demonstrate some ways in which an active citizen can effect change in the community, state, nation, or world - Citizen Engagement Actions: forming a club, peaceful protesting, providing a forum for debate, providing public testimony, running for office, volunteering, voting, writing letters |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -111,9 +111,9 @@ Matched **11** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SS.6.1.19.3](https://satchelcommons.com/ims/case/v1p0/CFItems/6065a6a8-77e1-4827-be5d-ef100c12b631) | Grades 6-8 | Social Studies | Analyze the role of technological change in early river valley civilizations - Technological changes: agriculture (e.g., irrigation, plows), trade materials (e.g., metallurgy, pottery, woven textiles), transportation (e.g., sailboat, wheel) |
-| [SS.6-8.4.2](https://satchelcommons.com/ims/case/v1p0/CFItems/a6eea002-604f-42fb-a387-784b119bb439) | Grades 6-8 | Social Studies | Present arguments and explanations using a variety of print and oral technologies (e.g., posters, essays, letters, debates, speeches, reports, maps) and digital technologies (e.g., Internet, social media, digital documentary) |
-| [SS.WH.3.19.1](https://satchelcommons.com/ims/case/v1p0/CFItems/09a8bd0f-e714-48e0-9ab0-13e2079ada01) | Grades 9-12 | Social Studies | Explain how social changes and technological innovations in Britain led to the rise and spread of the Industrial Revolution in the late 1700s |
+| [SS.6.1.19.3](https://opensalt.net/ims/case/v1p0/CFItems/6065a6a8-77e1-4827-be5d-ef100c12b631) | Grades 6-8 | Social Studies | Analyze the role of technological change in early river valley civilizations - Technological changes: agriculture (e.g., irrigation, plows), trade materials (e.g., metallurgy, pottery, woven textiles), transportation (e.g., sailboat, wheel) |
+| [SS.6-8.4.2](https://opensalt.net/ims/case/v1p0/CFItems/a6eea002-604f-42fb-a387-784b119bb439) | Grades 6-8 | Social Studies | Present arguments and explanations using a variety of print and oral technologies (e.g., posters, essays, letters, debates, speeches, reports, maps) and digital technologies (e.g., Internet, social media, digital documentary) |
+| [SS.WH.3.19.1](https://opensalt.net/ims/case/v1p0/CFItems/09a8bd0f-e714-48e0-9ab0-13e2079ada01) | Grades 9-12 | Social Studies | Explain how social changes and technological innovations in Britain led to the rise and spread of the Industrial Revolution in the late 1700s |
 
 ### Explicit artificial intelligence references
 

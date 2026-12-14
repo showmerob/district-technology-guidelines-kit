@@ -34,7 +34,7 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [English Language Arts - Georgia Department of Education](https://case.georgiastandards.org/ims/case/v1p0/CFDocuments/391c3abe-c1ec-4a4a-a942-c9e152b35102) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [English Language Arts - Georgia Department of Education](https://opensalt.net/ims/case/v1p0/CFDocuments/391c3abe-c1ec-4a4a-a942-c9e152b35102) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Social Studies | [Social Studies - Georgia Department of Education](https://case.georgiastandards.org/ims/case/v1p1/CFDocuments/a446e74c-463e-11e7-94f5-b49cee8b2d8c) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Mathematics | [Georgia’s K-12 Mathematics Standards (SY2023-2024)](https://case.georgiastandards.org/ims/case/v1p1/CFDocuments/e9dd7229-3558-4df2-85c6-57b8938f6180) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Science | [Science - Georgia Standards of Excellence](https://case.georgiastandards.org/ims/case/v1p1/CFDocuments/27a08dc6-416e-11e7-ba71-02bd89fdd987) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -88,7 +88,7 @@ Matched **133** related statement(s) across K-12. Mapped kit pages: [K-12 Scope 
 | :--- | :--- | :--- | :--- |
 | [11.L.V.1.a](https://case.georgiastandards.org/ims/case/v1p0/CFItems/069919c9-ee91-4088-9598-130b8ff0d5cb) | Grades 9-12 | English Language Arts | Acquire a range of general, academic, disciplinary, technical, and professional vocabulary through grade-level print, digital, and/or multimodal texts or content. (I) |
 | [11.L.V.3.d](https://case.georgiastandards.org/ims/case/v1p0/CFItems/351b0af3-f091-4206-862b-25361662b33b) | Grades 9-12 | English Language Arts | Use available print and/or digital resources, including reference materials, style guides, digital tools (e.g., online searches, embedded word processing features) to determine, clarify, or verify the meaning of unknown or multiple-meaning words and phrases. (I) |
-| [12.L.V.3.d](https://case.georgiastandards.org/ims/case/v1p0/CFItems/583e9f09-294f-4749-a0ee-01702bc0c12f) | Grades 9-12 | English Language Arts | Use available print and/or digital resources, including reference materials, style guides, digital tools (e.g., online searches, embedded word processing features) to determine, clarify, or verify the meaning of unknown or multiple-meaning words and phrases. (I) |
+| [12.L.V.3.d](https://opensalt.net/ims/case/v1p0/CFDocuments/391c3abe-c1ec-4a4a-a942-c9e152b35102) | Grades 9-12 | English Language Arts | Use available print and/or digital resources, including reference materials, style guides, digital tools (e.g., online searches, embedded word processing features) to determine, clarify, or verify the meaning of unknown or multiple-meaning words and phrases. (I) |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 

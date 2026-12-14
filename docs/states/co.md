@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Colorado Academic Standards: Reading, Writing, and Communicating (2020)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/15efab6b-eb8f-11e9-9f9f-0242ac140002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Colorado Academic Standards for Social Studies](https://satchelcommons.com/ims/case/v1p0/CFDocuments/76b42a09-b200-488d-96c7-a86f5ed413cd) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Colorado Academic Standards: Mathematics (2020)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/15efaf76-eb8f-11e9-9f9f-0242ac140002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Colorado Academic Standards for Science (2020)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/e08f051b-8236-486a-b9f2-a46da59facd4) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Colorado Academic Standards: Reading, Writing, and Communicating (2020)](https://opensalt.net/ims/case/v1p0/CFDocuments/15efab6b-eb8f-11e9-9f9f-0242ac140002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Colorado Academic Standards for Social Studies](https://opensalt.net/ims/case/v1p0/CFDocuments/76b42a09-b200-488d-96c7-a86f5ed413cd) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Colorado Academic Standards: Mathematics (2020)](https://opensalt.net/ims/case/v1p0/CFDocuments/15efaf76-eb8f-11e9-9f9f-0242ac140002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Colorado Academic Standards for Science (2020)](https://opensalt.net/ims/case/v1p0/CFDocuments/e08f051b-8236-486a-b9f2-a46da59facd4) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Colorado Standards
 
@@ -74,9 +74,9 @@ Matched **13** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [RWC20-GR.6-S.3-GLE.4-EO.f](https://satchelcommons.com/ims/case/v1p0/CFItems/1661a7ba-eb8f-11e9-9f9f-0242ac140002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others. |
-| [RWC20-GR.5-S.3-GLE.4-EO.e](https://satchelcommons.com/ims/case/v1p0/CFItems/1660eabe-eb8f-11e9-9f9f-0242ac140002) | Grades 3-5 | English Language Arts | With some guidance and support from adults, use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others. |
-| [RWC20-GR.1112-S.3-GLE.4-EO.f](https://satchelcommons.com/ims/case/v1p0/CFItems/16642e79-eb8f-11e9-9f9f-0242ac140002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [RWC20-GR.6-S.3-GLE.4-EO.f](https://opensalt.net/ims/case/v1p0/CFItems/1661a7ba-eb8f-11e9-9f9f-0242ac140002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others. |
+| [RWC20-GR.5-S.3-GLE.4-EO.e](https://opensalt.net/ims/case/v1p0/CFItems/1660eabe-eb8f-11e9-9f9f-0242ac140002) | Grades 3-5 | English Language Arts | With some guidance and support from adults, use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others. |
+| [RWC20-GR.1112-S.3-GLE.4-EO.f](https://opensalt.net/ims/case/v1p0/CFItems/16642e79-eb8f-11e9-9f9f-0242ac140002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **40** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [RWC20-GR.8-S.4-GLE.1-EO.b](https://satchelcommons.com/ims/case/v1p0/CFItems/16632820-eb8f-11e9-9f9f-0242ac140002) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation. |
-| [RWC20-GR.7-S.4-GLE.1-EO.b](https://satchelcommons.com/ims/case/v1p0/CFItems/1662a34d-eb8f-11e9-9f9f-0242ac140002) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation. |
-| [RWC20-GR.910-S.3-GLE.4-EO.b.iii](https://satchelcommons.com/ims/case/v1p0/CFItems/1663f0ce-eb8f-11e9-9f9f-0242ac140002) | Grades 9-12 | English Language Arts | Correctly spell frequently used words and consult reference materials (for example: dictionaries, both print and digital, spell check, and/or trusted peers and/or adults) to determine the spelling of less frequent vocabulary. |
+| [RWC20-GR.8-S.4-GLE.1-EO.b](https://opensalt.net/ims/case/v1p0/CFItems/16632820-eb8f-11e9-9f9f-0242ac140002) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation. |
+| [RWC20-GR.7-S.4-GLE.1-EO.b](https://opensalt.net/ims/case/v1p0/CFItems/1662a34d-eb8f-11e9-9f9f-0242ac140002) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation. |
+| [RWC20-GR.910-S.3-GLE.4-EO.b.iii](https://opensalt.net/ims/case/v1p0/CFItems/1663f0ce-eb8f-11e9-9f9f-0242ac140002) | Grades 9-12 | English Language Arts | Correctly spell frequently used words and consult reference materials (for example: dictionaries, both print and digital, spell check, and/or trusted peers and/or adults) to determine the spelling of less frequent vocabulary. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **16** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [RWC20-GR.1112-S.1-GLE.1-EO.b](https://satchelcommons.com/ims/case/v1p0/CFItems/16645c62-eb8f-11e9-9f9f-0242ac140002) | Grades 9-12 | English Language Arts | Integrate multiple sources of information presented in diverse formats and media (for example: visually, quantitatively, orally) in order to make informed decisions and solve problems, evaluating the credibility and accuracy of each source and noting any discrepancies among the data. |
-| [RWC20-GR.4-S.1-GLE.1-EO.b](https://satchelcommons.com/ims/case/v1p0/CFItems/16606371-eb8f-11e9-9f9f-0242ac140002) | Grades 3-5 | English Language Arts | Paraphrase portions of a text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
-| [RWC20-GR.1112-S.1-GLE.2-EO.b](https://satchelcommons.com/ims/case/v1p0/CFItems/1664596e-eb8f-11e9-9f9f-0242ac140002) | Grades 9-12 | English Language Arts | Make strategic use of digital media (for example: textual, graphical, audio, visual, and interactive elements) in presentations to enhance understanding of findings, reasoning, and evidence and to add interest. |
+| [RWC20-GR.1112-S.1-GLE.1-EO.b](https://opensalt.net/ims/case/v1p0/CFItems/16645c62-eb8f-11e9-9f9f-0242ac140002) | Grades 9-12 | English Language Arts | Integrate multiple sources of information presented in diverse formats and media (for example: visually, quantitatively, orally) in order to make informed decisions and solve problems, evaluating the credibility and accuracy of each source and noting any discrepancies among the data. |
+| [RWC20-GR.4-S.1-GLE.1-EO.b](https://opensalt.net/ims/case/v1p0/CFItems/16606371-eb8f-11e9-9f9f-0242ac140002) | Grades 3-5 | English Language Arts | Paraphrase portions of a text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
+| [RWC20-GR.1112-S.1-GLE.2-EO.b](https://opensalt.net/ims/case/v1p0/CFItems/1664596e-eb8f-11e9-9f9f-0242ac140002) | Grades 9-12 | English Language Arts | Make strategic use of digital media (for example: textual, graphical, audio, visual, and interactive elements) in presentations to enhance understanding of findings, reasoning, and evidence and to add interest. |
 
 ### Technology and its impact on society (Social Studies)
 

@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Ohio Learning Standards for English Language Arts (2017)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c648e3cc-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Ohio Learning Standards for Social Studies](https://satchelcommons.com/ims/case/v1p0/CFDocuments/043916c9-7084-4099-ae36-4407dab6caf3) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Ohio Learning Standards for Mathematics (2017)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c63b33bf-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Ohio Learning Standards for Science](https://satchelcommons.com/ims/case/v1p0/CFDocuments/eb230a90-fa32-41a2-bb44-5e2c9d31c240) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Ohio Learning Standards for English Language Arts (2017)](https://opensalt.net/ims/case/v1p0/CFDocuments/c648e3cc-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Ohio Learning Standards for Social Studies](https://opensalt.net/ims/case/v1p0/CFDocuments/043916c9-7084-4099-ae36-4407dab6caf3) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Ohio Learning Standards for Mathematics (2017)](https://opensalt.net/ims/case/v1p0/CFDocuments/c63b33bf-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Ohio Learning Standards for Science](https://opensalt.net/ims/case/v1p0/CFDocuments/eb230a90-fa32-41a2-bb44-5e2c9d31c240) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Ohio Standards
 
@@ -74,9 +74,9 @@ Matched **25** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [CCRA.W.6](https://satchelcommons.com/ims/case/v1p0/CFItems/644fa446-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Use technology, including the Internet, to produce and publish writing and to interact and collaborate with others. |
-| [WHST.6-8.6](https://satchelcommons.com/ims/case/v1p0/CFItems/63d30741-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
-| [WHST.11-12.6](https://satchelcommons.com/ims/case/v1p0/CFItems/63d2dd77-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [CCRA.W.6](https://opensalt.net/ims/case/v1p0/CFItems/644fa446-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Use technology, including the Internet, to produce and publish writing and to interact and collaborate with others. |
+| [WHST.6-8.6](https://opensalt.net/ims/case/v1p0/CFItems/63d30741-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
+| [WHST.11-12.6](https://opensalt.net/ims/case/v1p0/CFItems/63d2dd77-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **61** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [WHST.11-12.8](https://satchelcommons.com/ims/case/v1p0/CFItems/63833d45-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the strengths and limitations of each source in terms of the specific task, purpose, and audience; integrate information into the text selectively to maintain the flow of id |
-| [W.3.8](https://satchelcommons.com/ims/case/v1p0/CFItems/6382fc25-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Recall information from experiences or gather information from print and digital sources; take brief notes on sources and sort evidence into provided categories. |
-| [L.9-10.4.c](https://satchelcommons.com/ims/case/v1p0/CFItems/6452de0e-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Consult general and specialized reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning, part of speech, or etymology. |
+| [WHST.11-12.8](https://opensalt.net/ims/case/v1p0/CFItems/63833d45-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the strengths and limitations of each source in terms of the specific task, purpose, and audience; integrate information into the text selectively to maintain the flow of id |
+| [W.3.8](https://opensalt.net/ims/case/v1p0/CFItems/6382fc25-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Recall information from experiences or gather information from print and digital sources; take brief notes on sources and sort evidence into provided categories. |
+| [L.9-10.4.c](https://opensalt.net/ims/case/v1p0/CFItems/6452de0e-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Consult general and specialized reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning, part of speech, or etymology. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **36** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SL.6.2](https://satchelcommons.com/ims/case/v1p0/CFItems/6382c54b-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Interpret information presented in diverse media and formats (e.g., visually, quantitatively, orally) and explain how it contributes to a topic, text, or issue under study. |
-| [SL.K.2](https://satchelcommons.com/ims/case/v1p0/CFItems/6382dc23-d7cc-11e8-824f-0242ac160002) | Kindergarten | English Language Arts | Confirm understanding of a text read aloud or information presented in various media and other formats (e.g., orally) by asking and answering questions about key details and requesting clarification if something is not understood. |
-| [SL.3.2](https://satchelcommons.com/ims/case/v1p0/CFItems/6382b4ca-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Determine the main ideas and supporting details of a text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
+| [SL.6.2](https://opensalt.net/ims/case/v1p0/CFItems/6382c54b-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Interpret information presented in diverse media and formats (e.g., visually, quantitatively, orally) and explain how it contributes to a topic, text, or issue under study. |
+| [SL.K.2](https://opensalt.net/ims/case/v1p0/CFItems/6382dc23-d7cc-11e8-824f-0242ac160002) | Kindergarten | English Language Arts | Confirm understanding of a text read aloud or information presented in various media and other formats (e.g., orally) by asking and answering questions about key details and requesting clarification if something is not understood. |
+| [SL.3.2](https://opensalt.net/ims/case/v1p0/CFItems/6382b4ca-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Determine the main ideas and supporting details of a text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **19** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [CWI.14](https://satchelcommons.com/ims/case/v1p0/CFItems/423dca2b-2599-4bf7-8efd-115b39434531) | Grades 9-12 | Social Studies | The development and use of technology influences economic, political, ethical and social issues. |
-| [CWI.15](https://satchelcommons.com/ims/case/v1p0/CFItems/f2f54974-0232-4864-86c3-8893dc04b599) | Grades 9-12 | Social Studies | Technologies inevitably involve trade-offs between costs and benefits. Decisions about the use of products and systems can result in intended and unintended consequences. |
-| [AH.8](https://satchelcommons.com/ims/case/v1p0/CFItems/15a7e41f-c545-4c83-9fa9-dab3a4b5c505) | Grades 9-12 | Social Studies | The rise of corporations, heavy industry, mechanized farming and technological innovations transformed the American economy from an agrarian to an increasingly urban industrial society. |
+| [CWI.14](https://opensalt.net/ims/case/v1p0/CFItems/423dca2b-2599-4bf7-8efd-115b39434531) | Grades 9-12 | Social Studies | The development and use of technology influences economic, political, ethical and social issues. |
+| [CWI.15](https://opensalt.net/ims/case/v1p0/CFItems/f2f54974-0232-4864-86c3-8893dc04b599) | Grades 9-12 | Social Studies | Technologies inevitably involve trade-offs between costs and benefits. Decisions about the use of products and systems can result in intended and unintended consequences. |
+| [AH.8](https://education.ohio.gov/getattachment/Topics/Learning-in-Ohio/Social-Studies/Ohio-s-Learning-Standards-for-Social-Studies/Ohio-s-Learning-Standards-for-Social-Studies_01-2019.pdf.aspx?lang=en-US) | Grades 9-12 | Social Studies | The rise of corporations, heavy industry, mechanized farming and technological innovations transformed the American economy from an agrarian to an increasingly urban industrial society. |
 
 ### Explicit artificial intelligence references
 

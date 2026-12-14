@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [New York State Next Generation English Language Arts Learning Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c649cfd7-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [New York State Social Studies Learning Standards and K-12 Social Studies Framework](https://satchelcommons.com/ims/case/v1p0/CFDocuments/8c9c05bc-fa27-400e-8395-8350532912f4) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [New York State Next Generation Mathematics Learning Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c649d172-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [New York State P-12 Science Learning Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/9a18115e-68a7-4db3-a667-911e7347ca14) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [New York State Next Generation English Language Arts Learning Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/c649cfd7-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [New York State Social Studies Learning Standards and K-12 Social Studies Framework](https://opensalt.net/ims/case/v1p0/CFDocuments/8c9c05bc-fa27-400e-8395-8350532912f4) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [New York State Next Generation Mathematics Learning Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/c649d172-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [New York State P-12 Science Learning Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/9a18115e-68a7-4db3-a667-911e7347ca14) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to New York Standards
 
@@ -74,9 +74,9 @@ Matched **4** related statement(s) across K-12. Mapped kit pages: [Staff Guideli
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [8.2a](https://satchelcommons.com/ims/case/v1p0/CFItems/fc0e5db3-e443-4b49-862e-5bb9efda9688) | Grades 6-8 | Social Studies | Technological developments changed the modes of production, and access to natural resources facilitated increased industrialization. The demand for labor in urban industrial areas resulted in increased migration from rural areas and a rapid increase in immigration to the United States. New York City |
-| [6.7a](https://satchelcommons.com/ims/case/v1p0/CFItems/1e05fb67-6fbc-455f-ac10-d76ec9df29d4) | Grades 6-8 | Social Studies | The Silk Roads, the Indian Ocean, and the Trans-Saharan routes formed the major Afro-Eurasian trade networks connecting the East and the West. Ideas, people, technologies, products, and diseases moved along these routes. |
-| [10.8.b](https://satchelcommons.com/ims/case/v1p0/CFItems/e585ba4f-08b2-4277-97a0-38747774b63f) | Grades 9-12 | Social Studies | Tensions between agents of modernization and traditional cultures have resulted in ongoing debates within affected societies regarding social norms, gender roles, and the role of authorities and institutions. - Students will investigate, compare, and contrast tensions between modernization and tradi |
+| [8.2a](https://opensalt.net/ims/case/v1p0/CFItems/fc0e5db3-e443-4b49-862e-5bb9efda9688) | Grades 6-8 | Social Studies | Technological developments changed the modes of production, and access to natural resources facilitated increased industrialization. The demand for labor in urban industrial areas resulted in increased migration from rural areas and a rapid increase in immigration to the United States. New York City |
+| [6.7a](https://opensalt.net/ims/case/v1p0/CFItems/1e05fb67-6fbc-455f-ac10-d76ec9df29d4) | Grades 6-8 | Social Studies | The Silk Roads, the Indian Ocean, and the Trans-Saharan routes formed the major Afro-Eurasian trade networks connecting the East and the West. Ideas, people, technologies, products, and diseases moved along these routes. |
+| [10.8.b](https://opensalt.net/ims/case/v1p0/CFItems/e585ba4f-08b2-4277-97a0-38747774b63f) | Grades 9-12 | Social Studies | Tensions between agents of modernization and traditional cultures have resulted in ongoing debates within affected societies regarding social norms, gender roles, and the role of authorities and institutions. - Students will investigate, compare, and contrast tensions between modernization and tradi |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **27** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [WHST.6](https://satchelcommons.com/ims/case/v1p0/CFItems/72b711df-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source by applying discipline-specific criteria used in the social sciences or sciences; and quote or paraphrase the data/accounts and conclusions of other |
-| [8SL5](https://satchelcommons.com/ims/case/v1p0/CFItems/70e163d7-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Integrate digital media and/or visual displays in presentations to clarify information, strengthen claims and evidence, and add elements of interest to engage the audience. |
-| [7R7](https://satchelcommons.com/ims/case/v1p0/CFItems/70e07dfd-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Compare and contrast a written text with audio, filmed, staged, or digital versions in order to analyze the effects of techniques unique to each media and each format’s portrayal of a subject. (RI&RL) |
+| [WHST.6](https://opensalt.net/ims/case/v1p0/CFItems/72b711df-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source by applying discipline-specific criteria used in the social sciences or sciences; and quote or paraphrase the data/accounts and conclusions of other |
+| [8SL5](https://opensalt.net/ims/case/v1p0/CFItems/70e163d7-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Integrate digital media and/or visual displays in presentations to clarify information, strengthen claims and evidence, and add elements of interest to engage the audience. |
+| [7R7](https://opensalt.net/ims/case/v1p0/CFItems/70e07dfd-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Compare and contrast a written text with audio, filmed, staged, or digital versions in order to analyze the effects of techniques unique to each media and each format’s portrayal of a subject. (RI&RL) |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **31** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [RH.7](https://satchelcommons.com/ims/case/v1p0/CFItems/72d327dc-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, as well as in words) in order to address a question or solve a problem. |
-| [8SL5](https://satchelcommons.com/ims/case/v1p0/CFItems/70e163d7-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Integrate digital media and/or visual displays in presentations to clarify information, strengthen claims and evidence, and add elements of interest to engage the audience. |
-| [7R7](https://satchelcommons.com/ims/case/v1p0/CFItems/70e07dfd-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Compare and contrast a written text with audio, filmed, staged, or digital versions in order to analyze the effects of techniques unique to each media and each format’s portrayal of a subject. (RI&RL) |
+| [RH.7](https://opensalt.net/ims/case/v1p0/CFItems/72d327dc-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, as well as in words) in order to address a question or solve a problem. |
+| [8SL5](https://opensalt.net/ims/case/v1p0/CFItems/70e163d7-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Integrate digital media and/or visual displays in presentations to clarify information, strengthen claims and evidence, and add elements of interest to engage the audience. |
+| [7R7](https://opensalt.net/ims/case/v1p0/CFItems/70e07dfd-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Compare and contrast a written text with audio, filmed, staged, or digital versions in order to analyze the effects of techniques unique to each media and each format’s portrayal of a subject. (RI&RL) |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **32** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [11.3.a](https://satchelcommons.com/ims/case/v1p0/CFItems/a7d5af6d-74f0-4dc3-99f8-aaa2a4e52fb3) | Grades 9-12 | Social Studies | American nationalism was both strengthened and challenged by territorial expansion and economic growth. - Students will examine how the Louisiana Purchase, the War of 1812, and the Monroe Doctrine strengthened nationalism. - Students will examine the market revolution, including technological develo |
-| [1.9c](https://satchelcommons.com/ims/case/v1p0/CFItems/e3cb4244-36bd-48e4-8d1c-68c7b3347079) | Grades 1-2 | Social Studies | People use tools, technologies, and other resources to meet their needs and wants. |
-| [8.2a](https://satchelcommons.com/ims/case/v1p0/CFItems/fc0e5db3-e443-4b49-862e-5bb9efda9688) | Grades 6-8 | Social Studies | Technological developments changed the modes of production, and access to natural resources facilitated increased industrialization. The demand for labor in urban industrial areas resulted in increased migration from rural areas and a rapid increase in immigration to the United States. New York City |
+| [11.3.a](https://opensalt.net/ims/case/v1p0/CFItems/a7d5af6d-74f0-4dc3-99f8-aaa2a4e52fb3) | Grades 9-12 | Social Studies | American nationalism was both strengthened and challenged by territorial expansion and economic growth. - Students will examine how the Louisiana Purchase, the War of 1812, and the Monroe Doctrine strengthened nationalism. - Students will examine the market revolution, including technological develo |
+| [1.9c](https://opensalt.net/ims/case/v1p0/CFItems/e3cb4244-36bd-48e4-8d1c-68c7b3347079) | Grades 1-2 | Social Studies | People use tools, technologies, and other resources to meet their needs and wants. |
+| [8.2a](https://opensalt.net/ims/case/v1p0/CFItems/fc0e5db3-e443-4b49-862e-5bb9efda9688) | Grades 6-8 | Social Studies | Technological developments changed the modes of production, and access to natural resources facilitated increased industrialization. The demand for labor in urban industrial areas resulted in increased migration from rural areas and a rapid increase in immigration to the United States. New York City |
 
 ### Explicit artificial intelligence references
 

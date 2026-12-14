@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Nevada Academic Content Standards for English Language Arts and Literacy (2010)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c648ce31-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Nevada Academic Content Standards for Social Studies](https://satchelcommons.com/ims/case/v1p0/CFDocuments/f9e5f0da-55a4-433e-aa92-6c91e66dc25c) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Nevada Academic Content Standards for Mathematics](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c648d1c5-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Nevada Academic Content Standards for Science](https://satchelcommons.com/ims/case/v1p0/CFDocuments/866f0099-91a3-4119-b1bf-c718c7c27862) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Nevada Academic Content Standards for English Language Arts and Literacy (2010)](https://opensalt.net/ims/case/v1p0/CFDocuments/c648ce31-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Nevada Academic Content Standards for Social Studies](https://opensalt.net/ims/case/v1p0/CFDocuments/f9e5f0da-55a4-433e-aa92-6c91e66dc25c) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Nevada Academic Content Standards for Mathematics](https://opensalt.net/ims/case/v1p0/CFDocuments/c648d1c5-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Nevada Academic Content Standards for Science](https://opensalt.net/ims/case/v1p0/CFDocuments/866f0099-91a3-4119-b1bf-c718c7c27862) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Nevada Standards
 
@@ -74,9 +74,9 @@ Matched **21** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.1.6](https://satchelcommons.com/ims/case/v1p0/CFItems/628623b9-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
-| [WHST.6-8.6](https://satchelcommons.com/ims/case/v1p0/CFItems/628698d2-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
-| [WHST.6-8.6](https://satchelcommons.com/ims/case/v1p0/CFItems/628693f3-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
+| [W.1.6](https://opensalt.net/ims/case/v1p0/CFItems/628623b9-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
+| [WHST.6-8.6](https://opensalt.net/ims/case/v1p0/CFItems/628698d2-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
+| [WHST.6-8.6](https://opensalt.net/ims/case/v1p0/CFItems/628693f3-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **61** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [L.11-12.4.c](https://satchelcommons.com/ims/case/v1p0/CFItems/6289e913-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Consult general and specialized reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning, its part of speech, its etymology, or its standard usage. |
-| [WHST.6-8.8](https://satchelcommons.com/ims/case/v1p0/CFItems/62848b04-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation. |
-| [L.5.4.c](https://satchelcommons.com/ims/case/v1p0/CFItems/628a1047-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Consult reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation and determine or clarify the precise meaning of key words and phrases. |
+| [L.11-12.4.c](https://opensalt.net/ims/case/v1p0/CFItems/6289e913-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Consult general and specialized reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning, its part of speech, its etymology, or its standard usage. |
+| [WHST.6-8.8](https://opensalt.net/ims/case/v1p0/CFItems/62848b04-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation. |
+| [L.5.4.c](https://opensalt.net/ims/case/v1p0/CFItems/628a1047-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Consult reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation and determine or clarify the precise meaning of key words and phrases. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **42** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [RI.6.7](https://satchelcommons.com/ims/case/v1p0/CFItems/62806dd7-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Integrate information presented in different media or formats (e.g., visually, quantitatively) as well as in words to develop a coherent understanding of a topic or issue. |
-| [SL.4.2](https://satchelcommons.com/ims/case/v1p0/CFItems/6283e4d7-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Paraphrase portions of a text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
-| [SL.3.2](https://satchelcommons.com/ims/case/v1p0/CFItems/6283dce4-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Determine the main ideas and supporting details of a text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
+| [RI.6.7](https://opensalt.net/ims/case/v1p0/CFItems/62806dd7-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Integrate information presented in different media or formats (e.g., visually, quantitatively) as well as in words to develop a coherent understanding of a topic or issue. |
+| [SL.4.2](https://opensalt.net/ims/case/v1p0/CFItems/6283e4d7-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Paraphrase portions of a text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
+| [SL.3.2](https://opensalt.net/ims/case/v1p0/CFItems/6283dce4-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Determine the main ideas and supporting details of a text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **15** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SS.9-12.US.9](https://satchelcommons.com/ims/case/v1p0/CFItems/3810d387-3e75-4aa6-a7d6-79529430bdbe) | Grades 9-12 | Social Studies | Present adaptations of arguments and explanations that feature complex ideas and diverse perspectives on issues and topics to reach a range of audiences within and outside the classroom, using print, oral, and/or digital technologies. |
-| [SS.6-8.EUSH.37](https://satchelcommons.com/ims/case/v1p0/CFItems/150fabd8-736a-46ec-aab9-f381fef79392) | Grades 6-8 | Social Studies | Explain how changes in transportation, communication, and technology influenced the movement of people, goods, and ideas throughout early U.S. history. |
-| [SS.9-12.WH.34](https://satchelcommons.com/ims/case/v1p0/CFItems/63f9b2ee-bdf5-46d8-ae92-b06147a4e89d) | Grades 9-12 | Social Studies | Use demographic data to analyze various factors that shape human environment interactions, including but not limited to: the impacts of disease, technology, economy, scarcity of resources, and culture. |
+| [SS.9-12.US.9](https://opensalt.net/ims/case/v1p0/CFItems/3810d387-3e75-4aa6-a7d6-79529430bdbe) | Grades 9-12 | Social Studies | Present adaptations of arguments and explanations that feature complex ideas and diverse perspectives on issues and topics to reach a range of audiences within and outside the classroom, using print, oral, and/or digital technologies. |
+| [SS.6-8.EUSH.37](https://opensalt.net/ims/case/v1p0/CFItems/150fabd8-736a-46ec-aab9-f381fef79392) | Grades 6-8 | Social Studies | Explain how changes in transportation, communication, and technology influenced the movement of people, goods, and ideas throughout early U.S. history. |
+| [SS.9-12.WH.34](https://opensalt.net/ims/case/v1p0/CFItems/63f9b2ee-bdf5-46d8-ae92-b06147a4e89d) | Grades 9-12 | Social Studies | Use demographic data to analyze various factors that shape human environment interactions, including but not limited to: the impacts of disease, technology, economy, scarcity of resources, and culture. |
 
 ### Explicit artificial intelligence references
 

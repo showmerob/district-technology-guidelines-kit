@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [New Hampshire English Language Arts/Literacy Standards (2010)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c648d542-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [K-12 New Hampshire Social Studies Curriculum Framework](https://satchelcommons.com/ims/case/v1p0/CFDocuments/822e5a6e-bcb0-45b8-bb82-a2c88d5b4bb7) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [New Hampshire K-12 Mathematics Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c648d8ba-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [New Hampshire Next Generation Science Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/b6a866cf-e837-426e-bdd8-25fe88e3f454) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [New Hampshire English Language Arts/Literacy Standards (2010)](https://opensalt.net/ims/case/v1p0/CFDocuments/c648d542-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [K-12 New Hampshire Social Studies Curriculum Framework](https://opensalt.net/ims/case/v1p0/CFDocuments/822e5a6e-bcb0-45b8-bb82-a2c88d5b4bb7) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [New Hampshire K-12 Mathematics Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/c648d8ba-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [New Hampshire Next Generation Science Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/b6a866cf-e837-426e-bdd8-25fe88e3f454) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to New Hampshire Standards
 
@@ -74,9 +74,9 @@ Matched **36** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.9-10.6](https://satchelcommons.com/ims/case/v1p0/CFItems/6355c3e0-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically. |
-| [WHST.11-12.6](https://satchelcommons.com/ims/case/v1p0/CFItems/6355d5b4-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
-| [W.1.6](https://satchelcommons.com/ims/case/v1p0/CFItems/629beb43-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
+| [W.9-10.6](https://opensalt.net/ims/case/v1p0/CFItems/6355c3e0-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically. |
+| [WHST.11-12.6](https://opensalt.net/ims/case/v1p0/CFItems/6355d5b4-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [W.1.6](https://opensalt.net/ims/case/v1p0/CFItems/629beb43-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **61** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.9-10.6](https://satchelcommons.com/ims/case/v1p0/CFItems/6355c3e0-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically. |
-| [RL.2.7](https://satchelcommons.com/ims/case/v1p0/CFItems/62970dff-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | Use information gained from the illustrations and words in a print or digital text to demonstrate understanding of its characters, setting, or plot. |
-| [L.3.4.d](https://satchelcommons.com/ims/case/v1p0/CFItems/635b5c72-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Use glossaries or beginning dictionaries, both print and digital, to determine or clarify the precise meaning of key words and phrases. |
+| [W.9-10.6](https://opensalt.net/ims/case/v1p0/CFItems/6355c3e0-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically. |
+| [RL.2.7](https://opensalt.net/ims/case/v1p0/CFItems/62970dff-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | Use information gained from the illustrations and words in a print or digital text to demonstrate understanding of its characters, setting, or plot. |
+| [L.3.4.d](https://opensalt.net/ims/case/v1p0/CFItems/635b5c72-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Use glossaries or beginning dictionaries, both print and digital, to determine or clarify the precise meaning of key words and phrases. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **33** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SL.2.2](https://satchelcommons.com/ims/case/v1p0/CFItems/6299c8ac-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | Recount or describe key ideas or details from a text read aloud or information presented orally or through other media. |
-| [SL.8.2](https://satchelcommons.com/ims/case/v1p0/CFItems/6299e575-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Analyze the purpose of information presented in diverse media and formats (e.g., visually, quantitatively, orally) and evaluate the motives (e.g., social, commercial, political) behind its presentation. |
-| [SL.K.2](https://satchelcommons.com/ims/case/v1p0/CFItems/6299eefd-d7cc-11e8-824f-0242ac160002) | Kindergarten | English Language Arts | Confirm understanding of a text read aloud or information presented orally or through other media by asking and answering questions about key details and requesting clarification if something is not understood. |
+| [SL.2.2](https://opensalt.net/ims/case/v1p0/CFItems/6299c8ac-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | Recount or describe key ideas or details from a text read aloud or information presented orally or through other media. |
+| [SL.8.2](https://opensalt.net/ims/case/v1p0/CFItems/6299e575-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Analyze the purpose of information presented in diverse media and formats (e.g., visually, quantitatively, orally) and evaluate the motives (e.g., social, commercial, political) behind its presentation. |
+| [SL.K.2](https://opensalt.net/ims/case/v1p0/CFItems/6299eefd-d7cc-11e8-824f-0242ac160002) | Kindergarten | English Language Arts | Confirm understanding of a text read aloud or information presented orally or through other media by asking and answering questions about key details and requesting clarification if something is not understood. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **77** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SS.HI.2.4.1](https://satchelcommons.com/ims/case/v1p0/CFItems/407ad647-b071-4a97-b4f5-310a7a2fc420) | Grades 1-2, Kindergarten | Social Studies | Identify different segments of the United States economy, e.g., farm, manufacturing, or retail. (Themes: D: Material Wants and Needs, G: Science, Technology, and Society) |
-| [SS.GE.8.4.1](https://satchelcommons.com/ims/case/v1p0/CFItems/4a5de902-65e5-4935-a75c-9504a75345e5) | Grades 6-8 | Social Studies | Describe ways in which physical and human regional systems are interconnected, e.g., canal systems or "hub-and-spoke" airline operations. (Themes: C: People, Places and Environment, G: Science, Technology, and Society) |
-| [SS.EC.8.5.1](https://satchelcommons.com/ims/case/v1p0/CFItems/80239b5e-bdd4-4f01-a08d-41af3452ccb4) | Grades 6-8 | Social Studies | Distinguish among the different methods of allocating resources, e.g., traditional, free market, or command economies. (Themes: D: Material Wants and Needs, F: Global Transformation, G: Science, Technology, and Society) |
+| [SS.HI.2.4.1](https://opensalt.net/ims/case/v1p0/CFItems/407ad647-b071-4a97-b4f5-310a7a2fc420) | Grades 1-2, Kindergarten | Social Studies | Identify different segments of the United States economy, e.g., farm, manufacturing, or retail. (Themes: D: Material Wants and Needs, G: Science, Technology, and Society) |
+| [SS.GE.8.4.1](https://opensalt.net/ims/case/v1p0/CFItems/4a5de902-65e5-4935-a75c-9504a75345e5) | Grades 6-8 | Social Studies | Describe ways in which physical and human regional systems are interconnected, e.g., canal systems or "hub-and-spoke" airline operations. (Themes: C: People, Places and Environment, G: Science, Technology, and Society) |
+| [SS.EC.8.5.1](https://opensalt.net/ims/case/v1p0/CFItems/80239b5e-bdd4-4f01-a08d-41af3452ccb4) | Grades 6-8 | Social Studies | Distinguish among the different methods of allocating resources, e.g., traditional, free market, or command economies. (Themes: D: Material Wants and Needs, F: Global Transformation, G: Science, Technology, and Society) |
 
 ### Explicit artificial intelligence references
 

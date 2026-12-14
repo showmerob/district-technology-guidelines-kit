@@ -35,15 +35,15 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Pennsylvania Core English Language Arts](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c638bb1c-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Pennsylvania Academic Standards for Civics and Government (2009-2010)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/ee75c8d3-0d1d-4c71-a45c-e4d087981ae5) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Pennsylvania Academic Standards for Economics (2009-2010)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/baf5da65-df9f-4b6c-8009-b6e9f95231f8) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Pennsylvania Academic Standards for Geography (2009-2010)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/08ed0d82-b3c6-4343-8080-4cc172dadbbb) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Pennsylvania Academic Standards for History (2009-2012)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/41daba32-2f14-4338-92f0-a62321a2420b) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Pennsylvania Core Standards for Reading and Writing in History and Social Studies](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c0344c0e-7f7a-41e1-99fb-5e43c8f38846) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Pennsylvania Core Math Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c627f1db-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Pennsylvania Core Standards for Reading and Writing in Science and Technical Subjects (2014)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/8a8cef9e-4579-4c1a-a077-ee14c16ae46f) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Pennsylvania Science, Technology & Engineering, and Environmental Literacy & Sustainability Standards (STEELS) (2023)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/20b120fb-2284-474d-ab2d-3d23ca6fb78b) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Pennsylvania Core English Language Arts](https://opensalt.net/ims/case/v1p0/CFDocuments/c638bb1c-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Pennsylvania Academic Standards for Civics and Government (2009-2010)](https://www.pdesas.org/Page/Viewer/ViewPage/11?SectionPageItemId=468) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Pennsylvania Academic Standards for Economics (2009-2010)](https://www.pdesas.org/Page/Viewer/ViewPage/11?SectionPageItemId=468) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Pennsylvania Academic Standards for Geography (2009-2010)](https://opensalt.net/ims/case/v1p0/CFDocuments/08ed0d82-b3c6-4343-8080-4cc172dadbbb) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Pennsylvania Academic Standards for History (2009-2012)](https://www.pdesas.org/Page/Viewer/ViewPage/11?SectionPageItemId=468) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Pennsylvania Core Standards for Reading and Writing in History and Social Studies](https://opensalt.net/ims/case/v1p0/CFDocuments/c0344c0e-7f7a-41e1-99fb-5e43c8f38846) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Pennsylvania Core Math Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/c627f1db-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Pennsylvania Core Standards for Reading and Writing in Science and Technical Subjects (2014)](https://www.pdesas.org/Page/Viewer/ViewPage/11?SectionPageItemId=457) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Pennsylvania Science, Technology & Engineering, and Environmental Literacy & Sustainability Standards (STEELS) (2023)](https://www.pdesas.org/Page/Viewer/ViewPage/11?SectionPageItemId=457) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Pennsylvania Standards
 
@@ -80,9 +80,9 @@ Matched **15** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [CC.8.6.9-10.E](https://satchelcommons.com/ims/case/v1p0/CFItems/db1de162-5fed-4874-a07b-9bc66f38708a) | Grades 9-12 | Social Studies | Use technology, including the Internet, to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically. |
-| [CC.1.4.7.U](https://satchelcommons.com/ims/case/v1p0/CFItems/402246e0-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and link to and cite sources as well as to interact and collaborate with others, including linking to and citing sources. |
-| [CC.1.4.3.U](https://satchelcommons.com/ims/case/v1p0/CFItems/401d9d6b-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | With guidance and support, use technology to produce and publish writing (using keyboarding skills) as well as to interact and collaborate with others. |
+| [CC.8.6.9-10.E](https://opensalt.net/ims/case/v1p0/CFItems/db1de162-5fed-4874-a07b-9bc66f38708a) | Grades 9-12 | Social Studies | Use technology, including the Internet, to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically. |
+| [CC.1.4.7.U](https://opensalt.net/ims/case/v1p0/CFItems/402246e0-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and link to and cite sources as well as to interact and collaborate with others, including linking to and citing sources. |
+| [CC.1.4.3.U](https://opensalt.net/ims/case/v1p0/CFItems/401d9d6b-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | With guidance and support, use technology to produce and publish writing (using keyboarding skills) as well as to interact and collaborate with others. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -92,9 +92,9 @@ Matched **24** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [CC.1.4.7.U](https://satchelcommons.com/ims/case/v1p0/CFItems/402246e0-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and link to and cite sources as well as to interact and collaborate with others, including linking to and citing sources. |
-| [CC.1.4.3.W](https://satchelcommons.com/ims/case/v1p0/CFItems/401e02f4-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Recall information from experiences or gather information from print and digital sources; take brief notes on sources and sort evidence into provided categories. |
-| [CC.1.4.8.U](https://satchelcommons.com/ims/case/v1p0/CFItems/40224fbe-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas efficiently as well as to interact and collaborate with others. |
+| [CC.1.4.7.U](https://opensalt.net/ims/case/v1p0/CFItems/402246e0-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and link to and cite sources as well as to interact and collaborate with others, including linking to and citing sources. |
+| [CC.1.4.3.W](https://opensalt.net/ims/case/v1p0/CFItems/401e02f4-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Recall information from experiences or gather information from print and digital sources; take brief notes on sources and sort evidence into provided categories. |
+| [CC.1.4.8.U](https://opensalt.net/ims/case/v1p0/CFItems/40224fbe-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas efficiently as well as to interact and collaborate with others. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -104,9 +104,9 @@ Matched **67** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [CC.1.5.8.C](https://satchelcommons.com/ims/case/v1p0/CFItems/4022c26e-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Analyze the purpose of information presented in diverse media formats (e.g., visually, quantitatively, orally) and evaluate the motives (e.g., social, commercial, political) behind its presentation. |
-| [5.4.3.D](https://satchelcommons.com/ims/case/v1p0/CFItems/d828621f-d475-4c54-9eb3-dde4453c0b92) | Grades 3-5 | Social Studies | *Media and its Influences* Intentionally Blank |
-| [6.2.3.C](https://satchelcommons.com/ims/case/v1p0/CFItems/800b73c4-8788-4aa6-b538-fc181f1eddae) | Grades 3-5 | Social Studies | *Advertising and Media* Identify types of advertising designed to influence personal choice. |
+| [CC.1.5.8.C](https://opensalt.net/ims/case/v1p0/CFItems/4022c26e-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Analyze the purpose of information presented in diverse media formats (e.g., visually, quantitatively, orally) and evaluate the motives (e.g., social, commercial, political) behind its presentation. |
+| [5.4.3.D](https://www.pdesas.org/Page/Viewer/ViewPage/11?SectionPageItemId=468) | Grades 3-5 | Social Studies | *Media and its Influences* Intentionally Blank |
+| [6.2.3.C](https://www.pdesas.org/Page/Viewer/ViewPage/11?SectionPageItemId=468) | Grades 3-5 | Social Studies | *Advertising and Media* Identify types of advertising designed to influence personal choice. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -116,9 +116,9 @@ Matched **35** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [CC.8.6.9-10.E](https://satchelcommons.com/ims/case/v1p0/CFItems/db1de162-5fed-4874-a07b-9bc66f38708a) | Grades 9-12 | Social Studies | Use technology, including the Internet, to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically. |
-| [8.2.12.C](https://satchelcommons.com/ims/case/v1p0/CFItems/19364199-2680-4b1e-918c-52ee1b83a87d) | Grades 9-12 | Social Studies | *Impact of Continuity and Change on PA History* Evaluate continuity and change in Pennsylvania are interrelated to the US and the world. * Belief systems and religions * Commerce and industry * Technology * Politics and government * Physical and human geography * Social organizations |
-| [8.4.9.C](https://satchelcommons.com/ims/case/v1p0/CFItems/b99b405e-3e40-4231-a4b4-e17defbc0334) | Grades 9-12 | Social Studies | *Impact of Continuity and Change* Analyze how continuity and change have impacted world history. * Belief systems and religions * Commerce and industry * Technology * Politics and government * Physical and human geography * Social oganization |
+| [CC.8.6.9-10.E](https://opensalt.net/ims/case/v1p0/CFItems/db1de162-5fed-4874-a07b-9bc66f38708a) | Grades 9-12 | Social Studies | Use technology, including the Internet, to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically. |
+| [8.2.12.C](https://www.pdesas.org/Page/Viewer/ViewPage/11?SectionPageItemId=468) | Grades 9-12 | Social Studies | *Impact of Continuity and Change on PA History* Evaluate continuity and change in Pennsylvania are interrelated to the US and the world. * Belief systems and religions * Commerce and industry * Technology * Politics and government * Physical and human geography * Social organizations |
+| [8.4.9.C](https://www.pdesas.org/Page/Viewer/ViewPage/11?SectionPageItemId=468) | Grades 9-12 | Social Studies | *Impact of Continuity and Change* Analyze how continuity and change have impacted world history. * Belief systems and religions * Commerce and industry * Technology * Politics and government * Physical and human geography * Social oganization |
 
 ### Explicit artificial intelligence references
 

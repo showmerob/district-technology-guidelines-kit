@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Alaska English/Language Arts Standards (2012) - with WIDA Correspondences](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c64930d4-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Alaska Social Studies (2024) - with WIDA Correspondences](https://satchelcommons.com/ims/case/v1p0/CFDocuments/e9e3676e-bc7c-4a3e-a6f3-49a38899dd59) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Alaska Mathematics Standards (2012) - with WIDA Correspondences](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c649e0a2-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Alaska Science Standards (2019) - with WIDA Correspondences](https://satchelcommons.com/ims/case/v1p0/CFDocuments/ef5da714-d5ba-4db0-aa64-cdf126327c52) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Alaska English/Language Arts Standards (2012) - with WIDA Correspondences](https://ak.satchelcommons.com/ims/case/v1p0/CFDocuments/c64930d4-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Alaska Social Studies (2024) - with WIDA Correspondences](https://ak.satchelcommons.com/ims/case/v1p0/CFDocuments/e9e3676e-bc7c-4a3e-a6f3-49a38899dd59) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Alaska Mathematics Standards (2012) - with WIDA Correspondences](https://ak.satchelcommons.com/ims/case/v1p0/CFDocuments/c649e0a2-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Alaska Science Standards (2019) - with WIDA Correspondences](https://ak.satchelcommons.com/ims/case/v1p0/CFDocuments/ef5da714-d5ba-4db0-aa64-cdf126327c52) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Alaska Standards
 
@@ -74,9 +74,9 @@ Matched **21** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.11-12.6](https://satchelcommons.com/ims/case/v1p0/CFItems/68a35774-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
-| [W.8.6](https://satchelcommons.com/ims/case/v1p0/CFItems/68a38934-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas efficiently as well as to interact and collaborate with others. |
-| [W.5.6](https://satchelcommons.com/ims/case/v1p0/CFItems/68a3722e-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | With some guidance and support from adults, use technology, including the Internet, to produce, edit, and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of two pages in a single sitting. |
+| [W.11-12.6](https://ak.satchelcommons.com/ims/case/v1p0/CFItems/68a35774-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [W.8.6](https://ak.satchelcommons.com/ims/case/v1p0/CFItems/68a38934-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas efficiently as well as to interact and collaborate with others. |
+| [W.5.6](https://ak.satchelcommons.com/ims/case/v1p0/CFItems/68a3722e-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | With some guidance and support from adults, use technology, including the Internet, to produce, edit, and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of two pages in a single sitting. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **61** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.11-12.6](https://satchelcommons.com/ims/case/v1p0/CFItems/68a35774-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
-| [RH.9-10.7](https://satchelcommons.com/ims/case/v1p0/CFItems/689e13ef-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate quantitative or technical analysis (e.g., charts, research data) with qualitative analysis in print or digital texts. |
-| [W.8.6](https://satchelcommons.com/ims/case/v1p0/CFItems/68a38934-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas efficiently as well as to interact and collaborate with others. |
+| [W.11-12.6](https://ak.satchelcommons.com/ims/case/v1p0/CFItems/68a35774-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [RH.9-10.7](https://ak.satchelcommons.com/ims/case/v1p0/CFItems/689e13ef-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate quantitative or technical analysis (e.g., charts, research data) with qualitative analysis in print or digital texts. |
+| [W.8.6](https://ak.satchelcommons.com/ims/case/v1p0/CFItems/68a38934-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas efficiently as well as to interact and collaborate with others. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **40** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SL.11-12.2](https://satchelcommons.com/ims/case/v1p0/CFItems/68a144aa-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, orally) in order to make informed decisions and solve problems, evaluating the credibility and accuracy of each source and noting any discrepancies among the data or information. |
-| [SL.7.2](https://satchelcommons.com/ims/case/v1p0/CFItems/68a171ef-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Analyze the main ideas and supporting details presented in diverse media and formats (e.g., visually, quantitatively/data-related, orally) and explain how the ideas clarify a topic, text, or issue under study. |
-| [SS.9-12.7.2](https://satchelcommons.com/ims/case/v1p0/CFItems/204a2d0e-9341-41dc-ad5f-6025a0a448a9) | Grades 9-12 | Social Studies | Use data and evidence to determine how bias in the media impacts political participation. |
+| [SL.11-12.2](https://ak.satchelcommons.com/ims/case/v1p0/CFItems/68a144aa-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, orally) in order to make informed decisions and solve problems, evaluating the credibility and accuracy of each source and noting any discrepancies among the data or information. |
+| [SL.7.2](https://ak.satchelcommons.com/ims/case/v1p0/CFItems/68a171ef-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Analyze the main ideas and supporting details presented in diverse media and formats (e.g., visually, quantitatively/data-related, orally) and explain how the ideas clarify a topic, text, or issue under study. |
+| [SS.9-12.7.2](https://ak.satchelcommons.com/ims/case/v1p0/CFItems/204a2d0e-9341-41dc-ad5f-6025a0a448a9) | Grades 9-12 | Social Studies | Use data and evidence to determine how bias in the media impacts political participation. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **14** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SS.9-12.19.2](https://satchelcommons.com/ims/case/v1p0/CFItems/ef8254fe-8b00-4941-b82a-c283286838d6) | Grades 9-12 | Social Studies | Evaluate the causes, characteristics, and impact of diffusion: the spread of ideas, beliefs, language, technologies, and diseases over time. |
-| [SS.7.1.2.1](https://satchelcommons.com/ims/case/v1p0/CFItems/8ab95767-8b18-40fb-bd45-88229c50c997) | Grades 6-8 | Social Studies | Evaluate the impact of the Agricultural Revolution and early technological innovations using a variety of primary and secondary sources. |
-| [SS.WH.3.23.1](https://satchelcommons.com/ims/case/v1p0/CFItems/1a6bda54-0176-40a6-ae84-98a539e29f1f) | Grades 9-12 | Social Studies | Explain how social changes and technological innovations in Britain led to the rise and spread of the Industrial Revolution in the late 1700s. |
+| [SS.9-12.19.2](https://ak.satchelcommons.com/ims/case/v1p0/CFItems/ef8254fe-8b00-4941-b82a-c283286838d6) | Grades 9-12 | Social Studies | Evaluate the causes, characteristics, and impact of diffusion: the spread of ideas, beliefs, language, technologies, and diseases over time. |
+| [SS.7.1.2.1](https://ak.satchelcommons.com/ims/case/v1p0/CFItems/8ab95767-8b18-40fb-bd45-88229c50c997) | Grades 6-8 | Social Studies | Evaluate the impact of the Agricultural Revolution and early technological innovations using a variety of primary and secondary sources. |
+| [SS.WH.3.23.1](https://ak.satchelcommons.com/ims/case/v1p0/CFItems/1a6bda54-0176-40a6-ae84-98a539e29f1f) | Grades 9-12 | Social Studies | Explain how social changes and technological innovations in Britain led to the rise and spread of the Industrial Revolution in the late 1700s. |
 
 ### Explicit artificial intelligence references
 

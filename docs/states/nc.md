@@ -35,9 +35,9 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
 | English Language Arts | [English Language Arts: North Carolina Standard Course of Study (2017)](https://nc-satchel.commongoodlt.com/ims/case/v1p0/CFDocuments/c649d674-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Social Studies: North Carolina Standard Course of Study (2021)](https://satchel.commongoodlt.com/ims/case/v1p0/CFDocuments/50a88167-d6f5-41ea-a6c1-ee1ea83b6820) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Social Studies: North Carolina Standard Course of Study (2021)](https://nc.satchelcommons.com/ims/case/v1p0/CFDocuments/50a88167-d6f5-41ea-a6c1-ee1ea83b6820) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Mathematics | [Mathematics: North Carolina Standard Course of Study (2017 - 2019)](https://nc-satchel.commongoodlt.com/ims/case/v1p0/CFDocuments/c649d809-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Science: North Carolina Standard Course of Study (2023)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/47e89cb5-3293-47d2-a002-92373efd6b7a) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Science: North Carolina Standard Course of Study (2023)](https://nc.satchelcommons.com/ims/case/v1p0/CFDocuments/47e89cb5-3293-47d2-a002-92373efd6b7a) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to North Carolina Standards
 
@@ -76,7 +76,7 @@ Matched **18** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 | :--- | :--- | :--- | :--- |
 | [W.2.4](https://nc-satchel.commongoodlt.com/ims/case/v1p0/CFItems/713a2b4b-d7cc-11e8-824f-0242ac160002) | Grades 1-2 | English Language Arts | With guidance and support from adults, use a variety of digital tools and resources to produce and publish writing, including in collaboration with peers. |
 | [W.5.4](https://nc-satchel.commongoodlt.com/ims/case/v1p0/CFItems/713a31e0-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | With some guidance and support from adults, use digital tools and resources to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of word processing skills. |
-| [WH.G.2.2](https://satchel.commongoodlt.com/ims/case/v1p0/CFItems/f89e52f6-7041-4f9a-a6f6-b81f7ce2c0bb) | Grades 9-12 | Social Studies | Differentiate technological innovation and human-environment interaction in terms of intentional and unintentional consequences, now and in the past. |
+| [WH.G.2.2](https://nc.satchelcommons.com/ims/case/v1p0/CFItems/f89e52f6-7041-4f9a-a6f6-b81f7ce2c0bb) | Grades 9-12 | Social Studies | Differentiate technological innovation and human-environment interaction in terms of intentional and unintentional consequences, now and in the past. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -110,9 +110,9 @@ Matched **11** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [6.G.1.3](https://satchel.commongoodlt.com/ims/case/v1p0/CFItems/3b489fc3-32bd-47cc-ae0f-2dd83885a888) | Grades 6-8 | Social Studies | Explain how innovation and technology influenced the migration and settlement of people and the flow of goods and ideas in various civilizations and empires in Africa, Asia, Europe, and the Americas. |
-| [WH.G.2.2](https://satchel.commongoodlt.com/ims/case/v1p0/CFItems/f89e52f6-7041-4f9a-a6f6-b81f7ce2c0bb) | Grades 9-12 | Social Studies | Differentiate technological innovation and human-environment interaction in terms of intentional and unintentional consequences, now and in the past. |
-| [WH.G.1.2](https://satchel.commongoodlt.com/ims/case/v1p0/CFItems/8ba974e3-995e-4413-bc67-e36e722173c4) | Grades 9-12 | Social Studies | Distinguish the relationship between movement, technology, and innovation in terms of cultural diffusion on societies around the world, now and in the past. |
+| [6.G.1.3](https://nc.satchelcommons.com/ims/case/v1p0/CFItems/3b489fc3-32bd-47cc-ae0f-2dd83885a888) | Grades 6-8 | Social Studies | Explain how innovation and technology influenced the migration and settlement of people and the flow of goods and ideas in various civilizations and empires in Africa, Asia, Europe, and the Americas. |
+| [WH.G.2.2](https://nc.satchelcommons.com/ims/case/v1p0/CFItems/f89e52f6-7041-4f9a-a6f6-b81f7ce2c0bb) | Grades 9-12 | Social Studies | Differentiate technological innovation and human-environment interaction in terms of intentional and unintentional consequences, now and in the past. |
+| [WH.G.1.2](https://nc.satchelcommons.com/ims/case/v1p0/CFItems/8ba974e3-995e-4413-bc67-e36e722173c4) | Grades 9-12 | Social Studies | Distinguish the relationship between movement, technology, and innovation in terms of cultural diffusion on societies around the world, now and in the past. |
 
 ### Explicit artificial intelligence references
 

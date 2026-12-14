@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Louisiana Student Standards for English Language Arts](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c6493f4d-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Louisiana Student Standards for Social Studies](https://satchelcommons.com/ims/case/v1p0/CFDocuments/e97697c5-0d43-465c-9e6a-a0f6daeee7c7) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Louisiana Student Standards for Mathematics](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c64942d8-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Louisiana Student Standards for Science](https://satchelcommons.com/ims/case/v1p0/CFDocuments/fd7f05b4-f1d0-46f5-892e-77258dd06296) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Louisiana Student Standards for English Language Arts](https://opensalt.net/ims/case/v1p0/CFDocuments/c6493f4d-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Louisiana Student Standards for Social Studies](https://opensalt.net/ims/case/v1p0/CFDocuments/e97697c5-0d43-465c-9e6a-a0f6daeee7c7) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Louisiana Student Standards for Mathematics](https://opensalt.net/ims/case/v1p0/CFDocuments/c64942d8-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Louisiana Student Standards for Science](https://opensalt.net/ims/case/v1p0/CFDocuments/fd7f05b4-f1d0-46f5-892e-77258dd06296) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Louisiana Standards
 
@@ -74,9 +74,9 @@ Matched **22** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.3.6](https://satchelcommons.com/ims/case/v1p0/CFItems/68f310c0-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | With guidance and support from adults, produce and publish grade-appropriate writing using technology either independently or in collaboration with others. |
-| [WH.29](https://satchelcommons.com/ims/case/v1p0/CFItems/c3a8ab2e-d91c-40fe-8b1a-2bf659ed4ba4) | Grades 9-12 | Social Studies | Analyze how advancements in communication, technology, and trade have affected global interactions from 1300 to 2010. |
-| [WHST.6-8.6](https://satchelcommons.com/ims/case/v1p0/CFItems/68f3636a-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
+| [W.3.6](https://opensalt.net/ims/case/v1p0/CFItems/68f310c0-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | With guidance and support from adults, produce and publish grade-appropriate writing using technology either independently or in collaboration with others. |
+| [WH.29](https://opensalt.net/ims/case/v1p0/CFItems/c3a8ab2e-d91c-40fe-8b1a-2bf659ed4ba4) | Grades 9-12 | Social Studies | Analyze how advancements in communication, technology, and trade have affected global interactions from 1300 to 2010. |
+| [WHST.6-8.6](https://opensalt.net/ims/case/v1p0/CFItems/68f3636a-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **57** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [RH.9-10.7](https://satchelcommons.com/ims/case/v1p0/CFItems/68ed436d-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate quantitative or technical analysis (e.g., charts, research data) with qualitative analysis in print or digital text. |
-| [WHST.6-8.8](https://satchelcommons.com/ims/case/v1p0/CFItems/68f11ac1-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation. |
-| [CCRA.W.8](https://satchelcommons.com/ims/case/v1p0/CFItems/68f4d04f-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Gather relevant information from multiple print and digital sources, assess the credibility and accuracy of each source, and integrate the information while avoiding plagiarism. |
+| [RH.9-10.7](https://opensalt.net/ims/case/v1p0/CFItems/68ed436d-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate quantitative or technical analysis (e.g., charts, research data) with qualitative analysis in print or digital text. |
+| [WHST.6-8.8](https://opensalt.net/ims/case/v1p0/CFItems/68f11ac1-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation. |
+| [CCRA.W.8](https://opensalt.net/ims/case/v1p0/CFItems/68f4d04f-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Gather relevant information from multiple print and digital sources, assess the credibility and accuracy of each source, and integrate the information while avoiding plagiarism. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **37** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [US.18](https://satchelcommons.com/ims/case/v1p0/CFItems/c74b15e1-53d0-43a9-8001-35a83f2792a1) | Grades 9-12 | Social Studies | Explain major U.S. events and developments in the late twentieth and early twenty-first centuries. a. Analyze Ronald Reagan’s political career (“A Time for Choosing” speech) and key policies of his presidency (four pillars of Reaganomics reduce taxes, reduce federal spending, reduce government regul |
-| [SL.5.2](https://satchelcommons.com/ims/case/v1p0/CFItems/68f08910-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Summarize a written text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
-| [RH.11-12.7](https://satchelcommons.com/ims/case/v1p0/CFItems/68ed2050-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, as well as in words) in order to address a question or solve a problem. |
+| [US.18](https://opensalt.net/ims/case/v1p0/CFItems/c74b15e1-53d0-43a9-8001-35a83f2792a1) | Grades 9-12 | Social Studies | Explain major U.S. events and developments in the late twentieth and early twenty-first centuries. a. Analyze Ronald Reagan’s political career (“A Time for Choosing” speech) and key policies of his presidency (four pillars of Reaganomics reduce taxes, reduce federal spending, reduce government regul |
+| [SL.5.2](https://opensalt.net/ims/case/v1p0/CFItems/68f08910-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Summarize a written text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
+| [RH.11-12.7](https://opensalt.net/ims/case/v1p0/CFItems/68ed2050-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, as well as in words) in order to address a question or solve a problem. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **17** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [US.18](https://satchelcommons.com/ims/case/v1p0/CFItems/c74b15e1-53d0-43a9-8001-35a83f2792a1) | Grades 9-12 | Social Studies | Explain major U.S. events and developments in the late twentieth and early twenty-first centuries. a. Analyze Ronald Reagan’s political career (“A Time for Choosing” speech) and key policies of his presidency (four pillars of Reaganomics reduce taxes, reduce federal spending, reduce government regul |
-| [WH.29](https://satchelcommons.com/ims/case/v1p0/CFItems/c3a8ab2e-d91c-40fe-8b1a-2bf659ed4ba4) | Grades 9-12 | Social Studies | Analyze how advancements in communication, technology, and trade have affected global interactions from 1300 to 2010. |
-| [4.12](https://satchelcommons.com/ims/case/v1p0/CFItems/036a3971-3e4a-4806-8ef8-1a70e6d52885) | Grades 3-5 | Social Studies | Identify and explain the importance of the following key characteristics of civilizations: culture, specialization, infrastructure, stable food supply, government, technology, belief systems, writing, and social structure. |
+| [US.18](https://opensalt.net/ims/case/v1p0/CFItems/c74b15e1-53d0-43a9-8001-35a83f2792a1) | Grades 9-12 | Social Studies | Explain major U.S. events and developments in the late twentieth and early twenty-first centuries. a. Analyze Ronald Reagan’s political career (“A Time for Choosing” speech) and key policies of his presidency (four pillars of Reaganomics reduce taxes, reduce federal spending, reduce government regul |
+| [WH.29](https://opensalt.net/ims/case/v1p0/CFItems/c3a8ab2e-d91c-40fe-8b1a-2bf659ed4ba4) | Grades 9-12 | Social Studies | Analyze how advancements in communication, technology, and trade have affected global interactions from 1300 to 2010. |
+| [4.12](https://opensalt.net/ims/case/v1p0/CFItems/036a3971-3e4a-4806-8ef8-1a70e6d52885) | Grades 3-5 | Social Studies | Identify and explain the importance of the following key characteristics of civilizations: culture, specialization, infrastructure, stable food supply, government, technology, belief systems, writing, and social structure. |
 
 ### Explicit artificial intelligence references
 

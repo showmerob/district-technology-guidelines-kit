@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [West Virginia College- and Career-Readiness Standards for English Language Arts (2020)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/007ee49d-4aae-4de0-ba88-d960094dc704) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [West Virginia College- and Career-Readiness Standards for Social Studies](https://satchelcommons.com/ims/case/v1p0/CFDocuments/96a77334-8055-4d33-b36c-3c5ec2ff518c) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [West Virginia College- and Career-Readiness Standards for Mathematics (2024)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/01a46111-26f5-4a76-a984-347310c96d8d) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [West Virginia College- and Career-Readiness Standards for Science](https://satchelcommons.com/ims/case/v1p0/CFDocuments/93fc34d5-71ee-4363-8188-3fb7f9c097a8) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [West Virginia College- and Career-Readiness Standards for English Language Arts (2020)](https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=53436&Format=PDF) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [West Virginia College- and Career-Readiness Standards for Social Studies](https://opensalt.net/ims/case/v1p0/CFDocuments/96a77334-8055-4d33-b36c-3c5ec2ff518c) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [West Virginia College- and Career-Readiness Standards for Mathematics (2024)](https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=56641&Format=PDF) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [West Virginia College- and Career-Readiness Standards for Science](https://opensalt.net/ims/case/v1p0/CFDocuments/93fc34d5-71ee-4363-8188-3fb7f9c097a8) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to West Virginia Standards
 
@@ -74,9 +74,9 @@ Matched **15** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [ELA.11.25](https://satchelcommons.com/ims/case/v1p0/CFItems/31bb2dc4-3668-4964-8551-8942c17a2a46) | Grades 9-12 | English Language Arts | Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
-| [ELA.12.25](https://satchelcommons.com/ims/case/v1p0/CFItems/e7a4acd8-f022-4efc-b5d1-c9dfd00769cb) | Grades 9-12 | English Language Arts | Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
-| [ELA.6.25](https://satchelcommons.com/ims/case/v1p0/CFItems/27661a2c-cae7-452a-9e05-db890da78b25) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others. |
+| [ELA.11.25](https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=53436&Format=PDF) | Grades 9-12 | English Language Arts | Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [ELA.12.25](https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=53436&Format=PDF) | Grades 9-12 | English Language Arts | Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [ELA.6.25](https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=53436&Format=PDF) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **65** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [LM.9-12.2](https://satchelcommons.com/ims/case/v1p0/CFItems/1fb630a5-b9bf-40bb-89f0-045a09e3ea64) | Grades 9-12 | English Language Arts | Demonstrate understanding that the library is arranged in a system based on alphabetical and numerical order by searching an online catalog and making personal selections independently and efficiently. |
-| [ELA.5.15](https://satchelcommons.com/ims/case/v1p0/CFItems/61edbd25-fd34-4332-ac70-8501133aa939) | Grades 3-5 | English Language Arts | Draw on information from multiple print or digital informational sources, demonstrating the ability to locate an answer to a question quickly or to solve a problem efficiently. |
-| [LM.6-8.4](https://satchelcommons.com/ims/case/v1p0/CFItems/b8a7a10d-e06c-4bb7-a691-1649a707f62d) | Grades 9-12 | English Language Arts | Explore advanced search strategies to find materials on topics of personal and academic interest using a variety of databases or an online public access catalog. |
+| [LM.9-12.2](https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=53436&Format=PDF) | Grades 9-12 | English Language Arts | Demonstrate understanding that the library is arranged in a system based on alphabetical and numerical order by searching an online catalog and making personal selections independently and efficiently. |
+| [ELA.5.15](https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=53436&Format=PDF) | Grades 3-5 | English Language Arts | Draw on information from multiple print or digital informational sources, demonstrating the ability to locate an answer to a question quickly or to solve a problem efficiently. |
+| [LM.6-8.4](https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=53436&Format=PDF) | Grades 9-12 | English Language Arts | Explore advanced search strategies to find materials on topics of personal and academic interest using a variety of databases or an online public access catalog. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **40** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [ELA.C.13](https://satchelcommons.com/ims/case/v1p0/CFItems/31e04303-dad5-449d-b5ec-e584b1a177c1) | Grades 9-12 | English Language Arts | Integrate, evaluate, and synthesize multiple interpretations of a literary work presented in different media or formats in order to produce and defend a claim about the work. |
-| [ELA.4.31](https://satchelcommons.com/ims/case/v1p0/CFItems/940d24fd-db1d-4fb2-88a3-558bad48796e) | Grades 3-5 | English Language Arts | Paraphrase portions of a text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
-| [ELA.1.31](https://satchelcommons.com/ims/case/v1p0/CFItems/9f64d644-6fd0-4a82-8ce9-e060da7a2a8f) | Grades 1-2 | English Language Arts | Ask and answer questions about key details in a text read aloud or information presented orally or through other media. |
+| [ELA.C.13](https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=53436&Format=PDF) | Grades 9-12 | English Language Arts | Integrate, evaluate, and synthesize multiple interpretations of a literary work presented in different media or formats in order to produce and defend a claim about the work. |
+| [ELA.4.31](https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=53436&Format=PDF) | Grades 3-5 | English Language Arts | Paraphrase portions of a text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
+| [ELA.1.31](https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=53436&Format=PDF) | Grades 1-2 | English Language Arts | Ask and answer questions about key details in a text read aloud or information presented orally or through other media. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **21** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SS.5.24](https://satchelcommons.com/ims/case/v1p0/CFItems/cc17008e-5e74-45af-855c-75229b83d140) | Grades 3-5 | Social Studies | Analyze the people and the factors that led to Industrialization in the late 19th century United States. * Examine how the Industrial Revolution was furthered by new inventions and technologies (e.g., light bulb, telegraph, automobile, assembly line, etc.). * Identify prominent inventors and scienti |
-| [SS.G.18](https://satchelcommons.com/ims/case/v1p0/CFItems/242db7d4-1eb8-4790-b5f6-cb5f75dcfbf4) | Grades 9-12 | Social Studies | Analyze the impact of technology or its lack on environments and societies over time. |
-| [SS.CS.18](https://satchelcommons.com/ims/case/v1p0/CFItems/700b5ed0-f96d-4831-b373-1638cfad60ee) | Grades 9-12 | Social Studies | Demonstrate an understanding of the events that illustrate the United States' emergence as a world power beginning in 1914. * Analyze United States isolationism, neutrality and entanglement in world affairs. * List and explain underlying causes, major players and the effects of World War I. * Explai |
+| [SS.5.24](https://opensalt.net/ims/case/v1p0/CFItems/cc17008e-5e74-45af-855c-75229b83d140) | Grades 3-5 | Social Studies | Analyze the people and the factors that led to Industrialization in the late 19th century United States. * Examine how the Industrial Revolution was furthered by new inventions and technologies (e.g., light bulb, telegraph, automobile, assembly line, etc.). * Identify prominent inventors and scienti |
+| [SS.G.18](https://opensalt.net/ims/case/v1p0/CFItems/242db7d4-1eb8-4790-b5f6-cb5f75dcfbf4) | Grades 9-12 | Social Studies | Analyze the impact of technology or its lack on environments and societies over time. |
+| [SS.CS.18](https://opensalt.net/ims/case/v1p0/CFItems/700b5ed0-f96d-4831-b373-1638cfad60ee) | Grades 9-12 | Social Studies | Demonstrate an understanding of the events that illustrate the United States' emergence as a world power beginning in 1914. * Analyze United States isolationism, neutrality and entanglement in world affairs. * List and explain underlying causes, major players and the effects of World War I. * Explai |
 
 ### Explicit artificial intelligence references
 

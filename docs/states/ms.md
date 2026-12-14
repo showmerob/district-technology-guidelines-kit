@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Mississippi College- and Career- Readiness Standards English Language Arts (2025)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/278ddf91-ce67-4616-99fe-3aca51f10674) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Mississippi College and Career Readiness Standards for Social Studies (2022)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/3569dfd4-b3fc-43f9-b9dc-fe5008747fad) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Mississippi College and Career Readiness Standards Mathematics (2025)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/361c56ac-2690-4704-a2f4-16d964740bef) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Mississippi College and Career Readiness Standards for Science (2018)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/70cdcdad-2e7f-438d-95b5-9bab17bc472d) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Mississippi College- and Career- Readiness Standards English Language Arts (2025)](https://mdek12.org/wp-content/uploads/sites/38/2025/07/2025_MS_CCRS_for_ELA.pdf) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Mississippi College and Career Readiness Standards for Social Studies (2022)](https://opensalt.net/ims/case/v1p0/CFDocuments/3569dfd4-b3fc-43f9-b9dc-fe5008747fad) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Mississippi College and Career Readiness Standards Mathematics (2025)](https://mdek12.org/academiceducation/mississipp-college-and-career-readiness-standards/) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Mississippi College and Career Readiness Standards for Science (2018)](https://opensalt.net/ims/case/v1p0/CFDocuments/70cdcdad-2e7f-438d-95b5-9bab17bc472d) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Mississippi Standards
 
@@ -74,9 +74,9 @@ Matched **30** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [CCR.W.6](https://satchelcommons.com/ims/case/v1p0/CFItems/568ad28c-57b1-4dd1-84b6-d9ba89ed281c) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Use technology, including the internet, to produce and publish writing and to interact and collaborate with others. |
-| [W.11-12.6](https://satchelcommons.com/ims/case/v1p0/CFItems/c1522e61-d923-49c2-88cf-658368c1eacc) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
-| [W.10.6](https://satchelcommons.com/ims/case/v1p0/CFItems/4a4719b7-7562-48da-8581-95c870bd961f) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products, taking advantage of technology’s capacity to link to other information and to display information flexibly and dynamically. |
+| [CCR.W.6](https://mdek12.org/wp-content/uploads/sites/38/2025/07/2025_MS_CCRS_for_ELA.pdf) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Use technology, including the internet, to produce and publish writing and to interact and collaborate with others. |
+| [W.11-12.6](https://mdek12.org/wp-content/uploads/sites/38/2025/07/2025_MS_CCRS_for_ELA.pdf) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [W.10.6](https://mdek12.org/wp-content/uploads/sites/38/2025/07/2025_MS_CCRS_for_ELA.pdf) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products, taking advantage of technology’s capacity to link to other information and to display information flexibly and dynamically. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **92** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SL.12.5](https://satchelcommons.com/ims/case/v1p0/CFItems/02799006-de5a-4d50-be13-1acc119bd908) | Grades 9-12 | English Language Arts | Make strategic use of digital media (e.g., textual, graphical, audio, visual, and interactive elements) in presentations to enhance understanding of findings, reasoning, and evidence and to add interest. |
-| [WHST.6-8.8](https://satchelcommons.com/ims/case/v1p0/CFItems/eb8ec215-84f3-428b-8b74-445adb00ad8e) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation. |
-| [L.10.4.c](https://satchelcommons.com/ims/case/v1p0/CFItems/eec5235f-76d9-4a6d-bdba-9607da218add) | Grades 9-12 | English Language Arts | Consult general and specialized reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning, its part of speech, or its etymology. |
+| [SL.12.5](https://mdek12.org/wp-content/uploads/sites/38/2025/07/2025_MS_CCRS_for_ELA.pdf) | Grades 9-12 | English Language Arts | Make strategic use of digital media (e.g., textual, graphical, audio, visual, and interactive elements) in presentations to enhance understanding of findings, reasoning, and evidence and to add interest. |
+| [WHST.6-8.8](https://mdek12.org/wp-content/uploads/sites/38/2025/07/2025_MS_CCRS_for_ELA.pdf) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation. |
+| [L.10.4.c](https://mdek12.org/wp-content/uploads/sites/38/2025/07/2025_MS_CCRS_for_ELA.pdf) | Grades 9-12 | English Language Arts | Consult general and specialized reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning, its part of speech, or its etymology. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **67** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SL.12.5](https://satchelcommons.com/ims/case/v1p0/CFItems/02799006-de5a-4d50-be13-1acc119bd908) | Grades 9-12 | English Language Arts | Make strategic use of digital media (e.g., textual, graphical, audio, visual, and interactive elements) in presentations to enhance understanding of findings, reasoning, and evidence and to add interest. |
-| [4.b](https://satchelcommons.com/ims/case/v1p0/CFItems/d12375cb-7c9e-4ea8-8fd9-60c50584aa61) | Grades 9-12 | English Language Arts | Identify court decisions and understand how they are relevant to student media, including but not limited to Tinker vs. Des Moines School District (1969) and Hazelwood School District vs. Kuhlmeier (1988). |
-| [SOC.3.5](https://satchelcommons.com/ims/case/v1p0/CFItems/4bfbc27f-8609-41ea-8993-7cba19367988) | Grades 9-12 | Social Studies | Describe societal institutions including schools, churches, non-profit, media, and government organizations, and their impacts on communities and families. |
+| [SL.12.5](https://mdek12.org/wp-content/uploads/sites/38/2025/07/2025_MS_CCRS_for_ELA.pdf) | Grades 9-12 | English Language Arts | Make strategic use of digital media (e.g., textual, graphical, audio, visual, and interactive elements) in presentations to enhance understanding of findings, reasoning, and evidence and to add interest. |
+| [4.b](https://mdek12.org/wp-content/uploads/sites/38/2025/07/2025_MS_CCRS_for_ELA.pdf) | Grades 9-12 | English Language Arts | Identify court decisions and understand how they are relevant to student media, including but not limited to Tinker vs. Des Moines School District (1969) and Hazelwood School District vs. Kuhlmeier (1988). |
+| [SOC.3.5](https://opensalt.net/ims/case/v1p0/CFItems/4bfbc27f-8609-41ea-8993-7cba19367988) | Grades 9-12 | Social Studies | Describe societal institutions including schools, churches, non-profit, media, and government organizations, and their impacts on communities and families. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **26** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [WH 7.2](https://satchelcommons.com/ims/case/v1p0/CFItems/2b93b93a-a762-4051-af4d-f8bc26f4a9fe) | Grades 9-12 | Social Studies | Describe how trench warfare and advances in military technology affected the course and outcome of World War I. |
-| [ITG.1.2](https://satchelcommons.com/ims/case/v1p0/CFItems/84f8b2fd-595c-4898-a634-3c56d558c7a5) | Grades 9-12 | Social Studies | Utilize maps and geospatial technologies (e.g., GIS, surveying maps, digital globes, GPS, etc.) to explain relationships among peoples, places, and environments. |
-| [1.H.2.2](https://satchelcommons.com/ims/case/v1p0/CFItems/bb9cd8ef-7284-4e11-9d73-7e706c13bcd7) | Grades 1-2 | Social Studies | Identify forms of technology and illustrate changes in how it was made and used from its conception to the present (e.g., telephone, assistive technology devices, etc.). |
+| [WH 7.2](https://opensalt.net/ims/case/v1p0/CFItems/2b93b93a-a762-4051-af4d-f8bc26f4a9fe) | Grades 9-12 | Social Studies | Describe how trench warfare and advances in military technology affected the course and outcome of World War I. |
+| [ITG.1.2](https://opensalt.net/ims/case/v1p0/CFItems/84f8b2fd-595c-4898-a634-3c56d558c7a5) | Grades 9-12 | Social Studies | Utilize maps and geospatial technologies (e.g., GIS, surveying maps, digital globes, GPS, etc.) to explain relationships among peoples, places, and environments. |
+| [1.H.2.2](https://opensalt.net/ims/case/v1p0/CFItems/bb9cd8ef-7284-4e11-9d73-7e706c13bcd7) | Grades 1-2 | Social Studies | Identify forms of technology and illustrate changes in how it was made and used from its conception to the present (e.g., telephone, assistive technology devices, etc.). |
 
 ### Explicit artificial intelligence references
 

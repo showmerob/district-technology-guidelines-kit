@@ -35,10 +35,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Minnesota K-12 Academic Standards in English Language Arts (2020)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/274b4dcc-6566-4d62-9d3a-d2c150ad070b) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Minnesota K-12 Academic Standards in Social Studies (2021)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/f6632fd0-33c6-4a43-bf2e-f0b3d1ba8698) | Pending Implementation | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Minnesota Academic Standards in Mathematics (2022)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/9de160c9-86a9-4b73-8792-c6f9d580fbe1) | Pending Implementation | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Minnesota Academic Standards in Science](https://satchelcommons.com/ims/case/v1p0/CFDocuments/ee0bb47c-66b9-4d16-bd24-a7343e2337bd) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Minnesota K-12 Academic Standards in English Language Arts (2020)](https://opensalt.net/ims/case/v1p0/CFDocuments/274b4dcc-6566-4d62-9d3a-d2c150ad070b) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Minnesota K-12 Academic Standards in Social Studies (2021)](https://opensalt.net/ims/case/v1p0/CFDocuments/f6632fd0-33c6-4a43-bf2e-f0b3d1ba8698) | Pending Implementation | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Minnesota Academic Standards in Mathematics (2022)](https://opensalt.net/ims/case/v1p0/CFDocuments/9de160c9-86a9-4b73-8792-c6f9d580fbe1) | Pending Implementation | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Minnesota Academic Standards in Science](https://opensalt.net/ims/case/v1p0/CFDocuments/ee0bb47c-66b9-4d16-bd24-a7343e2337bd) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Minnesota Standards
 
@@ -75,8 +75,8 @@ Matched **2** related statement(s) across K-12. Mapped kit pages: [Staff Guideli
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [7.2.3.1](https://satchelcommons.com/ims/case/v1p0/CFItems/f1d8d7b3-2b40-4963-aa4a-b0a5bfcc25a6) | Grades 6-8 | English Language Arts | Plan and draft multiple pieces; self-select pieces to take through the writing process and methods for revision and editing (e.g., peer or self-editing, or using digital tools), and publish. |
-| [9.2.8.2](https://satchelcommons.com/ims/case/v1p0/CFItems/27159649-142c-453d-b709-278f4624ec91) | Grades 9-12 | Social Studies | Explain how the availability of and access to productive resources and technology limits the production of goods and services. |
+| [7.2.3.1](https://opensalt.net/ims/case/v1p0/CFItems/f1d8d7b3-2b40-4963-aa4a-b0a5bfcc25a6) | Grades 6-8 | English Language Arts | Plan and draft multiple pieces; self-select pieces to take through the writing process and methods for revision and editing (e.g., peer or self-editing, or using digital tools), and publish. |
+| [9.2.8.2](https://opensalt.net/ims/case/v1p0/CFItems/27159649-142c-453d-b709-278f4624ec91) | Grades 9-12 | Social Studies | Explain how the availability of and access to productive resources and technology limits the production of goods and services. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **49** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [5.3.3](https://satchelcommons.com/ims/case/v1p0/CFItems/8483e224-b114-482a-a03c-077e2239cbc5) | Grades 3-5 | English Language Arts | **Media Literacy in Exchanging Ideas** Thoughtfully and safely access, analyze, and create written, oral and digital content applicable to task, purpose, audience and discipline. |
-| [1.1.5.2](https://satchelcommons.com/ims/case/v1p0/CFItems/9f97bde6-50a7-4aa6-a291-86f18c5f7791) | Grades 1-2 | English Language Arts | Identify informational text features (e.g., headings, table of contents, glossaries, digital menus, icons). |
-| [3.3.3.2](https://satchelcommons.com/ims/case/v1p0/CFItems/660361ef-8db7-42d2-be66-5b020861d554) | Grades 3-5 | English Language Arts | Create and share work, using self-selected digital tools, and critique effectiveness of chosen tool regarding the task, purpose and audience, demonstrating understanding of digital footprint. * |
+| [5.3.3](https://opensalt.net/ims/case/v1p0/CFItems/8483e224-b114-482a-a03c-077e2239cbc5) | Grades 3-5 | English Language Arts | **Media Literacy in Exchanging Ideas** Thoughtfully and safely access, analyze, and create written, oral and digital content applicable to task, purpose, audience and discipline. |
+| [1.1.5.2](https://opensalt.net/ims/case/v1p0/CFItems/9f97bde6-50a7-4aa6-a291-86f18c5f7791) | Grades 1-2 | English Language Arts | Identify informational text features (e.g., headings, table of contents, glossaries, digital menus, icons). |
+| [3.3.3.2](https://opensalt.net/ims/case/v1p0/CFItems/660361ef-8db7-42d2-be66-5b020861d554) | Grades 3-5 | English Language Arts | Create and share work, using self-selected digital tools, and critique effectiveness of chosen tool regarding the task, purpose and audience, demonstrating understanding of digital footprint. * |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **61** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [6.1.9](https://satchelcommons.com/ims/case/v1p0/CFItems/f7ce8169-cc91-447e-8390-0e75ae3ad85c) | Grades 6-8 | English Language Arts | **Media Literacy in Reading** Access and gather information from a variety of sources, representing diverse perspectives, and assessing relevancy and credibility of information. |
-| [0.2.8](https://satchelcommons.com/ims/case/v1p0/CFItems/4015b8d2-6576-4d2a-aa33-644d6bf01a51) | Kindergarten | English Language Arts | **Media Literacy in Writing** Support writing with evidence from sources, correctly citing those sources, and demonstrating an understanding of the rights and obligations of using intellectual property. |
-| [2.2.8](https://satchelcommons.com/ims/case/v1p0/CFItems/50f9f663-8fbd-4d66-81bc-25252d3930d4) | Grades 1-2 | English Language Arts | **Media Literacy in Writing** Support writing with evidence from sources, correctly citing those sources, and demonstrating an understanding of the rights and obligations of using intellectual property. |
+| [6.1.9](https://opensalt.net/ims/case/v1p0/CFItems/f7ce8169-cc91-447e-8390-0e75ae3ad85c) | Grades 6-8 | English Language Arts | **Media Literacy in Reading** Access and gather information from a variety of sources, representing diverse perspectives, and assessing relevancy and credibility of information. |
+| [0.2.8](https://opensalt.net/ims/case/v1p0/CFItems/4015b8d2-6576-4d2a-aa33-644d6bf01a51) | Kindergarten | English Language Arts | **Media Literacy in Writing** Support writing with evidence from sources, correctly citing those sources, and demonstrating an understanding of the rights and obligations of using intellectual property. |
+| [2.2.8](https://opensalt.net/ims/case/v1p0/CFItems/50f9f663-8fbd-4d66-81bc-25252d3930d4) | Grades 1-2 | English Language Arts | **Media Literacy in Writing** Support writing with evidence from sources, correctly citing those sources, and demonstrating an understanding of the rights and obligations of using intellectual property. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **19** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [6.3.13.1](https://satchelcommons.com/ims/case/v1p0/CFItems/b7892405-d2d4-4460-8dce-2a434be34a86) | Grades 6-8 | Social Studies | Use geospatial technologies to create and interpret fixed and dynamic maps that represent Mni Sóta Maḳoce and Minnesota. |
-| [8.5.24.1](https://satchelcommons.com/ims/case/v1p0/CFItems/8e999432-422e-4417-8b87-17c3c42053b6) | Grades 6-8 | Social Studies | Examine the contributions immigrants in the United States have made on political ideas, agricultural developments, technological advancements and cultural traditions. |
-| [6.4.21.1](https://satchelcommons.com/ims/case/v1p0/CFItems/a6f6d6a2-2bf2-448f-b8e5-d2a01aaf57a2) | Grades 6-8 | Social Studies | Evaluate the impact of big business, industrialization, farming and/or technology on the use of natural resources within different communities in Minnesota. Organize applicable evidence into a coherent argument about the past. |
+| [6.3.13.1](https://opensalt.net/ims/case/v1p0/CFItems/b7892405-d2d4-4460-8dce-2a434be34a86) | Grades 6-8 | Social Studies | Use geospatial technologies to create and interpret fixed and dynamic maps that represent Mni Sóta Maḳoce and Minnesota. |
+| [8.5.24.1](https://opensalt.net/ims/case/v1p0/CFItems/8e999432-422e-4417-8b87-17c3c42053b6) | Grades 6-8 | Social Studies | Examine the contributions immigrants in the United States have made on political ideas, agricultural developments, technological advancements and cultural traditions. |
+| [6.4.21.1](https://opensalt.net/ims/case/v1p0/CFItems/a6f6d6a2-2bf2-448f-b8e5-d2a01aaf57a2) | Grades 6-8 | Social Studies | Evaluate the impact of big business, industrialization, farming and/or technology on the use of natural resources within different communities in Minnesota. Organize applicable evidence into a coherent argument about the past. |
 
 ### Explicit artificial intelligence references
 

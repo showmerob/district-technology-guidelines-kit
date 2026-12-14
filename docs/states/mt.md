@@ -36,7 +36,7 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 | :--- | :--- | :--- | :--- | :--- |
 | English Language Arts | [Montana Content Standards for English Language Arts and Literacy 2011](https://mt-satchel.commongoodlt.com/ims/case/v1p0/CFDocuments/c648c5d7-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Social Studies | [Montana Content Standards for Social Studies (2021)](https://mt-satchel.commongoodlt.com/ims/case/v1p0/CFDocuments/392f064e-22d4-11eb-938e-0242c0a85003) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Montana Mathematics Content Standards (2026)](https://satchel.commongoodlt.com/ims/case/v1p0/CFDocuments/75445e31-3965-40c2-9e6d-465c3324dc87) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Montana Mathematics Content Standards (2026)](https://mt-satchel.commongoodlt.com/ims/case/v1p0/CFDocuments/75445e31-3965-40c2-9e6d-465c3324dc87) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Science | [Montana Science Content Standards 2016](https://mt-satchel.commongoodlt.com/ims/case/v1p0/CFDocuments/4b2018e0-d61b-11e9-a4e7-0242c0a82003) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Montana Standards

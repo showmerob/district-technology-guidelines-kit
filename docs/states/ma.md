@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Massachusetts Curriculum Framework for English Language Arts and Literacy](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c607e8f1-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Massachusetts Curriculum Framework for History and Social Studies](https://satchelcommons.com/ims/case/v1p0/CFDocuments/cb27df8f-02b7-4b53-a6b8-4deffd7c33c3) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Massachusetts Curriculum Framework for Mathematics](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c607d627-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Massachusetts Science and Technology/Engineering Framework](https://satchelcommons.com/ims/case/v1p0/CFDocuments/38542f25-9335-4099-bc86-19c23f23b4c4) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Massachusetts Curriculum Framework for English Language Arts and Literacy](https://opensalt.net/ims/case/v1p0/CFDocuments/c607e8f1-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Massachusetts Curriculum Framework for History and Social Studies](https://opensalt.net/ims/case/v1p0/CFDocuments/cb27df8f-02b7-4b53-a6b8-4deffd7c33c3) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Massachusetts Curriculum Framework for Mathematics](https://opensalt.net/ims/case/v1p0/CFDocuments/c607d627-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Massachusetts Science and Technology/Engineering Framework](https://opensalt.net/ims/case/v1p0/CFDocuments/38542f25-9335-4099-bc86-19c23f23b4c4) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Massachusetts Standards
 
@@ -74,9 +74,9 @@ Matched **51** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [WCA.6-8.6](https://satchelcommons.com/ims/case/v1p0/CFItems/6f81e435-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including current Web-based communication platforms, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
-| [NML.T5.5](https://satchelcommons.com/ims/case/v1p0/CFItems/455f6827-5128-4568-9364-cc26ef2defb6) | Grades 9-12 | Social Studies | Collaborate on a substantial project with outside experts and others through online digital tools (e.g., public policy debate, community service learning project, capstone project. |
-| [WCA.9-10.6](https://satchelcommons.com/ims/case/v1p0/CFItems/6f82e41e-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including current web-based communication platforms, to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically. |
+| [WCA.6-8.6](https://opensalt.net/ims/case/v1p0/CFItems/6f81e435-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including current Web-based communication platforms, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
+| [NML.T5.5](https://opensalt.net/ims/case/v1p0/CFItems/455f6827-5128-4568-9364-cc26ef2defb6) | Grades 9-12 | Social Studies | Collaborate on a substantial project with outside experts and others through online digital tools (e.g., public policy debate, community service learning project, capstone project. |
+| [WCA.9-10.6](https://opensalt.net/ims/case/v1p0/CFItems/6f82e41e-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including current web-based communication platforms, to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **47** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.5.8](https://satchelcommons.com/ims/case/v1p0/CFItems/4319303d-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Recall relevant information from experiences or gather relevant information from print and digital sources; summarize or paraphrase information in notes and finished work, and provide a list of sources. |
-| [CCR.W.8](https://satchelcommons.com/ims/case/v1p0/CFItems/42da0e5c-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | When conducting research, gather relevant information from multiple print and digital sources, assess the credibility and accuracy of each source, and integrate the information while avoiding plagiarism. |
-| [RCA-H.9-10.7](https://satchelcommons.com/ims/case/v1p0/CFItems/6f8291c1-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate quantitative or technical analysis (e.g., charts, research data) with qualitative analysis in print or digital text. |
+| [W.5.8](https://opensalt.net/ims/case/v1p0/CFItems/4319303d-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Recall relevant information from experiences or gather relevant information from print and digital sources; summarize or paraphrase information in notes and finished work, and provide a list of sources. |
+| [CCR.W.8](https://opensalt.net/ims/case/v1p0/CFItems/42da0e5c-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | When conducting research, gather relevant information from multiple print and digital sources, assess the credibility and accuracy of each source, and integrate the information while avoiding plagiarism. |
+| [RCA-H.9-10.7](https://opensalt.net/ims/case/v1p0/CFItems/6f8291c1-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate quantitative or technical analysis (e.g., charts, research data) with qualitative analysis in print or digital text. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **103** related statement(s) across K-12. Mapped kit pages: [Daily Use &
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SLCA.9-10.2](https://satchelcommons.com/ims/case/v1p0/CFItems/7e51d65a-6e42-423e-ac6d-00d2f8732910) | Grades 9-12 | Social Studies | Integrate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, orally) evaluating the credibility and accuracy of each source. |
-| [SL.4.2](https://satchelcommons.com/ims/case/v1p0/CFItems/8c3eb32f-c8d8-47c2-9757-b66689678560) | Grades 3-5 | Social Studies | Paraphrase portions of a written text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
-| [RCA-H.11-12.7](https://satchelcommons.com/ims/case/v1p0/CFItems/9b95bbb6-1864-4c48-913c-61f7cc0dc659) | Grades 9-12 | Social Studies | Integrate and evaluate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, as well as in words) in order to address a question or solve a problem. |
+| [SLCA.9-10.2](https://opensalt.net/ims/case/v1p0/CFItems/7e51d65a-6e42-423e-ac6d-00d2f8732910) | Grades 9-12 | Social Studies | Integrate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, orally) evaluating the credibility and accuracy of each source. |
+| [SL.4.2](https://opensalt.net/ims/case/v1p0/CFItems/8c3eb32f-c8d8-47c2-9757-b66689678560) | Grades 3-5 | Social Studies | Paraphrase portions of a written text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
+| [RCA-H.11-12.7](https://opensalt.net/ims/case/v1p0/CFItems/9b95bbb6-1864-4c48-913c-61f7cc0dc659) | Grades 9-12 | Social Studies | Integrate and evaluate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, as well as in words) in order to address a question or solve a problem. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **45** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [USII.T5.5](https://satchelcommons.com/ims/case/v1p0/CFItems/aea95fde-7c5a-4d06-918f-1730ea6d5bc3) | Grades 9-12 | Social Studies | Analyze some of the major technological and social trends and issues of the late 20th and early 21st centuries (e.g., the computer and technological revolution beginning in the 1980s, scientific and medical discoveries such as DNA research, major immigration and demographic changes such as the rise |
-| [WHII.T5.9](https://satchelcommons.com/ims/case/v1p0/CFItems/c2279b61-a539-49f7-a21f-0f672af5f605) | Grades 9-12 | Social Studies | Evaluate the consequences of the breakup of the Soviet Union on the development of market economies, political and social stability, the spread of nuclear technology and other technologies of mass destruction to rogue states and terrorist organizations, and analyze how these consequences led to the |
-| [WHI.T4.1.](https://satchelcommons.com/ims/case/v1p0/CFItems/09dbb35c-2f37-416d-990e-7d3d589beefc) | Grades 9-12 | Social Studies | Summarize how the scientific method and new technologies such as the telescope and microscope, led to new theories of the universe; describe the accomplishments of at least two figures of the Scientific Revolution (e.g., Nicolaus Copernicus, Galileo Galilei, René Descartes, Johannes Kepler, Robert H |
+| [USII.T5.5](https://opensalt.net/ims/case/v1p0/CFItems/aea95fde-7c5a-4d06-918f-1730ea6d5bc3) | Grades 9-12 | Social Studies | Analyze some of the major technological and social trends and issues of the late 20th and early 21st centuries (e.g., the computer and technological revolution beginning in the 1980s, scientific and medical discoveries such as DNA research, major immigration and demographic changes such as the rise |
+| [WHII.T5.9](https://opensalt.net/ims/case/v1p0/CFItems/c2279b61-a539-49f7-a21f-0f672af5f605) | Grades 9-12 | Social Studies | Evaluate the consequences of the breakup of the Soviet Union on the development of market economies, political and social stability, the spread of nuclear technology and other technologies of mass destruction to rogue states and terrorist organizations, and analyze how these consequences led to the |
+| [WHI.T4.1.](https://opensalt.net/ims/case/v1p0/CFItems/09dbb35c-2f37-416d-990e-7d3d589beefc) | Grades 9-12 | Social Studies | Summarize how the scientific method and new technologies such as the telescope and microscope, led to new theories of the universe; describe the accomplishments of at least two figures of the Scientific Revolution (e.g., Nicolaus Copernicus, Galileo Galilei, René Descartes, Johannes Kepler, Robert H |
 
 ### Explicit artificial intelligence references
 

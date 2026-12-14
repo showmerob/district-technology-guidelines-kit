@@ -35,10 +35,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [South Dakota English Language Arts Standards (2025)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/caffc70d-0617-4679-bc24-760a4ad172d6) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [South Dakota Social Studies Standards (2023)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c1afa34a-9908-4a9f-aaf5-ed00ca97907a) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [South Dakota Mathematics Content Standards (2018)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c648fd31-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [South Dakota Science Standards (2024)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/4b10b901-4672-4cd9-926e-cdb1b4bba2b2) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [South Dakota English Language Arts Standards (2025)](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [South Dakota Social Studies Standards (2023)](https://doe.sd.gov/contentstandards/documents/SS-Standards-2023.pdf) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [South Dakota Mathematics Content Standards (2018)](https://opensalt.net/ims/case/v1p0/CFDocuments/c648fd31-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [South Dakota Science Standards (2024)](https://doe.sd.gov/contentstandards/documents/24-SciStandards.pdf) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to South Dakota Standards
 
@@ -75,9 +75,9 @@ Matched **14** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [7.W.6](https://satchelcommons.com/ims/case/v1p0/CFItems/41d4feb4-8538-4e3e-9573-5f209764e255) | Grades 6-8 | English Language Arts | Use technology, including digital tools/platforms, to format, produce, and publish writing. |
-| [6-8WHST.6](https://satchelcommons.com/ims/case/v1p0/CFItems/0e589087-8a7a-4f93-a6f7-07c049218987) | Grades 6-8 | English Language Arts | Use technology, including digital tools/platforms, to format, produce and publish writing |
-| [6-8WHST.6](https://satchelcommons.com/ims/case/v1p0/CFItems/05f8c52c-4d1a-4021-a49e-9d2256291754) | Grades 6-8 | English Language Arts | Use technology, including digital tools/platforms, to format, produce and publish writing |
+| [7.W.6](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf) | Grades 6-8 | English Language Arts | Use technology, including digital tools/platforms, to format, produce, and publish writing. |
+| [6-8WHST.6](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf) | Grades 6-8 | English Language Arts | Use technology, including digital tools/platforms, to format, produce and publish writing |
+| [6-8WHST.6](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf) | Grades 6-8 | English Language Arts | Use technology, including digital tools/platforms, to format, produce and publish writing |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -87,9 +87,9 @@ Matched **63** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [8.W.5.c](https://satchelcommons.com/ims/case/v1p0/CFItems/da77b95b-e2f5-47d9-90d2-40eaebe764c5) | Grades 6-8 | English Language Arts | Use guidance and support from peers, adults, and digital tools. (Editing for conventions should demonstrate command of Language standards 1-3 up to and including grade 8). |
-| [7.W.6](https://satchelcommons.com/ims/case/v1p0/CFItems/41d4feb4-8538-4e3e-9573-5f209764e255) | Grades 6-8 | English Language Arts | Use technology, including digital tools/platforms, to format, produce, and publish writing. |
-| [8.W.8](https://satchelcommons.com/ims/case/v1p0/CFItems/2cdb1648-31f9-40c7-8e64-8f8893257985) | Grades 6-8 | English Language Arts | Gatherrelevant information from multiple print and digital sources. |
+| [8.W.5.c](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf) | Grades 6-8 | English Language Arts | Use guidance and support from peers, adults, and digital tools. (Editing for conventions should demonstrate command of Language standards 1-3 up to and including grade 8). |
+| [7.W.6](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf) | Grades 6-8 | English Language Arts | Use technology, including digital tools/platforms, to format, produce, and publish writing. |
+| [8.W.8](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf) | Grades 6-8 | English Language Arts | Gatherrelevant information from multiple print and digital sources. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -99,9 +99,9 @@ Matched **20** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [6.SL.2](https://satchelcommons.com/ims/case/v1p0/CFItems/e23ac8ec-232a-40ce-88df-96c6572ffea4) | Grades 6-8 | English Language Arts | Interpret information presented in diverse media and formats (e.g., visually, quantitatively, orally) and explain how it contributes to a topic, text, or issue under study. |
-| [8.SL.2](https://satchelcommons.com/ims/case/v1p0/CFItems/83c97b62-9646-4e49-8a26-0d0eae79d590) | Grades 6-8 | English Language Arts | Analyze the purpose of information presented in diverse media and formats and evaluate the motives (e.g., social, commercial, political) behind its presentation. |
-| [11-12.SL.5](https://satchelcommons.com/ims/case/v1p0/CFItems/a082d199-a3d2-4f16-8eb6-29e363145582) | Grades 9-12 | English Language Arts | Make strategic use of digital media and visual displays in presentations to enhance understanding of findings, reasoning, and evidence and to add interest. |
+| [6.SL.2](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf) | Grades 6-8 | English Language Arts | Interpret information presented in diverse media and formats (e.g., visually, quantitatively, orally) and explain how it contributes to a topic, text, or issue under study. |
+| [8.SL.2](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf) | Grades 6-8 | English Language Arts | Analyze the purpose of information presented in diverse media and formats and evaluate the motives (e.g., social, commercial, political) behind its presentation. |
+| [11-12.SL.5](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf) | Grades 9-12 | English Language Arts | Make strategic use of digital media and visual displays in presentations to enhance understanding of findings, reasoning, and evidence and to add interest. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -111,9 +111,9 @@ Matched **3** related statement(s) across K-12. Mapped kit pages: [K-12 Scope an
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [9-12.WH.9.K](https://satchelcommons.com/ims/case/v1p0/CFItems/4f7b4427-ee89-4464-a5fb-66d0f8d50448) | Grades 9-12 | Social Studies | The student explains the globalization of world economies, technology, and communications during the late 20th Century and early 21st Century. HE |
-| [9-12.E.10.J](https://satchelcommons.com/ims/case/v1p0/CFItems/ace65222-5842-4baa-a725-e875c5bf9bd8) | Grades 9-12 | Social Studies | The student identifies the features and effects of the modern global economy, including the role of technology, the International Monetary Fund, the Chinese economy, nonprofits, and nongovernmental organizations. CE |
-| [9-12.WH.7.I](https://satchelcommons.com/ims/case/v1p0/CFItems/a68f19c5-9bd2-435a-be5d-c8007ea3a5e5) | Grades 9-12 | Social Studies | The student explains the colonization of Africa and Asia during the 19th Century and its effects, including developing economies and technology, the spread of Christianity, atrocities, Indian nationalism, the decline of the Manchu dynasty, Chinese nationalism, and the Meiji Restoration. H |
+| [9-12.WH.9.K](https://doe.sd.gov/contentstandards/documents/SS-Standards-2023.pdf) | Grades 9-12 | Social Studies | The student explains the globalization of world economies, technology, and communications during the late 20th Century and early 21st Century. HE |
+| [9-12.E.10.J](https://doe.sd.gov/contentstandards/documents/SS-Standards-2023.pdf) | Grades 9-12 | Social Studies | The student identifies the features and effects of the modern global economy, including the role of technology, the International Monetary Fund, the Chinese economy, nonprofits, and nongovernmental organizations. CE |
+| [9-12.WH.7.I](https://doe.sd.gov/contentstandards/documents/SS-Standards-2023.pdf) | Grades 9-12 | Social Studies | The student explains the colonization of Africa and Asia during the 19th Century and its effects, including developing economies and technology, the spread of Christianity, atrocities, Indian nationalism, the decline of the Manchu dynasty, Chinese nationalism, and the Meiji Restoration. H |
 
 ### Explicit artificial intelligence references
 

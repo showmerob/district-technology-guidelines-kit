@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [2023 Indiana Academic Standards for English/Language Arts](https://api.resourcehub.in.gov/server/api/v1/IDOE1/ims/case/v1p0/CFDocuments/49b9d76e-ee5a-42ed-bced-2330de87d6c8) | Draft | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [2023 Indiana Academic Standards for Social Studies](https://api.resourcehub.in.gov/server/api/v1/IDOE1/ims/case/v1p0/CFDocuments/93d70c43-1b3c-4671-a062-bafe92c5ae03) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [2023 Indiana Academic Standards for Mathematics](https://api.resourcehub.in.gov/server/api/v1/IDOE1/ims/case/v1p0/CFDocuments/a7c06bbe-1bfd-4dde-8f6c-75f3aa09c4af) | Draft | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [2023 Indiana Academic Standards for Science](https://api.resourcehub.in.gov/server/api/v1/IDOE1/ims/case/v1p0/CFDocuments/56e8eccc-2892-4208-8dda-53a3efd6fad3) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [2023 Indiana Academic Standards for English/Language Arts](https://opensalt.net/ims/case/v1p0/CFDocuments/49b9d76e-ee5a-42ed-bced-2330de87d6c8) | Draft | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [2023 Indiana Academic Standards for Social Studies](https://opensalt.net/ims/case/v1p0/CFDocuments/93d70c43-1b3c-4671-a062-bafe92c5ae03) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [2023 Indiana Academic Standards for Mathematics](https://opensalt.net/ims/case/v1p0/CFDocuments/a7c06bbe-1bfd-4dde-8f6c-75f3aa09c4af) | Draft | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [2023 Indiana Academic Standards for Science](https://opensalt.net/ims/case/v1p0/CFDocuments/56e8eccc-2892-4208-8dda-53a3efd6fad3) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Indiana Standards
 
@@ -74,9 +74,9 @@ Matched **33** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [11-12.LH.6.2](https://api.resourcehub.in.gov/server/api/v1/IDOE1/ims/case/v1p0/CFItems/31028385-f191-4373-869d-f35486f13635) | Grades 9-12 | Social Studies | Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
-| [5.W.4](https://api.resourcehub.in.gov/server/api/v1/IDOE1/ims/case/v1p0/CFItems/f6c868b7-fdae-4070-ab55-4fcd9b6be4ab) | Grades 3-5 | English Language Arts | Apply the writing process to: a. Generate a draft by developing, selecting, and organizing ideas relevant to topic, purpose, and genre; revise to improve writing, using appropriate reference materials (e.g., quality of ideas, organization, sentence fluency, word choice); and edit writing for f |
-| [11-12.LH.6.2](https://api.resourcehub.in.gov/server/api/v1/IDOE1/ims/case/v1p0/CFItems/81682265-5386-4350-a236-01f3dab76bcb) | Grades 9-12 | Social Studies | Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [11-12.LH.6.2](https://opensalt.net/ims/case/v1p0/CFItems/31028385-f191-4373-869d-f35486f13635) | Grades 9-12 | Social Studies | Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [5.W.4](https://opensalt.net/ims/case/v1p0/CFItems/f6c868b7-fdae-4070-ab55-4fcd9b6be4ab) | Grades 3-5 | English Language Arts | Apply the writing process to: a. Generate a draft by developing, selecting, and organizing ideas relevant to topic, purpose, and genre; revise to improve writing, using appropriate reference materials (e.g., quality of ideas, organization, sentence fluency, word choice); and edit writing for f |
+| [11-12.LH.6.2](https://opensalt.net/ims/case/v1p0/CFItems/81682265-5386-4350-a236-01f3dab76bcb) | Grades 9-12 | Social Studies | Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **6** related statement(s) across K-12. Mapped kit pages: [K-12 Scope an
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [5.RC.7](https://api.resourcehub.in.gov/server/api/v1/IDOE1/ims/case/v1p0/CFItems/90ebff37-359d-484c-b299-ebaa7f5f684c) | Grades 3-5 | English Language Arts | Apply knowledge of text features in multiple print and digital sources to locate information, gain meaning from a text, or solve a problem. |
-| [8.W.5](https://api.resourcehub.in.gov/server/api/v1/IDOE1/ims/case/v1p0/CFItems/1a7b4137-31e6-4a51-9b4e-68849aedf0d8) | Grades 6-8 | English Language Arts | Conduct short research assignments and tasks to build knowledge about the research process and the topic under study. a. Formulate a research question. b. Gather relevant information from multiple sources, using search terms effectively, and annotate sources. c. Assess |
-| [11-12.CC.7](https://api.resourcehub.in.gov/server/api/v1/IDOE1/ims/case/v1p0/CFItems/fe2be117-5075-4e91-aa2e-59c1133b2745) | Grades 9-12 | English Language Arts | Develop engaging presentations that make strategic and creative use of digital media (e.g., textual, graphical, audio, visual, and interactive elements) to add interest and enhance audience understanding of findings, reasoning, and evidence. (E) |
+| [5.RC.7](https://opensalt.net/ims/case/v1p0/CFItems/90ebff37-359d-484c-b299-ebaa7f5f684c) | Grades 3-5 | English Language Arts | Apply knowledge of text features in multiple print and digital sources to locate information, gain meaning from a text, or solve a problem. |
+| [8.W.5](https://opensalt.net/ims/case/v1p0/CFItems/1a7b4137-31e6-4a51-9b4e-68849aedf0d8) | Grades 6-8 | English Language Arts | Conduct short research assignments and tasks to build knowledge about the research process and the topic under study. a. Formulate a research question. b. Gather relevant information from multiple sources, using search terms effectively, and annotate sources. c. Assess |
+| [11-12.CC.7](https://opensalt.net/ims/case/v1p0/CFItems/fe2be117-5075-4e91-aa2e-59c1133b2745) | Grades 9-12 | English Language Arts | Develop engaging presentations that make strategic and creative use of digital media (e.g., textual, graphical, audio, visual, and interactive elements) to add interest and enhance audience understanding of findings, reasoning, and evidence. (E) |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **35** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [2.CC.5](https://api.resourcehub.in.gov/server/api/v1/IDOE1/ims/case/v1p0/CFItems/b8c797a6-20be-4003-9432-12113d8648a8) | Grades 1-2 | English Language Arts | Develop simple presentations that maintain a clear focus, using various media when appropriate to clarify ideas, thoughts, and feelings. (E) |
-| [7.CC.8](https://api.resourcehub.in.gov/server/api/v1/IDOE1/ims/case/v1p0/CFItems/82e11ea0-0a6b-4db6-91ef-fb1c95c6c21d) | Grades 6-8 | English Language Arts | Analyze the ways that the media use words and images to attract the public's attention. (E) |
-| [11-12.LH.4.1](https://api.resourcehub.in.gov/server/api/v1/IDOE1/ims/case/v1p0/CFItems/b481c951-4bbd-4c77-b183-f0f61580d431) | Grades 9-12 | Social Studies | Integrate and evaluate multiple sources of information presented in diverse formats and media (Examples: visually, quantitatively, as well as in words) in order to address a question or solve a problem. |
+| [2.CC.5](https://opensalt.net/ims/case/v1p0/CFItems/b8c797a6-20be-4003-9432-12113d8648a8) | Grades 1-2 | English Language Arts | Develop simple presentations that maintain a clear focus, using various media when appropriate to clarify ideas, thoughts, and feelings. (E) |
+| [7.CC.8](https://opensalt.net/ims/case/v1p0/CFItems/82e11ea0-0a6b-4db6-91ef-fb1c95c6c21d) | Grades 6-8 | English Language Arts | Analyze the ways that the media use words and images to attract the public's attention. (E) |
+| [11-12.LH.4.1](https://opensalt.net/ims/case/v1p0/CFItems/b481c951-4bbd-4c77-b183-f0f61580d431) | Grades 9-12 | Social Studies | Integrate and evaluate multiple sources of information presented in diverse formats and media (Examples: visually, quantitatively, as well as in words) in order to address a question or solve a problem. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **44** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [11-12.LH.6.2](https://api.resourcehub.in.gov/server/api/v1/IDOE1/ims/case/v1p0/CFItems/31028385-f191-4373-869d-f35486f13635) | Grades 9-12 | Social Studies | Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
-| [11-12.LH.6.2](https://api.resourcehub.in.gov/server/api/v1/IDOE1/ims/case/v1p0/CFItems/81682265-5386-4350-a236-01f3dab76bcb) | Grades 9-12 | Social Studies | Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
-| [11-12.LH.6.2](https://api.resourcehub.in.gov/server/api/v1/IDOE1/ims/case/v1p0/CFItems/987bfca2-e2e0-49e8-8a8f-efe9c11d0c20) | Grades 9-12 | Social Studies | Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [11-12.LH.6.2](https://opensalt.net/ims/case/v1p0/CFItems/31028385-f191-4373-869d-f35486f13635) | Grades 9-12 | Social Studies | Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [11-12.LH.6.2](https://opensalt.net/ims/case/v1p0/CFItems/81682265-5386-4350-a236-01f3dab76bcb) | Grades 9-12 | Social Studies | Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [11-12.LH.6.2](https://opensalt.net/ims/case/v1p0/CFItems/987bfca2-e2e0-49e8-8a8f-efe9c11d0c20) | Grades 9-12 | Social Studies | Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
 
 ### Explicit artificial intelligence references
 
@@ -122,7 +122,7 @@ Matched **1** related statement(s) across K-12. Mapped kit pages: [Staff Guideli
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [1.RF.5](https://api.resourcehub.in.gov/server/api/v1/IDOE1/ims/case/v1p0/CFItems/68873afe-2e28-4f84-a620-cc9cdb732d0e) | Grades 1-2 | English Language Arts | Use letter-sound knowledge of single consonants (hard and soft sounds), short and long vowels, consonant blends and digraphs, vowel teams (e.g., ai) and digraphs, and r-controlled vowels to decode phonetically regular words (e.g., cat, go, black, boat, her), independent of context. (E) |
+| [1.RF.5](https://opensalt.net/ims/case/v1p0/CFItems/68873afe-2e28-4f84-a620-cc9cdb732d0e) | Grades 1-2 | English Language Arts | Use letter-sound knowledge of single consonants (hard and soft sounds), short and long vowels, consonant blends and digraphs, vowel teams (e.g., ai) and digraphs, and r-controlled vowels to decode phonetically regular words (e.g., cat, go, black, boat, her), independent of context. (E) |
 
 ## How to Use This in Your District
 

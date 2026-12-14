@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [P-12 Utah State Standards for English Language Arts (2023)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/f95534cb-50b0-44da-942e-be7bb7c6fafd) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Utah Core State Standards for Social Studies (2022)](https://satchel.commongoodlt.com/ims/case/v1p0/CFDocuments/28806a42-eadd-45c7-bdaa-b1da6a4e5328) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Utah Core Standards for Mathematics (2016)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c63bc986-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Utah Core Standards for Science with Engineering Education](https://satchelcommons.com/ims/case/v1p0/CFDocuments/2aff59f3-ee65-4546-9ffd-717a628db98d) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [P-12 Utah State Standards for English Language Arts (2023)](https://www.schools.utah.gov/curr/englishlanguagearts/_elaresources_/-English%20Language%20Arts%20Standards.pdf) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Utah Core State Standards for Social Studies (2022)](https://www.schools.utah.gov/curr/socialstudies) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Utah Core Standards for Mathematics (2016)](https://opensalt.net/ims/case/v1p0/CFDocuments/c63bc986-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Utah Core Standards for Science with Engineering Education](https://opensalt.net/ims/case/v1p0/CFDocuments/2aff59f3-ee65-4546-9ffd-717a628db98d) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Utah Standards
 
@@ -74,7 +74,7 @@ Matched **1** related statement(s) across K-12. Mapped kit pages: [Staff Guideli
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [4.4.4](https://satchel.commongoodlt.com/ims/case/v1p0/CFItems/47e5af01-9b50-44dd-a2c5-856d8ca278f6) | Grades 3-5 | Social Studies | Use primary and secondary sources to explain how Utah’s economy has changed over time (for example, recreation, tourism, mining, information technology, manufacturing, agriculture, petroleum production). |
+| [4.4.4](https://www.schools.utah.gov/curr/socialstudies) | Grades 3-5 | Social Studies | Use primary and secondary sources to explain how Utah’s economy has changed over time (for example, recreation, tourism, mining, information technology, manufacturing, agriculture, petroleum production). |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -84,9 +84,9 @@ Matched **3** related statement(s) across K-12. Mapped kit pages: [K-12 Scope an
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [6.R.12](https://satchelcommons.com/ims/case/v1p0/CFItems/f834d366-cba2-404e-b5eb-fab30b229afb) | Grades 6-8 | English Language Arts | Compare how different mediums, including print and digital media, contribute to the understanding of a text. (RL & RI) |
-| [11-12.SL.3.a](https://satchelcommons.com/ims/case/v1p0/CFItems/fdb535b4-3b37-49c6-9c1b-fadcfd1cfe65) | Grades 9-12 | English Language Arts | Strategically use visual displays of data and digital media, to convey information and enhance understanding of presentations. |
-| [6.SL.3.a](https://satchelcommons.com/ims/case/v1p0/CFItems/08d2a512-7c18-4dd9-9fa7-3804aa513808) | Grades 6-8 | English Language Arts | Use visual displays of data, including digital media, to convey information and engage the audience. |
+| [6.R.12](https://www.schools.utah.gov/curr/englishlanguagearts/_elaresources_/-English%20Language%20Arts%20Standards.pdf) | Grades 6-8 | English Language Arts | Compare how different mediums, including print and digital media, contribute to the understanding of a text. (RL & RI) |
+| [11-12.SL.3.a](https://www.schools.utah.gov/curr/englishlanguagearts/_elaresources_/-English%20Language%20Arts%20Standards.pdf) | Grades 9-12 | English Language Arts | Strategically use visual displays of data and digital media, to convey information and enhance understanding of presentations. |
+| [6.SL.3.a](https://www.schools.utah.gov/curr/englishlanguagearts/_elaresources_/-English%20Language%20Arts%20Standards.pdf) | Grades 6-8 | English Language Arts | Use visual displays of data, including digital media, to convey information and engage the audience. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -96,9 +96,9 @@ Matched **10** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [USII.7.5](https://satchel.commongoodlt.com/ims/case/v1p0/CFItems/5c925a92-b587-4893-9818-ecf7a485cfb6) | Grades 6-8, Grades 9-12 | Social Studies | Students will use evidence to demonstrate how technological developments (such as television and social media), government policies (such as Supreme Court decisions), trends (such as rock ‘n’ roll or environmental conservation), and/or demographic changes (such as the growth of suburbs and modern im |
-| [4.5.5](https://satchel.commongoodlt.com/ims/case/v1p0/CFItems/62698798-db38-42ed-9887-58b9571ae378) | Grades 3-5 | Social Studies | After studying examples of individuals or groups making positive changes in Utah, propose positive steps individual students or groups of students can implement (for example, raising awareness through digital media, energy and resource conservation, letter writing, fundraising). |
-| [6.R.12](https://satchelcommons.com/ims/case/v1p0/CFItems/f834d366-cba2-404e-b5eb-fab30b229afb) | Grades 6-8 | English Language Arts | Compare how different mediums, including print and digital media, contribute to the understanding of a text. (RL & RI) |
+| [USII.7.5](https://www.schools.utah.gov/curr/socialstudies) | Grades 6-8, Grades 9-12 | Social Studies | Students will use evidence to demonstrate how technological developments (such as television and social media), government policies (such as Supreme Court decisions), trends (such as rock ‘n’ roll or environmental conservation), and/or demographic changes (such as the growth of suburbs and modern im |
+| [4.5.5](https://www.schools.utah.gov/curr/socialstudies) | Grades 3-5 | Social Studies | After studying examples of individuals or groups making positive changes in Utah, propose positive steps individual students or groups of students can implement (for example, raising awareness through digital media, energy and resource conservation, letter writing, fundraising). |
+| [6.R.12](https://www.schools.utah.gov/curr/englishlanguagearts/_elaresources_/-English%20Language%20Arts%20Standards.pdf) | Grades 6-8 | English Language Arts | Compare how different mediums, including print and digital media, contribute to the understanding of a text. (RL & RI) |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -108,9 +108,9 @@ Matched **20** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [WH.1.3](https://satchel.commongoodlt.com/ims/case/v1p0/CFItems/fcf621ab-d7b1-40b0-82fd-2afa5fedd6fa) | Grades 6-8, Grades 9-12 | Social Studies | Students will use artifacts and early written records to make inferences about the significance of technological development and diffusion, including writing, in Mesopotamia, Egypt, the Indus River civilization, and the Huang He (Yellow) River civilization. |
-| [USII.7.5](https://satchel.commongoodlt.com/ims/case/v1p0/CFItems/5c925a92-b587-4893-9818-ecf7a485cfb6) | Grades 6-8, Grades 9-12 | Social Studies | Students will use evidence to demonstrate how technological developments (such as television and social media), government policies (such as Supreme Court decisions), trends (such as rock ‘n’ roll or environmental conservation), and/or demographic changes (such as the growth of suburbs and modern im |
-| [6.1.4](https://satchel.commongoodlt.com/ims/case/v1p0/CFItems/f1a9feee-4135-43ff-8c60-e557dd322dc7) | Grades 6-8 | Social Studies | Identify some of the economic systems and technologies (for example, irrigation, writing systems, farming techniques, trading and bartering, coins and currency) created by three civilizations found in different regions of the world, and categorize how they met specific human needs or wants. |
+| [WH.1.3](https://www.schools.utah.gov/curr/socialstudies) | Grades 6-8, Grades 9-12 | Social Studies | Students will use artifacts and early written records to make inferences about the significance of technological development and diffusion, including writing, in Mesopotamia, Egypt, the Indus River civilization, and the Huang He (Yellow) River civilization. |
+| [USII.7.5](https://www.schools.utah.gov/curr/socialstudies) | Grades 6-8, Grades 9-12 | Social Studies | Students will use evidence to demonstrate how technological developments (such as television and social media), government policies (such as Supreme Court decisions), trends (such as rock ‘n’ roll or environmental conservation), and/or demographic changes (such as the growth of suburbs and modern im |
+| [6.1.4](https://www.schools.utah.gov/curr/socialstudies) | Grades 6-8 | Social Studies | Identify some of the economic systems and technologies (for example, irrigation, writing systems, farming techniques, trading and bartering, coins and currency) created by three civilizations found in different regions of the world, and categorize how they met specific human needs or wants. |
 
 ### Explicit artificial intelligence references
 

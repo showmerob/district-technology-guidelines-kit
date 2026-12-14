@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Tennessee Academic Standards: English Language Arts](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c607fa0c-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Tennessee Social Studies Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/5e92197c-8175-4bee-86a0-5191fb945902) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Tennessee Mathematics Standards (2021)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/311f286c-a083-11eb-9302-0242ac140003) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Tennessee Academic Standards for Science (2022)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/9a0363e9-c9a6-4e32-abc0-acb0f4327ae5) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Tennessee Academic Standards: English Language Arts](https://opensalt.net/ims/case/v1p0/CFDocuments/c607fa0c-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Tennessee Social Studies Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/5e92197c-8175-4bee-86a0-5191fb945902) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Tennessee Mathematics Standards (2021)](https://opensalt.net/ims/case/v1p0/CFDocuments/311f286c-a083-11eb-9302-0242ac140003) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Tennessee Academic Standards for Science (2022)](https://www.tn.gov/content/dam/tn/stateboardofeducation/documents/standards/science/New%2010-28-22%20Science%20Standards.pdf) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Tennessee Standards
 
@@ -74,9 +74,9 @@ Matched **25** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.PDW.6](https://satchelcommons.com/ims/case/v1p0/CFItems/7313a9db-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Use technology, including the Internet, to produce and publish writing and to interact and collaborate with others. |
-| [W.PDW.6](https://satchelcommons.com/ims/case/v1p0/CFItems/731b3386-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and to interact and collaborate with others. |
-| [E.27](https://satchelcommons.com/ims/case/v1p0/CFItems/cc67971b-4863-4ed9-a65a-35b1032ffbea) | Grades 9-12 | Social Studies | Explore the roles that research and development, equipment and technology, and the training of workers have in increasing productivity. |
+| [W.PDW.6](https://opensalt.net/ims/case/v1p0/CFItems/7313a9db-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Use technology, including the Internet, to produce and publish writing and to interact and collaborate with others. |
+| [W.PDW.6](https://opensalt.net/ims/case/v1p0/CFItems/731b3386-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and to interact and collaborate with others. |
+| [E.27](https://opensalt.net/ims/case/v1p0/CFItems/cc67971b-4863-4ed9-a65a-35b1032ffbea) | Grades 9-12 | Social Studies | Explore the roles that research and development, equipment and technology, and the training of workers have in increasing productivity. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **63** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SL.PKI.5](https://satchelcommons.com/ims/case/v1p0/CFItems/7315a41d-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Make strategic use of digital media and visual displays of data to express information and enhance understanding of presentations. |
-| [W.RBPK.8](https://satchelcommons.com/ims/case/v1p0/CFItems/7313b23f-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Integrate relevant and credible information from multiple print and digital sources while avoiding plagiarism. |
-| [W.PDW.6](https://satchelcommons.com/ims/case/v1p0/CFItems/7313a9db-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Use technology, including the Internet, to produce and publish writing and to interact and collaborate with others. |
+| [SL.PKI.5](https://opensalt.net/ims/case/v1p0/CFItems/7315a41d-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Make strategic use of digital media and visual displays of data to express information and enhance understanding of presentations. |
+| [W.RBPK.8](https://opensalt.net/ims/case/v1p0/CFItems/7313b23f-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Integrate relevant and credible information from multiple print and digital sources while avoiding plagiarism. |
+| [W.PDW.6](https://opensalt.net/ims/case/v1p0/CFItems/7313a9db-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Use technology, including the Internet, to produce and publish writing and to interact and collaborate with others. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **90** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SSP.01](https://satchelcommons.com/ims/case/v1p0/CFItems/7b05405e-e135-430b-a939-73c0591265e6) | Grades 9-12 | Social Studies | Collect data and information from a variety of primary and secondary sources, including: * Printed materials (e.g., literary texts, newspapers, autobiographies, speeches, interviews, letters, personal journals) * Graphic representations (e.g., maps, timelines, charts, political cartoons, photograph |
-| [K.IKI.7](https://satchelcommons.com/ims/case/v1p0/CFItems/73148fa4-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Integrate and evaluate content presented in diverse formats and media, including visually and quantitatively, as well as in words. |
-| [SSP.01](https://satchelcommons.com/ims/case/v1p0/CFItems/44efd7e4-d747-4c4f-9723-d32066ffc3dc) | Grades 9-12 | Social Studies | Collect data and information from a variety of primary and secondary sources, including: * Printed materials (e.g., literary texts, newspapers, autobiographies, speeches, interviews, letters, personal journals) * Graphic representations (e.g., maps, timelines, charts, political cartoons, photograph |
+| [SSP.01](https://opensalt.net/ims/case/v1p0/CFItems/7b05405e-e135-430b-a939-73c0591265e6) | Grades 9-12 | Social Studies | Collect data and information from a variety of primary and secondary sources, including: * Printed materials (e.g., literary texts, newspapers, autobiographies, speeches, interviews, letters, personal journals) * Graphic representations (e.g., maps, timelines, charts, political cartoons, photograph |
+| [K.IKI.7](https://opensalt.net/ims/case/v1p0/CFItems/73148fa4-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Integrate and evaluate content presented in diverse formats and media, including visually and quantitatively, as well as in words. |
+| [SSP.01](https://opensalt.net/ims/case/v1p0/CFItems/44efd7e4-d747-4c4f-9723-d32066ffc3dc) | Grades 9-12 | Social Studies | Collect data and information from a variety of primary and secondary sources, including: * Printed materials (e.g., literary texts, newspapers, autobiographies, speeches, interviews, letters, personal journals) * Graphic representations (e.g., maps, timelines, charts, political cartoons, photograph |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **48** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SSP.01](https://satchelcommons.com/ims/case/v1p0/CFItems/7b05405e-e135-430b-a939-73c0591265e6) | Grades 9-12 | Social Studies | Collect data and information from a variety of primary and secondary sources, including: * Printed materials (e.g., literary texts, newspapers, autobiographies, speeches, interviews, letters, personal journals) * Graphic representations (e.g., maps, timelines, charts, political cartoons, photograph |
-| [SSP.01](https://satchelcommons.com/ims/case/v1p0/CFItems/44efd7e4-d747-4c4f-9723-d32066ffc3dc) | Grades 9-12 | Social Studies | Collect data and information from a variety of primary and secondary sources, including: * Printed materials (e.g., literary texts, newspapers, autobiographies, speeches, interviews, letters, personal journals) * Graphic representations (e.g., maps, timelines, charts, political cartoons, photograph |
-| [W.46](https://satchelcommons.com/ims/case/v1p0/CFItems/a02880f4-2ead-46e9-950b-74b82210abe5) | Grades 9-12 | Social Studies | Describe how geography and technology (e.g., airplanes, advanced medicine, propaganda, radar) influenced wartime strategies, including: blitzkrieg, “island hopping,” kamikaze, and strategic bombing. |
+| [SSP.01](https://opensalt.net/ims/case/v1p0/CFItems/7b05405e-e135-430b-a939-73c0591265e6) | Grades 9-12 | Social Studies | Collect data and information from a variety of primary and secondary sources, including: * Printed materials (e.g., literary texts, newspapers, autobiographies, speeches, interviews, letters, personal journals) * Graphic representations (e.g., maps, timelines, charts, political cartoons, photograph |
+| [SSP.01](https://opensalt.net/ims/case/v1p0/CFItems/44efd7e4-d747-4c4f-9723-d32066ffc3dc) | Grades 9-12 | Social Studies | Collect data and information from a variety of primary and secondary sources, including: * Printed materials (e.g., literary texts, newspapers, autobiographies, speeches, interviews, letters, personal journals) * Graphic representations (e.g., maps, timelines, charts, political cartoons, photograph |
+| [W.46](https://opensalt.net/ims/case/v1p0/CFItems/a02880f4-2ead-46e9-950b-74b82210abe5) | Grades 9-12 | Social Studies | Describe how geography and technology (e.g., airplanes, advanced medicine, propaganda, radar) influenced wartime strategies, including: blitzkrieg, “island hopping,” kamikaze, and strategic bombing. |
 
 ### Explicit artificial intelligence references
 

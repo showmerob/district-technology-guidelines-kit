@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Washington, D.C. Common Core Standards - English Language Arts](https://satchelcommons.com/ims/case/v1p0/CFDocuments/1e042985-95ff-4aeb-9015-583b40c6db5c) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Washington, D.C. Grades K-12 Social Studies Standards (2023)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/bc43ca80-d505-4ab5-b638-be2ec7def4ff) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Washington, D.C. Common Core Standards - Mathematics](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c31bd997-54f1-4f40-98f2-65dbe4b3a069) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Washington, D.C. Next Generation Science Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/1587a7d1-aaa5-4ac9-a443-4d8a98efe58f) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Washington, D.C. Common Core Standards - English Language Arts](https://opensalt.net/ims/case/v1p0/CFDocuments/1e042985-95ff-4aeb-9015-583b40c6db5c) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Washington, D.C. Grades K-12 Social Studies Standards (2023)](https://opensalt.net/ims/case/v1p0/CFDocuments/bc43ca80-d505-4ab5-b638-be2ec7def4ff) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Washington, D.C. Common Core Standards - Mathematics](https://opensalt.net/ims/case/v1p0/CFDocuments/c31bd997-54f1-4f40-98f2-65dbe4b3a069) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Washington, D.C. Next Generation Science Standards](https://osse.dc.gov/service/next-generation-science-standards-ngss-page) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to District of Columbia Standards
 
@@ -74,9 +74,9 @@ Matched **22** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [WHST.11-12.6](https://satchelcommons.com/ims/case/v1p0/CFItems/41b9c009-3147-4175-aaff-3ec90c4d2e3a) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
-| [W.6.6](https://satchelcommons.com/ims/case/v1p0/CFItems/3f52f065-c1c4-4eaf-a3bd-bd7b08716950) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of three pages in a single sitting. |
-| [WHST.6-8.6](https://satchelcommons.com/ims/case/v1p0/CFItems/df17e963-b3fb-40ff-8463-091e4c255c47) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
+| [WHST.11-12.6](https://opensalt.net/ims/case/v1p0/CFItems/41b9c009-3147-4175-aaff-3ec90c4d2e3a) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [W.6.6](https://opensalt.net/ims/case/v1p0/CFItems/3f52f065-c1c4-4eaf-a3bd-bd7b08716950) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of three pages in a single sitting. |
+| [WHST.6-8.6](https://opensalt.net/ims/case/v1p0/CFItems/df17e963-b3fb-40ff-8463-091e4c255c47) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **61** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [WHST.11-12.6](https://satchelcommons.com/ims/case/v1p0/CFItems/41b9c009-3147-4175-aaff-3ec90c4d2e3a) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
-| [W.6.6](https://satchelcommons.com/ims/case/v1p0/CFItems/3f52f065-c1c4-4eaf-a3bd-bd7b08716950) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of three pages in a single sitting. |
-| [L.3.4.d](https://satchelcommons.com/ims/case/v1p0/CFItems/c04551d7-621e-4243-b8ef-0548c69188e8) | Grades 3-5 | English Language Arts | Use glossaries or beginning dictionaries, both print and digital, to determine or clarify the precise meaning of key words and phrases. |
+| [WHST.11-12.6](https://opensalt.net/ims/case/v1p0/CFItems/41b9c009-3147-4175-aaff-3ec90c4d2e3a) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [W.6.6](https://opensalt.net/ims/case/v1p0/CFItems/3f52f065-c1c4-4eaf-a3bd-bd7b08716950) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of three pages in a single sitting. |
+| [L.3.4.d](https://opensalt.net/ims/case/v1p0/CFItems/c04551d7-621e-4243-b8ef-0548c69188e8) | Grades 3-5 | English Language Arts | Use glossaries or beginning dictionaries, both print and digital, to determine or clarify the precise meaning of key words and phrases. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **43** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [CCRA.R.7](https://satchelcommons.com/ims/case/v1p0/CFItems/b9f78540-d912-4f9c-98b6-8cb0ead0fb59) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Integrate and evaluate content presented in diverse media and formats, including visually and quantitatively, as well as in words. |
-| [SL.1.2](https://satchelcommons.com/ims/case/v1p0/CFItems/a9f199a3-9251-40ca-a061-14996f820464) | Grades 1-2 | English Language Arts | Ask and answer questions about key details in a text read aloud or information presented orally or through other media. |
-| [8.56](https://satchelcommons.com/ims/case/v1p0/CFItems/0aff5a10-fc04-4111-b088-285909ad91cd) | Grades 6-8 | Social Studies | Analyze the ways in which media and technology have been used as tools for resistance and protest. |
+| [CCRA.R.7](https://opensalt.net/ims/case/v1p0/CFItems/b9f78540-d912-4f9c-98b6-8cb0ead0fb59) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Integrate and evaluate content presented in diverse media and formats, including visually and quantitatively, as well as in words. |
+| [SL.1.2](https://opensalt.net/ims/case/v1p0/CFItems/a9f199a3-9251-40ca-a061-14996f820464) | Grades 1-2 | English Language Arts | Ask and answer questions about key details in a text read aloud or information presented orally or through other media. |
+| [8.56](https://opensalt.net/ims/case/v1p0/CFItems/0aff5a10-fc04-4111-b088-285909ad91cd) | Grades 6-8 | Social Studies | Analyze the ways in which media and technology have been used as tools for resistance and protest. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **39** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [WH1.49](https://satchelcommons.com/ims/case/v1p0/CFItems/6e251323-173b-4cc1-8268-e183c13bb2a3) | Grades 9-12 | Social Studies | Explain the causes and effects of technological innovations and early urbanization on societies in Asia, Europe, Africa, and the Americas between 1000 CE and 1600 CE. |
-| [6.60](https://satchelcommons.com/ims/case/v1p0/CFItems/27b14441-de0d-4757-94ba-ca1cf99787b7) | Grades 6-8 | Social Studies | Explain how changes in transportation and communication technology influence the connections between people and affect the spread of an idea or cultural practice within Oceania and between Oceania and other regions. |
-| [GC.29](https://satchelcommons.com/ims/case/v1p0/CFItems/cb5fb47e-657d-4275-b540-bf3142021365) | Grades 9-12 | Social Studies | Develop and iterate a plan to use technology and online platforms for civic engagement and to drive social change. |
+| [WH1.49](https://opensalt.net/ims/case/v1p0/CFItems/6e251323-173b-4cc1-8268-e183c13bb2a3) | Grades 9-12 | Social Studies | Explain the causes and effects of technological innovations and early urbanization on societies in Asia, Europe, Africa, and the Americas between 1000 CE and 1600 CE. |
+| [6.60](https://opensalt.net/ims/case/v1p0/CFItems/27b14441-de0d-4757-94ba-ca1cf99787b7) | Grades 6-8 | Social Studies | Explain how changes in transportation and communication technology influence the connections between people and affect the spread of an idea or cultural practice within Oceania and between Oceania and other regions. |
+| [GC.29](https://opensalt.net/ims/case/v1p0/CFItems/cb5fb47e-657d-4275-b540-bf3142021365) | Grades 9-12 | Social Studies | Develop and iterate a plan to use technology and online platforms for civic engagement and to drive social change. |
 
 ### Explicit artificial intelligence references
 

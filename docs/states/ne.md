@@ -35,10 +35,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Nebraska 2021 College and Career Ready Standards for English Language Arts](https://satchelcommons.com/ims/case/v1p0/CFDocuments/ea95ff88-72d7-11ec-bd31-0242ac1c0003) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Nebraska Social Studies](https://satchelcommons.com/ims/case/v1p0/CFDocuments/9ad008ce-2bcd-437c-b8d1-0c6ed886c17e) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Nebraska’s College and Career Ready Standards for Mathematics 2022](https://satchelcommons.com/ims/case/v1p0/CFDocuments/95f5851f-48ce-4952-b5b3-c5f65d84798a) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Nebraska's College and Career Ready Standards for Science (2024)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/dccc3f97-a58a-4ec2-bea8-486ae92c9ddd) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Nebraska 2021 College and Career Ready Standards for English Language Arts](https://opensalt.net/ims/case/v1p0/CFDocuments/ea95ff88-72d7-11ec-bd31-0242ac1c0003) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Nebraska Social Studies](https://opensalt.net/ims/case/v1p0/CFDocuments/9ad008ce-2bcd-437c-b8d1-0c6ed886c17e) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Nebraska’s College and Career Ready Standards for Mathematics 2022](https://opensalt.net/ims/case/v1p0/CFDocuments/95f5851f-48ce-4952-b5b3-c5f65d84798a) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Nebraska's College and Career Ready Standards for Science (2024)](https://www.education.ne.gov/wp-content/uploads/2025/09/Nebraska-Science-Standards_12-17-24-Update-003.pdf) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Nebraska Standards
 
@@ -75,7 +75,7 @@ Matched **1** related statement(s) across K-12. Mapped kit pages: [Staff Guideli
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SS 5.2.4](https://satchelcommons.com/ims/case/v1p0/CFItems/443e4207-c543-45ab-b3d0-b696d52361d6) | Grades 3-5 | Social Studies | Explain how specialization, division of labor, and technology increase productivity and interdependence. |
+| [SS 5.2.4](https://opensalt.net/ims/case/v1p0/CFItems/443e4207-c543-45ab-b3d0-b696d52361d6) | Grades 3-5 | Social Studies | Explain how specialization, division of labor, and technology increase productivity and interdependence. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -85,9 +85,9 @@ Matched **49** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [LA.4.W.2.f](https://satchelcommons.com/ims/case/v1p0/CFItems/3248b46a-76e8-11ec-addd-0242ac1c0003) | Grades 3-5 | English Language Arts | Use appropriate print and digital/multimedia tools to produce, enhance, and/or publish writing individually or in collaboration with peers. |
-| [LA.2.W.2.f](https://satchelcommons.com/ims/case/v1p0/CFItems/a62dc374-755e-11ec-b1e6-0242ac1c0003) | Grades 1-2 | English Language Arts | Use appropriate print and digital/multimedia tools to produce, enhance, and/or publish writing individually or in collaboration with peers. |
-| [LA.1.SL.2.e](https://satchelcommons.com/ims/case/v1p0/CFItems/42852de0-72f6-11ec-bac7-0242ac1c0003) | Grades 1-2 | English Language Arts | Use appropriate visual and/or digital tools to support verbal communication. |
+| [LA.4.W.2.f](https://opensalt.net/ims/case/v1p0/CFItems/3248b46a-76e8-11ec-addd-0242ac1c0003) | Grades 3-5 | English Language Arts | Use appropriate print and digital/multimedia tools to produce, enhance, and/or publish writing individually or in collaboration with peers. |
+| [LA.2.W.2.f](https://opensalt.net/ims/case/v1p0/CFItems/a62dc374-755e-11ec-b1e6-0242ac1c0003) | Grades 1-2 | English Language Arts | Use appropriate print and digital/multimedia tools to produce, enhance, and/or publish writing individually or in collaboration with peers. |
+| [LA.1.SL.2.e](https://opensalt.net/ims/case/v1p0/CFItems/42852de0-72f6-11ec-bac7-0242ac1c0003) | Grades 1-2 | English Language Arts | Use appropriate visual and/or digital tools to support verbal communication. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -97,9 +97,9 @@ Matched **6** related statement(s) across K-12. Mapped kit pages: [Daily Use & S
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SS 7.1.2.c](https://satchelcommons.com/ims/case/v1p0/CFItems/d5ba7039-0031-4c6d-9709-6eb89dbbb01b) | Grades 6-8 | Social Studies | Explain the roles and influence of individuals, groups, and the media on governments in an interdependent society. |
-| [SS 8.1.2.e](https://satchelcommons.com/ims/case/v1p0/CFItems/b56148c3-80ed-4ad0-bae5-2ceed39bccd4) | Grades 6-8 | Social Studies | Compare and contrast the roles and influences of individuals, groups, and the media on American government. |
-| [SS HS.4.4.a](https://satchelcommons.com/ims/case/v1p0/CFItems/5a4753f6-20d5-412d-83e7-02db6e903269) | Grades 9-12 | Social Studies | (WLD) Compare, contrast, and critique the central arguments in primary and secondary sources of history from multiple media. |
+| [SS 7.1.2.c](https://opensalt.net/ims/case/v1p0/CFItems/d5ba7039-0031-4c6d-9709-6eb89dbbb01b) | Grades 6-8 | Social Studies | Explain the roles and influence of individuals, groups, and the media on governments in an interdependent society. |
+| [SS 8.1.2.e](https://opensalt.net/ims/case/v1p0/CFItems/b56148c3-80ed-4ad0-bae5-2ceed39bccd4) | Grades 6-8 | Social Studies | Compare and contrast the roles and influences of individuals, groups, and the media on American government. |
+| [SS HS.4.4.a](https://opensalt.net/ims/case/v1p0/CFItems/5a4753f6-20d5-412d-83e7-02db6e903269) | Grades 9-12 | Social Studies | (WLD) Compare, contrast, and critique the central arguments in primary and secondary sources of history from multiple media. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -109,8 +109,8 @@ Matched **2** related statement(s) across K-12. Mapped kit pages: [K-12 Scope an
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SS 5.2.4](https://satchelcommons.com/ims/case/v1p0/CFItems/443e4207-c543-45ab-b3d0-b696d52361d6) | Grades 3-5 | Social Studies | Explain how specialization, division of labor, and technology increase productivity and interdependence. |
-| [SS 4.2.4.b](https://satchelcommons.com/ims/case/v1p0/CFItems/cc0a71b1-43e6-4e8d-8766-901f49e54d36) | Grades 3-5 | Social Studies | Discuss how technology has affected the specialization of Nebraska’s economy and surrounding states. |
+| [SS 5.2.4](https://opensalt.net/ims/case/v1p0/CFItems/443e4207-c543-45ab-b3d0-b696d52361d6) | Grades 3-5 | Social Studies | Explain how specialization, division of labor, and technology increase productivity and interdependence. |
+| [SS 4.2.4.b](https://opensalt.net/ims/case/v1p0/CFItems/cc0a71b1-43e6-4e8d-8766-901f49e54d36) | Grades 3-5 | Social Studies | Discuss how technology has affected the specialization of Nebraska’s economy and surrounding states. |
 
 ### Explicit artificial intelligence references
 

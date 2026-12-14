@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Maryland College and Career Ready Standards for ELA (2025)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/f25039aa-bb0a-44a2-9855-e184d95758cb) | Pending Implementation | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Maryland Social Studies Frameworks (2025)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/7c66ba6e-32f1-4020-bbaf-ec9341e35412) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Revised Maryland College and Career Ready Standards for Mathematics (2025)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/f6022493-94b7-4bf0-b9eb-6e8f9dd01674) | Pending Implementation | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Maryland Science Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/2ed14e66-8812-11eb-9920-0242ac190003) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Maryland College and Career Ready Standards for ELA (2025)](https://opensalt.net/ims/case/v1p0/CFDocuments/f25039aa-bb0a-44a2-9855-e184d95758cb) | Pending Implementation | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Maryland Social Studies Frameworks (2025)](https://marylandpublicschools.org/about/pages/dcipl/index_fw.aspx) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Revised Maryland College and Career Ready Standards for Mathematics (2025)](https://msde.maryland.gov/academics/subjects/mathematics/mathematics-academic-standards) | Pending Implementation | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Maryland Science Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/2ed14e66-8812-11eb-9920-0242ac190003) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Maryland Standards
 
@@ -74,9 +74,9 @@ Matched **34** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [2.3.1.f](https://satchelcommons.com/ims/case/v1p0/CFItems/9f414a06-43e3-4b20-9362-650f8fdb8fe7) | Grades 1-2 | Social Studies | *Students will analyze producers by* identifying how technology and transportation have changed how goods and services are produced and exchanged. |
-| [3.W3.d.7](https://satchelcommons.com/ims/case/v1p0/CFItems/cf62215e-7a49-4630-a8a3-6ffaceeac3ad) | Grades 3-5 | English Language Arts | Prepare the final product for presentation and/or publication, including using word processing technology. |
-| [K.W6](https://satchelcommons.com/ims/case/v1p0/CFItems/4d856c3a-3609-46f5-a7be-eddbdacce343) | Kindergarten | English Language Arts | With guidance and support from adults, explore a variety of digital tools to produce and publish writing, including in collaboration with peers. |
+| [2.3.1.f](https://marylandpublicschools.org/about/pages/dcipl/index_fw.aspx) | Grades 1-2 | Social Studies | *Students will analyze producers by* identifying how technology and transportation have changed how goods and services are produced and exchanged. |
+| [3.W3.d.7](https://opensalt.net/ims/case/v1p0/CFItems/cf62215e-7a49-4630-a8a3-6ffaceeac3ad) | Grades 3-5 | English Language Arts | Prepare the final product for presentation and/or publication, including using word processing technology. |
+| [K.W6](https://opensalt.net/ims/case/v1p0/CFItems/4d856c3a-3609-46f5-a7be-eddbdacce343) | Kindergarten | English Language Arts | With guidance and support from adults, explore a variety of digital tools to produce and publish writing, including in collaboration with peers. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **152** related statement(s) across K-12. Mapped kit pages: [K-12 Scope 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [6.L4.c.1](https://satchelcommons.com/ims/case/v1p0/CFItems/2f1f4182-d698-4710-b3a3-f42ba553fde8) | Grades 6-8 | English Language Arts | Strengthen writing by using reference materials both print and digital to refine word choices. |
-| [7.W7.f](https://satchelcommons.com/ims/case/v1p0/CFItems/8ed8587c-9162-4965-be7f-b88618aa86ef) | Grades 6-8 | English Language Arts | Find data and/or information within a variety of print or digital sources. |
-| [7.W8](https://satchelcommons.com/ims/case/v1p0/CFItems/6db1efc6-97b2-4039-a319-b72ea1d964c6) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation |
+| [6.L4.c.1](https://opensalt.net/ims/case/v1p0/CFItems/2f1f4182-d698-4710-b3a3-f42ba553fde8) | Grades 6-8 | English Language Arts | Strengthen writing by using reference materials both print and digital to refine word choices. |
+| [7.W7.f](https://opensalt.net/ims/case/v1p0/CFItems/8ed8587c-9162-4965-be7f-b88618aa86ef) | Grades 6-8 | English Language Arts | Find data and/or information within a variety of print or digital sources. |
+| [7.W8](https://opensalt.net/ims/case/v1p0/CFItems/6db1efc6-97b2-4039-a319-b72ea1d964c6) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **83** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [RL.8.7.e](https://satchelcommons.com/ims/case/v1p0/CFItems/a4ce1391-4c5c-45c1-b483-dfaa632c915a) | Grades 6-8 | English Language Arts | Use details presented in diverse media and formats and evaluate the motives behind the creation of its presentation. |
-| [PK.SL2.c](https://satchelcommons.com/ims/case/v1p0/CFItems/16403d47-3490-47e2-b1ff-985d7e6dac00) | Kindergarten | English Language Arts | *With modeling, prompting, and support* become aware of Media Literacy. |
-| [4.SL2.a](https://satchelcommons.com/ims/case/v1p0/CFItems/75f5be72-c96e-4486-bcb2-d1aaf4122756) | Grades 3-5 | English Language Arts | Identify the main idea and supporting details in text or information presented in diverse media and format |
+| [RL.8.7.e](https://opensalt.net/ims/case/v1p0/CFItems/a4ce1391-4c5c-45c1-b483-dfaa632c915a) | Grades 6-8 | English Language Arts | Use details presented in diverse media and formats and evaluate the motives behind the creation of its presentation. |
+| [PK.SL2.c](https://opensalt.net/ims/case/v1p0/CFItems/16403d47-3490-47e2-b1ff-985d7e6dac00) | Kindergarten | English Language Arts | *With modeling, prompting, and support* become aware of Media Literacy. |
+| [4.SL2.a](https://opensalt.net/ims/case/v1p0/CFItems/75f5be72-c96e-4486-bcb2-d1aaf4122756) | Grades 3-5 | English Language Arts | Identify the main idea and supporting details in text or information presented in diverse media and format |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **27** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [2.3.1.f](https://satchelcommons.com/ims/case/v1p0/CFItems/9f414a06-43e3-4b20-9362-650f8fdb8fe7) | Grades 1-2 | Social Studies | *Students will analyze producers by* identifying how technology and transportation have changed how goods and services are produced and exchanged. |
-| [8.7.1.a](https://satchelcommons.com/ims/case/v1p0/CFItems/26c3da73-77e9-4cea-83d4-46dbe0855dc1) | Grades 6-8 | Social Studies | *Students will analyze the causes and consequences of Industrialization in the late 19th century United States by* evaluating how improved use of resources, new technology and inventions, and transportation networks influenced the growth of industrialization and urbanization. |
-| [PK.4.2.b](https://satchelcommons.com/ims/case/v1p0/CFItems/92d80bff-0e86-40c2-9fa8-366d95339d65) | Kindergarten | Social Studies | *Students will utilize the tools of the historian by* analyzing photographs of familiar objects like toys and technology from the past. |
+| [2.3.1.f](https://marylandpublicschools.org/about/pages/dcipl/index_fw.aspx) | Grades 1-2 | Social Studies | *Students will analyze producers by* identifying how technology and transportation have changed how goods and services are produced and exchanged. |
+| [8.7.1.a](https://marylandpublicschools.org/about/pages/dcipl/index_fw.aspx) | Grades 6-8 | Social Studies | *Students will analyze the causes and consequences of Industrialization in the late 19th century United States by* evaluating how improved use of resources, new technology and inventions, and transportation networks influenced the growth of industrialization and urbanization. |
+| [PK.4.2.b](https://marylandpublicschools.org/about/pages/dcipl/index_fw.aspx) | Kindergarten | Social Studies | *Students will utilize the tools of the historian by* analyzing photographs of familiar objects like toys and technology from the past. |
 
 ### Explicit artificial intelligence references
 

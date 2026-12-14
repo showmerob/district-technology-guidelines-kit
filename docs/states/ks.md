@@ -36,10 +36,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Kansas Standards for English Language Arts (2023)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/033110fd-35c3-407e-abb5-535512598ba2) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Kansas History, Government, and Social Studies Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/7a9c8661-6a6c-46c0-8479-0a235ec7b24c) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Kansas Mathematics Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c649d99c-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Kansas Science Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/23ed8584-1f20-4932-9af8-9dbbc30ca2e8) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Kansas Standards for English Language Arts (2023)](https://community.ksde.gov/ela/Home.aspx) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Kansas History, Government, and Social Studies Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/7a9c8661-6a6c-46c0-8479-0a235ec7b24c) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Kansas Mathematics Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/c649d99c-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Kansas Science Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/23ed8584-1f20-4932-9af8-9dbbc30ca2e8) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Kansas Standards
 
@@ -76,9 +76,9 @@ Matched **11** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.9-10.6](https://satchelcommons.com/ims/case/v1p0/CFItems/8fcbad06-e7d3-4be6-b98d-92e08a7174c3) | Grades 9-12 | English Language Arts | Use technology, including the internet, to produce, publish and update individual or shared writing products, taking advantage of technology’s capacity to link to other information and to display information flexibly and dynamically. |
-| [W.4.6](https://satchelcommons.com/ims/case/v1p0/CFItems/85be4c98-0c9b-4094-bcb8-4ebaf715f0d2) | Grades 3-5 | English Language Arts | With some guidance and support from adults, use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of one page in a single setting. |
-| [W.11-12.6](https://satchelcommons.com/ims/case/v1p0/CFItems/7fafb69c-2ba1-42f9-b937-4eb8c4f6fc23) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [W.9-10.6](https://community.ksde.gov/ela/Home.aspx) | Grades 9-12 | English Language Arts | Use technology, including the internet, to produce, publish and update individual or shared writing products, taking advantage of technology’s capacity to link to other information and to display information flexibly and dynamically. |
+| [W.4.6](https://community.ksde.gov/ela/Home.aspx) | Grades 3-5 | English Language Arts | With some guidance and support from adults, use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills to type a minimum of one page in a single setting. |
+| [W.11-12.6](https://community.ksde.gov/ela/Home.aspx) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -88,9 +88,9 @@ Matched **41** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [RL.11-12.11.c](https://satchelcommons.com/ims/case/v1p0/CFItems/6b38d402-feeb-4119-8a02-f45e68381373) | Grades 9-12 | English Language Arts | Consult general and specialized reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning, its part of speech, its etymology or its standard usage. |
-| [W.7.8](https://satchelcommons.com/ims/case/v1p0/CFItems/fd44d0e6-9260-4ed5-b8d7-0eaf65eaa448) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation. |
-| [RI.2.11.e](https://satchelcommons.com/ims/case/v1p0/CFItems/b621843b-bf92-49bf-8896-f3a05cb82331) | Grades 1-2 | English Language Arts | Use glossaries and beginning dictionaries, both print and digital, to determine or clarify the meaning of words and phrases. |
+| [RL.11-12.11.c](https://community.ksde.gov/ela/Home.aspx) | Grades 9-12 | English Language Arts | Consult general and specialized reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning, its part of speech, its etymology or its standard usage. |
+| [W.7.8](https://community.ksde.gov/ela/Home.aspx) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation. |
+| [RI.2.11.e](https://community.ksde.gov/ela/Home.aspx) | Grades 1-2 | English Language Arts | Use glossaries and beginning dictionaries, both print and digital, to determine or clarify the meaning of words and phrases. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -100,9 +100,9 @@ Matched **16** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [RI.11-12.7](https://satchelcommons.com/ims/case/v1p0/CFItems/665bb1ea-a39f-461c-be88-64e96664ebc6) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in media or formats as well as in words in order to address a question or solve a problem. |
-| [SL.9-10.2](https://satchelcommons.com/ims/case/v1p0/CFItems/a5170030-f16f-4d52-bd51-6edd57eaeda4) | Grades 9-12 | English Language Arts | Integrate multiple sources of information presented in diverse media or formats evaluating the credibility and accuracy of each source. |
-| [SL.6.2](https://satchelcommons.com/ims/case/v1p0/CFItems/82b5fffd-26f2-463c-bcdc-45ff5bf870ed) | Grades 6-8 | English Language Arts | Interpret information presented in diverse media and formats (e.g., visually, quantitatively, orally) and explain how it contributes to a topic, text or issue under study. |
+| [RI.11-12.7](https://community.ksde.gov/ela/Home.aspx) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in media or formats as well as in words in order to address a question or solve a problem. |
+| [SL.9-10.2](https://community.ksde.gov/ela/Home.aspx) | Grades 9-12 | English Language Arts | Integrate multiple sources of information presented in diverse media or formats evaluating the credibility and accuracy of each source. |
+| [SL.6.2](https://community.ksde.gov/ela/Home.aspx) | Grades 6-8 | English Language Arts | Interpret information presented in diverse media and formats (e.g., visually, quantitatively, orally) and explain how it contributes to a topic, text or issue under study. |
 
 ### Technology and its impact on society (Social Studies)
 

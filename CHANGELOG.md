@@ -4,6 +4,12 @@ All notable changes to the District Technology Guidelines Kit are documented in 
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Fixed
+- State alignment pages: replaced about 500 dead standards links (CASE records on the bare satchelcommons.com host now return 404). Each record now points to a verified working CASE record (the state's own Satchel Commons or CommonGood host where it still exists, otherwise the public OpenSALT CASE resolver). Where a record no longer exists anywhere, the link goes to the state education agency's official standards page.
+- tools/refresh-learning-commons.mjs now applies data/case-link-map.json so a data refresh does not bring the dead links back.
+
 ## [0.2.0] - 2026-12-13
 
 ### Added

@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Arkansas English Language Arts Standards (2023)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/372ad0dc-1deb-4488-aff5-cbc35968fe67) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Arkansas Social Studies Academic Standards (2022)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/62f7ea98-923a-4a31-bad0-95945e5e1c8a) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Arkansas Mathematics Standards and Courses (2023)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/9d43ccc4-b4ef-4e24-9c59-580ed9dd97c7) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Arkansas K-12 Science Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/90d72576-8eac-11ec-855b-0242ac1c0003) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Arkansas English Language Arts Standards (2023)](https://opensalt.net/ims/case/v1p0/CFDocuments/372ad0dc-1deb-4488-aff5-cbc35968fe67) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Arkansas Social Studies Academic Standards (2022)](https://opensalt.net/ims/case/v1p0/CFDocuments/62f7ea98-923a-4a31-bad0-95945e5e1c8a) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Arkansas Mathematics Standards and Courses (2023)](https://opensalt.net/ims/case/v1p0/CFDocuments/9d43ccc4-b4ef-4e24-9c59-580ed9dd97c7) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Arkansas K-12 Science Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/90d72576-8eac-11ec-855b-0242ac1c0003) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Arkansas Standards
 
@@ -80,7 +80,7 @@ Matched **1** related statement(s) across K-12. Mapped kit pages: [K-12 Scope an
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [3.W.9.P](https://satchelcommons.com/ims/case/v1p0/CFItems/e7d95421-33f2-4634-924c-3cb65b03b62f) | Grades 3-5 | English Language Arts | Conduct short research by gathering information from relevant experiences and/or print and digital sources to produce a response. |
+| [3.W.9.P](https://opensalt.net/ims/case/v1p0/CFItems/e7d95421-33f2-4634-924c-3cb65b03b62f) | Grades 3-5 | English Language Arts | Conduct short research by gathering information from relevant experiences and/or print and digital sources to produce a response. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -90,9 +90,9 @@ Matched **8** related statement(s) across K-12. Mapped kit pages: [Daily Use & S
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [G.2.5.7](https://satchelcommons.com/ims/case/v1p0/CFItems/3fda3911-03c6-45fc-b2ae-1bd44a06be0d) | Grades 3-5 | Social Studies | Analyze perceptions people have of places and regions around the world, including Arkansas, based on direct experiences (e.g., place of residence, travel) and indirect experiences (e.g., media, books, family, friends) and support or challenge those perceptions using evidence. |
-| [C.1.ARH.3](https://satchelcommons.com/ims/case/v1p0/CFItems/78d5b388-4e65-4a62-8a72-1d966456985d) | Grades 6-8 | Social Studies | Analyze the political process in Arkansas, including the voting and election processes, party politics, the role of media, and term limits. |
-| [G.1.4.10](https://satchelcommons.com/ims/case/v1p0/CFItems/a110a050-d431-456a-b66f-91e1c34058e9) | Grades 3-5 | Social Studies | Describe global connections created through increased trade, transportation, communication, and technology (e.g., tourism; social media; cities and hubs that are central to social, economic, and political decisions; introduction of plant and insect species). |
+| [G.2.5.7](https://opensalt.net/ims/case/v1p0/CFItems/3fda3911-03c6-45fc-b2ae-1bd44a06be0d) | Grades 3-5 | Social Studies | Analyze perceptions people have of places and regions around the world, including Arkansas, based on direct experiences (e.g., place of residence, travel) and indirect experiences (e.g., media, books, family, friends) and support or challenge those perceptions using evidence. |
+| [C.1.ARH.3](https://dese.ade.arkansas.gov/Offices/learning-services/curriculum-support/social-studies-standards-and-courses) | Grades 6-8 | Social Studies | Analyze the political process in Arkansas, including the voting and election processes, party politics, the role of media, and term limits. |
+| [G.1.4.10](https://opensalt.net/ims/case/v1p0/CFItems/a110a050-d431-456a-b66f-91e1c34058e9) | Grades 3-5 | Social Studies | Describe global connections created through increased trade, transportation, communication, and technology (e.g., tourism; social media; cities and hubs that are central to social, economic, and political decisions; introduction of plant and insect species). |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -102,9 +102,9 @@ Matched **38** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [H.6.WH.16](https://satchelcommons.com/ims/case/v1p0/CFItems/ce0489f1-74f4-4c6f-ac9c-bee8f89d927b) | Grades 9-12 | Social Studies | Analyze ways in which the perspectives of people in the present shape interpretations of the past, using available technology. |
-| [G.1.3.8](https://satchelcommons.com/ims/case/v1p0/CFItems/43bf203b-fb60-429d-a9fa-5bf2c857a18b) | Grades 3-5 | Social Studies | Explain effects of the movement and distribution of people, goods, and ideas on communities using geographic sources such as maps, satellite images, and geospatial technologies. |
-| [E.1.ARH.5](https://satchelcommons.com/ims/case/v1p0/CFItems/a4b08f80-4a33-47d9-91a5-9d065ec66dc7) | Grades 6-8 | Social Studies | Analyze the local, regional, national, and global economic impact of Arkansas businesses and industries, including agriculture, tourism, timber, technology, medical and scientific research, and finance. |
+| [H.6.WH.16](https://opensalt.net/ims/case/v1p0/CFItems/ce0489f1-74f4-4c6f-ac9c-bee8f89d927b) | Grades 9-12 | Social Studies | Analyze ways in which the perspectives of people in the present shape interpretations of the past, using available technology. |
+| [G.1.3.8](https://opensalt.net/ims/case/v1p0/CFItems/43bf203b-fb60-429d-a9fa-5bf2c857a18b) | Grades 3-5 | Social Studies | Explain effects of the movement and distribution of people, goods, and ideas on communities using geographic sources such as maps, satellite images, and geospatial technologies. |
+| [E.1.ARH.5](https://dese.ade.arkansas.gov/Offices/learning-services/curriculum-support/social-studies-standards-and-courses) | Grades 6-8 | Social Studies | Analyze the local, regional, national, and global economic impact of Arkansas businesses and industries, including agriculture, tourism, timber, technology, medical and scientific research, and finance. |
 
 ### Explicit artificial intelligence references
 

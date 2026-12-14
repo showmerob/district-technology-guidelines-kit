@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Wyoming Language Arts Content Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c6491c0d-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Wyoming Social Studies Content and Performance Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/d063664e-7d39-4f3a-92f0-017db744e41c) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Wyoming Math 2023](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c9e48120-12f2-4c8a-b54b-3d71ae40d8ac) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Wyoming Science (2023)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/ad908d53-deb0-4ea0-a41a-10a1fcde637f) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Wyoming Language Arts Content Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/c6491c0d-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Wyoming Social Studies Content and Performance Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/d063664e-7d39-4f3a-92f0-017db744e41c) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Wyoming Math 2023](https://opensalt.net/ims/case/v1p0/CFDocuments/c9e48120-12f2-4c8a-b54b-3d71ae40d8ac) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Wyoming Science (2023)](https://opensalt.net/ims/case/v1p0/CFDocuments/ad908d53-deb0-4ea0-a41a-10a1fcde637f) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Wyoming Standards
 
@@ -74,9 +74,9 @@ Matched **29** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SS2.3.3](https://satchelcommons.com/ims/case/v1p0/CFItems/bf0c1e9b-80a1-4179-9491-b408fee3948e) | Grades 1-2, Kindergarten | Social Studies | Identify how science or technology affects production (e.g., assembly line, robots, and video streaming). K-2-ETS1-3 CV5.1.1 |
-| [WHST.11-12.6](https://satchelcommons.com/ims/case/v1p0/CFItems/67391d32-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
-| [SS8.3.3](https://satchelcommons.com/ims/case/v1p0/CFItems/8d9e6bcd-64ba-43c5-91c3-8cc011e6170d) | Grades 6-8 | Social Studies | Describe the impact of technological advancements on production, distribution, and consumption. (e.g., businesses and/or corporations in the United States and the world). RL7.1, 7.3, RL.8.1, 8.3 RI.6.3, 6.7, 6.8 W.6.1, 6.2.a, 6.7, 6.9 W.7.7, 7.9, 7.9a W.8.1, 8.1a - b, 2, 7, 9 MS-LS2-5 CV8.1.1 |
+| [SS2.3.3](https://opensalt.net/ims/case/v1p0/CFItems/bf0c1e9b-80a1-4179-9491-b408fee3948e) | Grades 1-2, Kindergarten | Social Studies | Identify how science or technology affects production (e.g., assembly line, robots, and video streaming). K-2-ETS1-3 CV5.1.1 |
+| [WHST.11-12.6](https://opensalt.net/ims/case/v1p0/CFItems/67391d32-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [SS8.3.3](https://opensalt.net/ims/case/v1p0/CFItems/8d9e6bcd-64ba-43c5-91c3-8cc011e6170d) | Grades 6-8 | Social Studies | Describe the impact of technological advancements on production, distribution, and consumption. (e.g., businesses and/or corporations in the United States and the world). RL7.1, 7.3, RL.8.1, 8.3 RI.6.3, 6.7, 6.8 W.6.1, 6.2.a, 6.7, 6.9 W.7.7, 7.9, 7.9a W.8.1, 8.1a - b, 2, 7, 9 MS-LS2-5 CV8.1.1 |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **61** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [L.6.4.c](https://satchelcommons.com/ims/case/v1p0/CFItems/677324ab-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Consult reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning or its part of speech. |
-| [WHST.11-12.6](https://satchelcommons.com/ims/case/v1p0/CFItems/67391d32-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
-| [W.4.8](https://satchelcommons.com/ims/case/v1p0/CFItems/6736aa75-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Recall relevant information from experiences or gather relevant information from print and digital sources; take notes and categorize information, and provide a list of sources. |
+| [L.6.4.c](https://opensalt.net/ims/case/v1p0/CFItems/677324ab-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Consult reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning or its part of speech. |
+| [WHST.11-12.6](https://opensalt.net/ims/case/v1p0/CFItems/67391d32-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information. |
+| [W.4.8](https://opensalt.net/ims/case/v1p0/CFItems/6736aa75-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | Recall relevant information from experiences or gather relevant information from print and digital sources; take notes and categorize information, and provide a list of sources. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **48** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SS5.6.1](https://satchelcommons.com/ims/case/v1p0/CFItems/a0bc8c8e-6a29-4b8c-b523-bef93cf36eeb) | Grades 3-5 | Social Studies | Use various media resources in order to address a question or solve a problem. RL.3.2, RL.4.7, RL.4.9 RI.3.3, RI.4.3, RI.5.3 W.3.2, W.3.7, W.4.2.b W.5.2.b, W.5.7 SL.3.4 CV5.4.2 |
-| [SS12.6.3](https://satchelcommons.com/ims/case/v1p0/CFItems/d09965b6-36fd-4928-bc5e-12a0f8f9a074) | Grades 9-12 | Social Studies | Use digital tools to research, design, and present social studies concepts (e.g., understand how individual responsibility applies in usage of digital media). link to ISTE student standards CV12.2.4 CV12.4.3 CV12.5.3 |
-| [SL.K.2](https://satchelcommons.com/ims/case/v1p0/CFItems/673670aa-d7cc-11e8-824f-0242ac160002) | Kindergarten | English Language Arts | Confirm understanding of a text read aloud or information presented orally or through other media by asking and answering questions about key details and requesting clarification if something is not understood. |
+| [SS5.6.1](https://opensalt.net/ims/case/v1p0/CFItems/a0bc8c8e-6a29-4b8c-b523-bef93cf36eeb) | Grades 3-5 | Social Studies | Use various media resources in order to address a question or solve a problem. RL.3.2, RL.4.7, RL.4.9 RI.3.3, RI.4.3, RI.5.3 W.3.2, W.3.7, W.4.2.b W.5.2.b, W.5.7 SL.3.4 CV5.4.2 |
+| [SS12.6.3](https://opensalt.net/ims/case/v1p0/CFItems/d09965b6-36fd-4928-bc5e-12a0f8f9a074) | Grades 9-12 | Social Studies | Use digital tools to research, design, and present social studies concepts (e.g., understand how individual responsibility applies in usage of digital media). link to ISTE student standards CV12.2.4 CV12.4.3 CV12.5.3 |
+| [SL.K.2](https://opensalt.net/ims/case/v1p0/CFItems/673670aa-d7cc-11e8-824f-0242ac160002) | Kindergarten | English Language Arts | Confirm understanding of a text read aloud or information presented orally or through other media by asking and answering questions about key details and requesting clarification if something is not understood. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **28** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [SS8.4.2](https://satchelcommons.com/ims/case/v1p0/CFItems/259b7402-5d68-44a1-ba16-dfde9133acb6) | Grades 6-8 | Social Studies | Describe how tools and technology in different historical periods impacted the way people, including Indigenous Tribes of Wyoming, lived, made decisions, and saw the world (e.g., impact of horses and European trade goods on Plains Indian cultures, mechanized agriculture, and Industrial Revolution te |
-| [SS2.3.3](https://satchelcommons.com/ims/case/v1p0/CFItems/bf0c1e9b-80a1-4179-9491-b408fee3948e) | Grades 1-2, Kindergarten | Social Studies | Identify how science or technology affects production (e.g., assembly line, robots, and video streaming). K-2-ETS1-3 CV5.1.1 |
-| [SS8.3.3](https://satchelcommons.com/ims/case/v1p0/CFItems/8d9e6bcd-64ba-43c5-91c3-8cc011e6170d) | Grades 6-8 | Social Studies | Describe the impact of technological advancements on production, distribution, and consumption. (e.g., businesses and/or corporations in the United States and the world). RL7.1, 7.3, RL.8.1, 8.3 RI.6.3, 6.7, 6.8 W.6.1, 6.2.a, 6.7, 6.9 W.7.7, 7.9, 7.9a W.8.1, 8.1a - b, 2, 7, 9 MS-LS2-5 CV8.1.1 |
+| [SS8.4.2](https://opensalt.net/ims/case/v1p0/CFItems/259b7402-5d68-44a1-ba16-dfde9133acb6) | Grades 6-8 | Social Studies | Describe how tools and technology in different historical periods impacted the way people, including Indigenous Tribes of Wyoming, lived, made decisions, and saw the world (e.g., impact of horses and European trade goods on Plains Indian cultures, mechanized agriculture, and Industrial Revolution te |
+| [SS2.3.3](https://opensalt.net/ims/case/v1p0/CFItems/bf0c1e9b-80a1-4179-9491-b408fee3948e) | Grades 1-2, Kindergarten | Social Studies | Identify how science or technology affects production (e.g., assembly line, robots, and video streaming). K-2-ETS1-3 CV5.1.1 |
+| [SS8.3.3](https://opensalt.net/ims/case/v1p0/CFItems/8d9e6bcd-64ba-43c5-91c3-8cc011e6170d) | Grades 6-8 | Social Studies | Describe the impact of technological advancements on production, distribution, and consumption. (e.g., businesses and/or corporations in the United States and the world). RL7.1, 7.3, RL.8.1, 8.3 RI.6.3, 6.7, 6.8 W.6.1, 6.2.a, 6.7, 6.9 W.7.7, 7.9, 7.9a W.8.1, 8.1a - b, 2, 7, 9 MS-LS2-5 CV8.1.1 |
 
 ### Explicit artificial intelligence references
 

@@ -35,10 +35,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Oregon English Language Arts and Literacy Standards (2019)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/beef7934-f84b-11ea-9db4-0242c0a84003) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Oregon Social Science Standards (2024)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/caedd550-63a4-4b88-a5a4-168a7df8d83c) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Oregon Mathematics Standards (2021)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/89ab583d-bebf-42f3-8fa2-d7c99cb03974) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [2022 Oregon Science Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/a54d4303-0691-4f6f-bb37-dbb270e9cb65) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Oregon English Language Arts and Literacy Standards (2019)](https://opensalt.net/ims/case/v1p0/CFDocuments/beef7934-f84b-11ea-9db4-0242c0a84003) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Oregon Social Science Standards (2024)](https://www.oregon.gov/ode/educator-resources/standards/socialsciences/Documents/Final2024SocialScienceStandardsACCESSIBLE.pdf) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Oregon Mathematics Standards (2021)](https://opensalt.net/ims/case/v1p0/CFDocuments/89ab583d-bebf-42f3-8fa2-d7c99cb03974) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [2022 Oregon Science Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/a54d4303-0691-4f6f-bb37-dbb270e9cb65) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Oregon Standards
 
@@ -75,9 +75,9 @@ Matched **22** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [6-8.WHST.6](https://satchelcommons.com/ims/case/v1p0/CFItems/ec9e7790-f84b-11ea-8309-0242c0a84003) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
-| [5.W.6](https://satchelcommons.com/ims/case/v1p0/CFItems/ec6c0134-f84b-11ea-b615-0242c0a84003) | Grades 3-5 | English Language Arts | With guidance and support, use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others. |
-| [9-10.W.6](https://satchelcommons.com/ims/case/v1p0/CFItems/ecf0b046-f84b-11ea-a7b1-0242c0a84003) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically. |
+| [6-8.WHST.6](https://opensalt.net/ims/case/v1p0/CFItems/ec9e7790-f84b-11ea-8309-0242c0a84003) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
+| [5.W.6](https://opensalt.net/ims/case/v1p0/CFItems/ec6c0134-f84b-11ea-b615-0242c0a84003) | Grades 3-5 | English Language Arts | With guidance and support, use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others. |
+| [9-10.W.6](https://opensalt.net/ims/case/v1p0/CFItems/ecf0b046-f84b-11ea-a7b1-0242c0a84003) | Grades 9-12 | English Language Arts | Use technology, including the Internet, to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -87,9 +87,9 @@ Matched **61** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [6.W.8](https://satchelcommons.com/ims/case/v1p0/CFItems/ec85553a-f84b-11ea-a8ec-0242c0a84003) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources; assess the credibility of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and providing basic bibliographic information for sources. |
-| [3.L.4d](https://satchelcommons.com/ims/case/v1p0/CFItems/ec40d93c-f84b-11ea-a507-0242c0a84003) | Grades 3-5 | English Language Arts | Use glossaries, beginning dictionaries, and other reference materials, both print and digital, to determine or clarify the precise meaning of key words and phrases. |
-| [6-8.WHST.6](https://satchelcommons.com/ims/case/v1p0/CFItems/ec9e7790-f84b-11ea-8309-0242c0a84003) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
+| [6.W.8](https://opensalt.net/ims/case/v1p0/CFItems/ec85553a-f84b-11ea-a8ec-0242c0a84003) | Grades 6-8 | English Language Arts | Gather relevant information from multiple print and digital sources; assess the credibility of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and providing basic bibliographic information for sources. |
+| [3.L.4d](https://opensalt.net/ims/case/v1p0/CFItems/ec40d93c-f84b-11ea-a507-0242c0a84003) | Grades 3-5 | English Language Arts | Use glossaries, beginning dictionaries, and other reference materials, both print and digital, to determine or clarify the precise meaning of key words and phrases. |
+| [6-8.WHST.6](https://opensalt.net/ims/case/v1p0/CFItems/ec9e7790-f84b-11ea-8309-0242c0a84003) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -99,9 +99,9 @@ Matched **40** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [5.SL.2](https://satchelcommons.com/ims/case/v1p0/CFItems/ec6ff1e0-f84b-11ea-931e-0242c0a84003) | Grades 3-5 | English Language Arts | Summarize a written text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
-| [3.SL.2](https://satchelcommons.com/ims/case/v1p0/CFItems/ec43aeb4-f84b-11ea-b896-0242c0a84003) | Grades 3-5 | English Language Arts | Determine the main ideas and supporting details of a text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
-| [6.RI.7](https://satchelcommons.com/ims/case/v1p0/CFItems/ec7e2576-f84b-11ea-97a3-0242c0a84003) | Grades 6-8 | English Language Arts | Integrate information presented in different media or formats as well as in words to develop a coherent understanding of a topic or issue. |
+| [5.SL.2](https://opensalt.net/ims/case/v1p0/CFItems/ec6ff1e0-f84b-11ea-931e-0242c0a84003) | Grades 3-5 | English Language Arts | Summarize a written text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
+| [3.SL.2](https://opensalt.net/ims/case/v1p0/CFItems/ec43aeb4-f84b-11ea-b896-0242c0a84003) | Grades 3-5 | English Language Arts | Determine the main ideas and supporting details of a text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally. |
+| [6.RI.7](https://opensalt.net/ims/case/v1p0/CFItems/ec7e2576-f84b-11ea-97a3-0242c0a84003) | Grades 6-8 | English Language Arts | Integrate information presented in different media or formats as well as in words to develop a coherent understanding of a topic or issue. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -111,9 +111,9 @@ Matched **13** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [6/7.E.12.ST](https://satchelcommons.com/ims/case/v1p0/CFItems/174bd692-c891-492b-a90e-15cdc1b0fb86) | Grades 6-8 | Social Studies | Explain how growing interdependence and technological advances improve living standards within and across societies. |
-| [HS.E.IC.9](https://satchelcommons.com/ims/case/v1p0/CFItems/6c7726f6-1124-4673-8756-e5811fcf9c7d) | Grades 9-12 | Social Studies | Analyze the effect of global events such as wars and technological developments on industry and consumers. |
-| [8.G.GR.1](https://satchelcommons.com/ims/case/v1p0/CFItems/b40618f8-fb25-493d-891b-66415ff3eccc) | Grades 6-8 | Social Studies | Construct and use maps and other representations, technologies, and spatial thinking to understand changes in the demographic composition of North America. |
+| [6/7.E.12.ST](https://www.oregon.gov/ode/educator-resources/standards/socialsciences/Documents/Final2024SocialScienceStandardsACCESSIBLE.pdf) | Grades 6-8 | Social Studies | Explain how growing interdependence and technological advances improve living standards within and across societies. |
+| [HS.E.IC.9](https://www.oregon.gov/ode/educator-resources/standards/socialsciences/Documents/Final2024SocialScienceStandardsACCESSIBLE.pdf) | Grades 9-12 | Social Studies | Analyze the effect of global events such as wars and technological developments on industry and consumers. |
+| [8.G.GR.1](https://www.oregon.gov/ode/educator-resources/standards/socialsciences/Documents/Final2024SocialScienceStandardsACCESSIBLE.pdf) | Grades 6-8 | Social Studies | Construct and use maps and other representations, technologies, and spatial thinking to understand changes in the demographic composition of North America. |
 
 ### Explicit artificial intelligence references
 

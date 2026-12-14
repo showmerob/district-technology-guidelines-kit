@@ -34,10 +34,10 @@ Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10), [CC BY 4.0]
 
 | Subject | Framework | Adoption Status | Crosswalk Role | License |
 | :--- | :--- | :--- | :--- | :--- |
-| English Language Arts | [Washington State K-12 English Language Arts Learning Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c6490c75-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Social Studies | [Washington State K-12 Social Studies Learning Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/d2b0c565-1b70-4e28-b43d-119723eb5e2d) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Mathematics | [Washington State K-12 Mathematics Learning Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/c6491155-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Science | [Washington State K-12 Science Learning Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/4d1ac0d2-bd30-4d4e-9d04-76d3bbc34740) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| English Language Arts | [Washington State K-12 English Language Arts Learning Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/c6490c75-d7cb-11e8-824f-0242ac160002) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Washington State K-12 Social Studies Learning Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/d2b0c565-1b70-4e28-b43d-119723eb5e2d) | Adopted | Used in crosswalk below | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Washington State K-12 Mathematics Learning Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/c6491155-d7cb-11e8-824f-0242ac160002) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Washington State K-12 Science Learning Standards](https://opensalt.net/ims/case/v1p0/CFDocuments/4d1ac0d2-bd30-4d4e-9d04-76d3bbc34740) | Adopted | Reference framework | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Crosswalk: This Kit to Washington Standards
 
@@ -74,9 +74,9 @@ Matched **21** related statement(s) across K-12. Mapped kit pages: [Staff Guidel
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [W.7.6](https://satchelcommons.com/ims/case/v1p0/CFItems/662212aa-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and link to and cite sources as well as to interact and collaborate with others, including linking to and citing sources. |
-| [W.3.6](https://satchelcommons.com/ims/case/v1p0/CFItems/6621fd64-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | With guidance and support from adults, use technology to produce and publish writing (using keyboarding skills) as well as to interact and collaborate with others. |
-| [WHST.6-8.6](https://satchelcommons.com/ims/case/v1p0/CFItems/66222b27-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
+| [W.7.6](https://opensalt.net/ims/case/v1p0/CFItems/662212aa-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and link to and cite sources as well as to interact and collaborate with others, including linking to and citing sources. |
+| [W.3.6](https://opensalt.net/ims/case/v1p0/CFItems/6621fd64-d7cc-11e8-824f-0242ac160002) | Grades 3-5 | English Language Arts | With guidance and support from adults, use technology to produce and publish writing (using keyboarding skills) as well as to interact and collaborate with others. |
+| [WHST.6-8.6](https://opensalt.net/ims/case/v1p0/CFItems/66222b27-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently. |
 
 ### Research and evaluation of digital and online sources (ELA)
 
@@ -86,9 +86,9 @@ Matched **61** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [CCRA.SL.5](https://satchelcommons.com/ims/case/v1p0/CFItems/662312a8-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Make strategic use of digital media and visual displays of data to express information and enhance understanding of presentations. |
-| [W.11-12.8](https://satchelcommons.com/ims/case/v1p0/CFItems/662070ed-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the strengths and limitations of each source in terms of the task, purpose, and audience; integrate information into the text selectively to maintain the flow of ideas, avoi |
-| [W.9-10.8](https://satchelcommons.com/ims/case/v1p0/CFItems/6620a6f8-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the usefulness of each source in answering the research question; integrate information into the text selectively to maintain the flow of ideas, avoiding plagiarism and foll |
+| [CCRA.SL.5](https://opensalt.net/ims/case/v1p0/CFItems/662312a8-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Make strategic use of digital media and visual displays of data to express information and enhance understanding of presentations. |
+| [W.11-12.8](https://opensalt.net/ims/case/v1p0/CFItems/662070ed-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the strengths and limitations of each source in terms of the task, purpose, and audience; integrate information into the text selectively to maintain the flow of ideas, avoi |
+| [W.9-10.8](https://opensalt.net/ims/case/v1p0/CFItems/6620a6f8-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Gather relevant information from multiple authoritative print and digital sources, using advanced searches effectively; assess the usefulness of each source in answering the research question; integrate information into the text selectively to maintain the flow of ideas, avoiding plagiarism and foll |
 
 ### Media literacy: analyzing and creating media (ELA and Social Studies)
 
@@ -98,9 +98,9 @@ Matched **35** related statement(s) across K-12. Mapped kit pages: [Daily Use & 
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [CCRA.SL.5](https://satchelcommons.com/ims/case/v1p0/CFItems/662312a8-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Make strategic use of digital media and visual displays of data to express information and enhance understanding of presentations. |
-| [RH.11-12.7](https://satchelcommons.com/ims/case/v1p0/CFItems/661ca66d-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, as well as in words) in order to address a question or solve a problem. |
-| [SL.8.2](https://satchelcommons.com/ims/case/v1p0/CFItems/66205b12-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Analyze the purpose of information presented in diverse media and formats (e.g., visually, quantitatively, orally) and evaluate the motives (e.g., social, commercial, political) behind its presentation. |
+| [CCRA.SL.5](https://opensalt.net/ims/case/v1p0/CFItems/662312a8-d7cc-11e8-824f-0242ac160002) | Grades 1-2, Grades 3-5, Grades 6-8, Grades 9-12, Kindergarten | English Language Arts | Make strategic use of digital media and visual displays of data to express information and enhance understanding of presentations. |
+| [RH.11-12.7](https://opensalt.net/ims/case/v1p0/CFItems/661ca66d-d7cc-11e8-824f-0242ac160002) | Grades 9-12 | English Language Arts | Integrate and evaluate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, as well as in words) in order to address a question or solve a problem. |
+| [SL.8.2](https://opensalt.net/ims/case/v1p0/CFItems/66205b12-d7cc-11e8-824f-0242ac160002) | Grades 6-8 | English Language Arts | Analyze the purpose of information presented in diverse media and formats (e.g., visually, quantitatively, orally) and evaluate the motives (e.g., social, commercial, political) behind its presentation. |
 
 ### Technology and its impact on society (Social Studies)
 
@@ -110,9 +110,9 @@ Matched **23** related statement(s) across K-12. Mapped kit pages: [K-12 Scope a
 
 | Statement Code | Level(s) | Subject | Standard Text (CC BY 4.0) |
 | :--- | :--- | :--- | :--- |
-| [H2.9-10.3](https://satchelcommons.com/ims/case/v1p0/CFItems/39d61446-e1ce-4f19-89c9-68da8f49d804) | Grades 9-12 | Social Studies | Define and evaluate how technology and ideas have shaped world history (1450-present). |
-| [speeches,](https://satchelcommons.com/ims/case/v1p0/CFItems/c60a8e29-13df-40c9-9a23-670d4a351261) | Grades 3-5 | Social Studies | and reports) and digital technologies (e.g., Internet, social media, and digital documentary). |
-| [H2.6-8.7](https://satchelcommons.com/ims/case/v1p0/CFItems/20d2a37b-b561-40f3-9615-3323b1726688) | Grades 6-8 | Social Studies | Explain and analyze how technology and ideas have impacted United States history (1763-1877). |
+| [H2.9-10.3](https://opensalt.net/ims/case/v1p0/CFItems/39d61446-e1ce-4f19-89c9-68da8f49d804) | Grades 9-12 | Social Studies | Define and evaluate how technology and ideas have shaped world history (1450-present). |
+| [speeches,](https://opensalt.net/ims/case/v1p0/CFItems/c60a8e29-13df-40c9-9a23-670d4a351261) | Grades 3-5 | Social Studies | and reports) and digital technologies (e.g., Internet, social media, and digital documentary). |
+| [H2.6-8.7](https://opensalt.net/ims/case/v1p0/CFItems/20d2a37b-b561-40f3-9615-3323b1726688) | Grades 6-8 | Social Studies | Explain and analyze how technology and ideas have impacted United States history (1763-1877). |
 
 ### Explicit artificial intelligence references
 
