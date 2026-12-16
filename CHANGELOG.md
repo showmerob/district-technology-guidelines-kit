@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-16
+
+### Added
+- **Using This Kit with AI Assistants (`docs/using-with-ai-tools.md`):** Step-by-step, vendor-neutral guide for using district-approved AI assistants (Google Gemini and NotebookLM, ChatGPT, Claude, and Microsoft 365 Copilot) to draft, adapt, summarize, and check kit documents. Includes a workflow diagram, data privacy and account guardrails, a prominent human-review requirement, a file-loading table of real kit files, general setup steps per assistant family, seven ready-to-paste starter prompts grounded in this kit, and practical drafting tips.
+- Added links to the new AI assistants guide from `README.md`, `docs/index.md`, root `index.html`, and the "Start here" navigation group and pager in `tools/build-site.mjs`.
+- Updated `tools/check-site.mjs` to allow references to Gemini, ChatGPT, and Claude in documentation while keeping all other checks intact.
+
 ### Fixed
 - State alignment pages: replaced about 500 dead standards links (CASE records on the bare satchelcommons.com host now return 404). Each record now points to a verified working CASE record (the state's own Satchel Commons or CommonGood host where it still exists, otherwise the public OpenSALT CASE resolver). Where a record no longer exists anywhere, the link goes to the state education agency's official standards page.
 - tools/refresh-learning-commons.mjs now applies data/case-link-map.json so a data refresh does not bring the dead links back.

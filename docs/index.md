@@ -30,7 +30,7 @@ All grade-band expectations across this kit come from a single configuration fil
 
 <!-- levels:cards -->
 
-> **Note:** District teams can rename or re-band these five levels in `data/levels.json` and `data/crosswalk.json`, then run `node tools/build-site.mjs` to update every table, card, family one-pager, and student section at once. See [Customizing This Kit](../CUSTOMIZE.md).
+> **Note:** District teams can rename or re-band these five levels in `data/levels.json` and `data/crosswalk.json`, then run `node tools/build-site.mjs` to update every table, card, family one-pager, and student section at once. See [Customizing This Kit](../CUSTOMIZE.md), or see [Using This Kit with AI Assistants](using-with-ai-tools.md) for privacy-safe drafting and gap-checking prompts.
 
 ## How the Kit Connects Policy, Instruction, and Families
 
@@ -69,6 +69,7 @@ flowchart TD
 - **For students:** Read [Student Guidelines](student-guidelines.md), post the color-coded quick-reference card for each grade band, and use the [Student AI Cards](student-ai-cards.md).
 - **For families and caregivers:** Share the [Family FAQ](family-faq.md) and the tailored one-page Family Guide for your child's grade band.
 - **For district leaders and boards:** Review [State Alignment (50 States and DC)](states/index.md), [Kansas Requirements](kansas-requirements.md) (or replace with your state's rules), [Standards Crosswalk](standards-crosswalk.md), [Implementation Roadmap](implementation-roadmap.md), [Board Policy Template](board-policy-template.md), and [Board Memo Template](board-memo-template.md).
+- **For teams adapting and drafting locally:** Follow [Customizing This Kit](../CUSTOMIZE.md) to configure levels and placeholders, and see [Using This Kit with AI Assistants](using-with-ai-tools.md) for privacy rules, file-loading steps, and starter prompts.
 
 ## Contact and Support
 

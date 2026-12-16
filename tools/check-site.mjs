@@ -93,10 +93,7 @@ const forbidden = [
   { name: "em dash (U+2014)", regex: /\u2014/ },
   { name: "en dash (U+2013)", regex: /\u2013/ },
   { name: "district name (Wichita)", regex: /\bwichita\b/i },
-  { name: "tooling name (Antigravity)", regex: /\bantigravity\b/i },
-  { name: "tooling name (Gemini)", regex: /\bgemini\b/i },
-  { name: "tooling name (ChatGPT)", regex: /\bchatgpt\b/i },
-  { name: "tooling name (Claude)", regex: /\bclaude\b/i }
+  { name: "tooling name (Antigravity)", regex: /\bantigravity\b/i }
 ];
 
 const textExts = new Set([".md", ".html", ".json", ".svg", ".css", ".js", ".mjs", ".txt"]);

@@ -1229,7 +1229,8 @@ function buildNavGroups(levels) {
         { label: "Home", href: "index.html" },
         { label: "About this kit", href: "README.html" },
         { label: "Guidelines hub", href: "docs/index.html" },
-        { label: "Customize levels & placeholders", href: "CUSTOMIZE.html" }
+        { label: "Customize levels & placeholders", href: "CUSTOMIZE.html" },
+        { label: "Use with AI assistants", href: "docs/using-with-ai-tools.html" }
       ]
     },
     {
@@ -1324,6 +1325,7 @@ function buildPagerOrder(levels) {
     { href: "docs/board-memo-template.html", label: "Board memo template" },
     { href: "docs/sources.html", label: "Sources and attribution" },
     { href: "CUSTOMIZE.html", label: "Customize this kit" },
+    { href: "docs/using-with-ai-tools.html", label: "Use with AI assistants" },
     { href: "CONTRIBUTING.html", label: "Contributing" },
     { href: "CHANGELOG.html", label: "Changelog" },
     { href: "LICENSE-CONTENT.html", label: "Content license" }

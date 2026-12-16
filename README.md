@@ -49,6 +49,10 @@ flowchart LR
 
 </details>
 
+### Using This Kit with AI Assistants
+
+District teams can also pair these files with a district-approved AI assistant (such as Google Gemini and NotebookLM, ChatGPT, Claude, or Microsoft 365 Copilot) to draft local adaptations, tailor grade-band family one-pagers, check existing drafts against the nine domains and state pages, or build a local timeline. See [docs/using-with-ai-tools.md](docs/using-with-ai-tools.md) for data privacy rules, file-loading instructions, setup steps, and ready-to-paste starter prompts.
+
 ## What Is Inside
 
 ### Single-Source Grade-Band Levels
@@ -80,6 +84,7 @@ If your district uses different grade bands (such as K to 4, 5 to 6, 7 to 8, 9 t
 | [docs/board-policy-template.md](docs/board-policy-template.md) | Model school board policy template ready for local adaptation and legal review. |
 | [docs/board-memo-template.md](docs/board-memo-template.md) | Ready-to-edit superintendent or staff memo presenting the policy and plan to the board. |
 | [docs/implementation-roadmap.md](docs/implementation-roadmap.md) | Phase-by-phase rollout guide from community engagement through annual review. |
+| [docs/using-with-ai-tools.md](docs/using-with-ai-tools.md) | Step-by-step guide, privacy guardrails, file-loading table, and starter prompts for drafting and checking local adaptations with AI assistants. |
 | [docs/sources.md](docs/sources.md) | Complete directory of every verified source, publisher, date, usage note, and license note. |
 
 ### Print-Ready Cards and One-Pagers
