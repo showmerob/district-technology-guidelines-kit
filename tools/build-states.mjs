@@ -361,6 +361,24 @@ function generateStatePageMd(state, statesData, crosswalkData, levels) {
   }
   csBullets.push(`- **Official source:** [View ${state.name} CS standards page](${cs.source_url})`);
 
+  // AI guidance details list (optional fields render only when present)
+  const aiBullets = [
+    `- **Status:** ${sanitizeMdInline(ai.status)}`,
+    `- **Title:** [${sanitizeMdInline(ai.title)}](${ai.source_url})`,
+    `- **Issuing agency:** ${sanitizeMdInline(ai.issuing_agency)}`,
+    `- **Publication date:** ${formatPubDate(ai.publication_date)}`,
+    `- **Last verified (K-12 AI Policy Tracker):** ${ai.last_verified}`
+  ];
+  if (ai.rule_id) {
+    aiBullets.push(`- **Final rule ID:** ${sanitizeMdInline(ai.rule_id)}`);
+  }
+  if (ai.minimum_requirements !== undefined && ai.minimum_requirements !== null) {
+    aiBullets.push(`- **Minimum policy requirements:** ${sanitizeMdInline(ai.minimum_requirements)}`);
+  }
+  if (ai.summary) {
+    aiBullets.push(`- **Summary:** ${sanitizeMdInline(ai.summary)}`);
+  }
+
   // Learning Commons frameworks table
   const sortedFrameworks = [...(lc.frameworks || [])].sort((a, b) => {
     const order = { "English Language Arts": 1, "Social Studies": 2, Mathematics: 3, Science: 4 };
@@ -485,11 +503,7 @@ ${csBullets.join("\n")}
 
 ### K-12 AI Guidance
 
-- **Status:** ${sanitizeMdInline(ai.status)}
-- **Title:** [${sanitizeMdInline(ai.title)}](${ai.source_url})
-- **Issuing agency:** ${sanitizeMdInline(ai.issuing_agency)}
-- **Publication date:** ${formatPubDate(ai.publication_date)}
-- **Last verified (K-12 AI Policy Tracker):** ${ai.last_verified}
+${aiBullets.join("\n")}
 
 ### Learning Commons Frameworks
 

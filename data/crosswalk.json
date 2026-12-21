@@ -69,6 +69,10 @@
     "ks-blueribbon": {
       "label": "KS Blue Ribbon Task Force (2024)",
       "url": "https://sunflowerstatejournal.com/wp-content/uploads/2025/11/Blue-Ribbon-Task-Force-on-Student-Screen-Time-Report.pdf"
+    },
+    "ftc-google-search": {
+      "label": "EdTech Current: Google FTC Settlement (Dec 2026)",
+      "url": "https://edtechcurrent.com/articles/google-ftc-settlement-schools-search-without-ai"
     }
   },
   "domains": [
@@ -294,7 +298,7 @@
       "takeHome": "Kit default (set locally): No take-home devices. Families receive offline read-aloud, play, and conversation ideas.",
       "supervision": "The teacher controls pacing, screen activation, and transitions at all times.",
       "personalDevices": "Constant rule across all grades: turned off and securely stored away bell to bell (Kansas 2026 HB 2299 Sec. 2; narrow IEP/504/physician exceptions only).",
-      "accountsAndFiltering": "Kit default (set locally): Shared or teacher-managed class logins (or QR/picture logins if ever needed), district-managed apps only, strictest CIPA-compliant content filter, no student email or chat. COPPA protections apply (under 13).",
+      "accountsAndFiltering": "Kit default (set locally): Shared or teacher-managed class logins (or QR/picture logins if ever needed), district-managed apps only, strictest CIPA-compliant content filter, no student email or chat. COPPA protections apply (under 13). Following the December 16, 2026 FTC settlement with Google, districts will be able to turn on Google Search without AI Overviews, AI Mode, or Lens for K-12 accounts once Google rolls out the admin controls; until available, confirm the current setting with your Google admin and document it in your approved-tools list.",
       "digitalCitizenship": "Four pillars (Be Safe, Be Responsible, Be Kind, Be Balanced): device care, asking before clicking, kindness, and knowing when to take a break (Common Sense K lessons; ISTE 1.2).",
       "aiUse": "Kit default (set locally): No student AI tool use. Talk simply about how computers follow human instructions. Educators follow district AI privacy rules (never enter student PII into unapproved tools).",
       "supervisionWellness": "Analog play, movement, and interpersonal learning come first (CoSN). Teacher models smooth screen transitions and regular breaks (Kansas Blue Ribbon guidance).",
@@ -304,7 +308,7 @@
         "deviceModel": ["cosn-purposeful", "ks-board"],
         "takeHome": ["ks-board"],
         "personalDevices": ["ks-hb2299", "cosn-phones"],
-        "accountsAndFiltering": ["cosn-purposeful", "ks-board", "ks-blueribbon", "ks-hb2299"],
+        "accountsAndFiltering": ["cosn-purposeful", "ks-board", "ks-blueribbon", "ks-hb2299", "ftc-google-search"],
         "digitalCitizenship": ["cse-curriculum", "iste-students"],
         "aiUse": ["ks-board", "apa-ai"],
         "supervisionWellness": ["cosn-purposeful", "ks-blueribbon"]
@@ -389,7 +393,7 @@
       "takeHome": "Kit default (set locally): Shared tablets stay at school. Any unusual take-home exception includes clear family instructions and tech support contacts.",
       "supervision": "The teacher circulates actively during rotations. Technology is never set-and-forget.",
       "personalDevices": "Constant rule across all grades: turned off and securely stored away bell to bell (Kansas 2026 HB 2299 Sec. 2; narrow IEP/504/physician exceptions only).",
-      "accountsAndFiltering": "Kit default (set locally): Shared or teacher-managed class logins (QR or picture badges), district-managed apps only, strictest CIPA-compliant content filter, no student email or chat. COPPA protections apply (under 13).",
+      "accountsAndFiltering": "Kit default (set locally): Shared or teacher-managed class logins (QR or picture badges), district-managed apps only, strictest CIPA-compliant content filter, no student email or chat. COPPA protections apply (under 13). Following the December 16, 2026 FTC settlement with Google, districts will be able to turn on Google Search without AI Overviews, AI Mode, or Lens for K-12 accounts once Google rolls out the admin controls; until available, confirm the current setting with your Google admin and document it in your approved-tools list.",
       "digitalCitizenship": "Four pillars (Be Safe, Be Responsible, Be Kind, Be Balanced): device care, asking before clicking, kindness, and knowing when to take a break (Common Sense K to 2 lessons; ISTE 1.2).",
       "aiUse": "Kit default (set locally): No student AI tool use. Discuss how computers follow instructions and why human thinking comes first.",
       "supervisionWellness": "Direct teacher circulation, regular eye and movement breaks, protective filter defaults, and priority for physical manipulatives, writing on paper, and peer talk.",
@@ -399,7 +403,7 @@
         "deviceModel": ["cosn-purposeful", "ks-board"],
         "takeHome": ["ks-board"],
         "personalDevices": ["ks-hb2299", "cosn-phones"],
-        "accountsAndFiltering": ["cosn-purposeful", "ks-board", "ks-blueribbon", "ks-hb2299"],
+        "accountsAndFiltering": ["cosn-purposeful", "ks-board", "ks-blueribbon", "ks-hb2299", "ftc-google-search"],
         "digitalCitizenship": ["cse-curriculum", "iste-students"],
         "aiUse": ["ks-board", "apa-ai"],
         "supervisionWellness": ["ks-blueribbon", "cosn-purposeful"]
@@ -484,7 +488,7 @@
       "takeHome": "Kit default (set locally): Devices stay at school by default, or go home only for a specific instructional purpose with family notice, clear care expectations, and a family opt-out option (Kansas Blue Ribbon guidance).",
       "supervision": "The teacher frames the task before screens open, models the digital skill, monitors actively, and debriefs the learning (not only the finished product).",
       "personalDevices": "Constant rule across all grades: turned off and securely stored away bell to bell (Kansas 2026 HB 2299 Sec. 2; narrow IEP/504/physician exceptions only).",
-      "accountsAndFiltering": "Kit default (set locally): Individual district accounts with explicit password-safety instruction, limited district-internal email or chat only (no external messaging), strict CIPA-compliant filter, no student social media. COPPA applies under age 13; HB 2299 Sec. 3 bars staff from private social media DMs or requiring social media.",
+      "accountsAndFiltering": "Kit default (set locally): Individual district accounts with explicit password-safety instruction, limited district-internal email or chat only (no external messaging), strict CIPA-compliant filter, no student social media. COPPA applies under age 13; HB 2299 Sec. 3 bars staff from private social media DMs or requiring social media. Following the December 16, 2026 FTC settlement with Google, districts will be able to turn on Google Search without AI Overviews, AI Mode, or Lens for K-12 accounts once Google rolls out the admin controls; until available, confirm the current setting with your Google admin and document it in your approved-tools list.",
       "digitalCitizenship": "Four pillars (Be Safe, Be Responsible, Be Kind, Be Balanced): passwords, evaluating sources, respecting other people's work, digital footprints, what AI is, and media balance (Common Sense 3 to 5 lessons; ISTE 1.2 and 1.3).",
       "aiUse": "Kit default (set locally): Teacher-led AI literacy only; no independent student AI accounts or unsupervised chatbot use. Students try the task themselves first, then compare as a class under teacher guidance.",
       "supervisionWellness": "Active teacher monitoring, age-appropriate acceptable use language, protective filter defaults, regular screen breaks, and clear reporting channels.",
@@ -494,7 +498,7 @@
         "deviceModel": ["cosn-purposeful", "ks-board"],
         "takeHome": ["ks-board", "ks-blueribbon"],
         "personalDevices": ["ks-hb2299", "cosn-phones"],
-        "accountsAndFiltering": ["cosn-purposeful", "ks-board", "ks-blueribbon", "ks-hb2299"],
+        "accountsAndFiltering": ["cosn-purposeful", "ks-board", "ks-blueribbon", "ks-hb2299", "ftc-google-search"],
         "digitalCitizenship": ["cse-curriculum", "iste-students"],
         "aiUse": ["ks-board", "apa-ai", "cse-curriculum"],
         "supervisionWellness": ["ks-blueribbon", "cosn-purposeful"]
