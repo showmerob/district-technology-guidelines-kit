@@ -110,6 +110,8 @@ Every staff member shares responsibility for protecting student records and dist
 3. **Account hygiene:** Use district-managed accounts, strong unique passwords, and multi-factor authentication (MFA). Never share logins or leave unlocked screens unattended.
 4. **Filter integrity and family requests:** Never bypass or teach students to bypass content filters. Report instructional tech gaps or over-blocking through `{{TECH_SUPPORT_URL}}`, and direct family site-block requests to `{{REPORTING_CHANNEL}}`.
 
+> **Note (IT Admin Controls for K-5 / Under-13 Google Search):** Following the December 16, 2026 FTC settlement with Google, districts will be able to turn on Google Search without AI Overviews, AI Mode, or Lens for K-12 accounts once Google rolls out the admin controls ([EdTech Current](https://edtechcurrent.com/articles/google-ftc-settlement-schools-search-without-ai)). Until the control is available in your Google Admin console, confirm the current setting with your Google admin and document it in your approved-tools list (`{{APPROVED_TOOLS_URL}}`).
+
 ## Domain 9: Expectations, Reporting, and Violations
 
 - **Communicate proactively:** Review grade-appropriate expectations and AI rules at the start of each term and before major projects.

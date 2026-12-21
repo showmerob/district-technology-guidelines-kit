@@ -15,7 +15,7 @@ This guide explains the three datasets inside `data/states.json`, how `data/stat
 - **Open CDN JSONL download (no API key required):** Learning Commons publishes open JSONL exports of the Knowledge Graph at:
   - `https://cdn.learningcommons.org/knowledge-graph/<version>/exports/nodes.jsonl`
   - `https://cdn.learningcommons.org/knowledge-graph/<version>/exports/relationships.jsonl`
-  - Current version used in this kit: `v1.17.0` (`https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl`, data updated `2026-11-10`).
+  - Current version used in this kit: `v1.18.0` (`https://cdn.learningcommons.org/knowledge-graph/v1.18.0/exports/nodes.jsonl`, data updated `2026-12-17`).
 - **REST API note:** The Learning Commons REST API requires registering for a free API key. The open CDN JSONL export URLs above require no API key and can be streamed directly line by line.
 - **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) (see [Learning Commons License Page](https://docs.learningcommons.org/knowledge-graph/resources/license)). Always preserve each framework's `attributionStatement` on generated pages.
 - **Coverage boundary:** Learning Commons covers **English Language Arts, Mathematics, Science, and Social Studies** for 50 states and DC ([dataset documentation](https://docs.learningcommons.org/knowledge-graph/datasets/standards/us-academic-standards)). **It does not include computer science, technology, digital literacy, or AI standards frameworks.** Only ELA and Social Studies statements are scanned for the crosswalk categories.
@@ -25,12 +25,13 @@ This guide explains the three datasets inside `data/states.json`, how `data/stat
 Run `tools/refresh-learning-commons.mjs` from the repository root whenever Learning Commons releases a new Knowledge Graph version:
 
 ```bash
-node tools/refresh-learning-commons.mjs --version v1.17.0
+node tools/refresh-learning-commons.mjs --version v1.18.0 --data-date 2026-12-17
 ```
 
 Options:
 
-- `--version <vX.Y.Z>`: Knowledge Graph export version on `cdn.learningcommons.org` (defaults to `v1.17.0`).
+- `--version <vX.Y.Z>`: Knowledge Graph export version on `cdn.learningcommons.org` (defaults to `v1.18.0`).
+- `--data-date <YYYY-MM-DD>`: Optional release/data-update date recorded in `data/states.json` next to the version (for example `2026-12-17`).
 - `--local-dir <path>`: Read previously downloaded `nodes.jsonl` and `relationships.jsonl` from a local folder instead of downloading from the CDN.
 - `--dry-run`: Print summary counts without overwriting `data/states.json`.
 
@@ -38,7 +39,7 @@ The script streams `nodes.jsonl` and `relationships.jsonl` line by line, refresh
 
 ## 2. Refreshing K-12 AI Guidance (`ai_guidance`)
 
-- **Source:** [K-12 AI Policy Tracker](https://k12aipolicy.org/) (`https://k12aipolicy.org/data/states.csv`), currently as of `2026-12-01`.
+- **Source:** [K-12 AI Policy Tracker](https://k12aipolicy.org/) (`https://k12aipolicy.org/data/states.csv`), currently as of `2026-12-17`.
 - **Terms:** Free to use with attribution (`AI guidance data: K-12 AI Policy Tracker (k12aipolicy.org)`); always verify linked policies against official state education agency publications.
 - **Fields preserved per state:** `code`, `status`, `title`, `issuing_agency`, `source_url`, `publication_date`, `last_verified`, `needs_review`.
 

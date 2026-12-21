@@ -17,7 +17,7 @@
  * Preserves `cs_standards` and `ai_guidance` in data/states.json untouched.
  *
  * Usage:
- *   node tools/refresh-learning-commons.mjs [--version v1.17.0] [--local-dir ./exports] [--dry-run]
+ *   node tools/refresh-learning-commons.mjs [--version v1.18.0] [--data-date YYYY-MM-DD] [--local-dir ./exports] [--dry-run]
  */
 
 import fs from "node:fs";
@@ -43,7 +43,7 @@ function resolveCaseUrl(url) {
   return (m && CASE_LINK_MAP[m[1] + "/" + m[2].toLowerCase()]) || url;
 }
 
-const DEFAULT_VERSION = "v1.17.0";
+const DEFAULT_VERSION = "v1.18.0";
 const BASE_CDN_URL = "https://cdn.learningcommons.org/knowledge-graph";
 const CORE_SUBJECTS = new Set([
   "English Language Arts",
@@ -95,13 +95,30 @@ const CATEGORY_RULES = {
  * "01".."12", "9-10", "11-12", "HS") to the kit's five grade-band level keys:
  * K, 1-2, 3-5, 6-8, 9-12.
  */
+function sanitizeDashes(str) {
+  return String(str ?? "")
+    .replace(/\s+[\u2013\u2014]\s+/g, ": ")
+    .replace(/[\u2013\u2014]/g, "-");
+}
+
 function normalizeGradeLevels(rawLevels) {
   const bands = new Set();
-  const list = Array.isArray(rawLevels)
-    ? rawLevels
-    : typeof rawLevels === "string"
-      ? rawLevels.split(/[,;\s]+/)
-      : [];
+  let list = [];
+  if (Array.isArray(rawLevels)) {
+    list = rawLevels;
+  } else if (typeof rawLevels === "string") {
+    const trimmed = rawLevels.trim();
+    if (trimmed.startsWith("[")) {
+      try {
+        const parsed = JSON.parse(trimmed);
+        list = Array.isArray(parsed) ? parsed : [trimmed];
+      } catch {
+        list = trimmed.replace(/[\[\]"']/g, "").split(/[,;\s]+/);
+      }
+    } else {
+      list = trimmed.split(/[,;\s]+/);
+    }
+  }
 
   for (const token of list) {
     const t = String(token || "").trim().toUpperCase();
@@ -132,18 +149,20 @@ function normalizeGradeLevels(rawLevels) {
 }
 
 function parseArgs(argv) {
-  const opts = { version: DEFAULT_VERSION, localDir: null, dryRun: false };
+  const opts = { version: DEFAULT_VERSION, dataDate: null, localDir: null, dryRun: false };
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i];
     if (arg === "--version" && argv[i + 1]) {
       opts.version = argv[++i];
+    } else if (arg === "--data-date" && argv[i + 1]) {
+      opts.dataDate = argv[++i];
     } else if (arg === "--local-dir" && argv[i + 1]) {
       opts.localDir = path.resolve(argv[++i]);
     } else if (arg === "--dry-run") {
       opts.dryRun = true;
     } else if (arg === "--help" || arg === "-h") {
       console.log(
-        "Usage: node tools/refresh-learning-commons.mjs [--version v1.17.0] [--local-dir ./exports] [--dry-run]"
+        "Usage: node tools/refresh-learning-commons.mjs [--version v1.18.0] [--data-date YYYY-MM-DD] [--local-dir ./exports] [--dry-run]"
       );
       process.exit(0);
     }
@@ -172,9 +191,13 @@ async function openJsonlLineReader(filename, opts) {
 }
 
 function isCurrentAdoptedFramework(props) {
+  if (!CORE_SUBJECTS.has(props.academicSubject)) return false;
+  if (props.isCurrent !== undefined && props.isCurrent !== null && props.isCurrent !== "") {
+    return String(props.isCurrent).toLowerCase() === "true";
+  }
   const status = String(props.adoptionStatus || "").toLowerCase();
   if (status && status !== "adopted" && status !== "current") return false;
-  return CORE_SUBJECTS.has(props.academicSubject);
+  return true;
 }
 
 function extractJurisdictionCode(props, stateNameToCode) {
@@ -194,6 +217,8 @@ async function main() {
     stateNameToCode.set(s.name.toLowerCase(), s.code);
     stateNameToCode.set(s.code.toLowerCase(), s.code);
   }
+  stateNameToCode.set("washington, d.c.", "DC");
+  stateNameToCode.set("washington, dc", "DC");
 
   // Pass 1: Stream nodes.jsonl to collect current frameworks and candidate items.
   const frameworksById = new Map();
@@ -213,15 +238,15 @@ async function main() {
       const code = extractJurisdictionCode(props, stateNameToCode);
       if (!code || !isCurrentAdoptedFramework(props)) continue;
       const fw = {
-        name: props.name || "",
+        name: sanitizeDashes(props.name || ""),
         academicSubject: props.academicSubject,
         caseIdentifierURI: resolveCaseUrl(props.caseIdentifierURI || ""),
         caseIdentifierUUID: props.caseIdentifierUUID || "",
         identifier: id,
         adoptionStatus: props.adoptionStatus || "Adopted",
         license: props.license || "https://creativecommons.org/licenses/by/4.0/",
-        attributionStatement: props.attributionStatement || "",
-        author: props.author || "",
+        attributionStatement: sanitizeDashes(props.attributionStatement || ""),
+        author: sanitizeDashes(props.author || ""),
         stateCode: code
       };
       frameworksById.set(id, fw);
@@ -229,11 +254,11 @@ async function main() {
     } else if (labels.has("StandardsFrameworkItem")) {
       const subject = props.academicSubject || "";
       if (subject && !MATCH_SUBJECTS.has(subject)) continue;
-      const text = String(props.description || props.statement || "").trim();
+      const text = sanitizeDashes(String(props.description || props.statement || "").trim());
       if (!text) continue;
       itemsById.set(id, {
         identifier: id,
-        code: props.statementCode || null,
+        code: props.statementCode ? sanitizeDashes(props.statementCode) : null,
         levels: normalizeGradeLevels(props.normalizedGradeLevel || props.gradeLevel),
         subject,
         case_uri: resolveCaseUrl(props.caseIdentifierURI || ""),
@@ -341,7 +366,9 @@ async function main() {
 
   const today = new Date().toISOString().slice(0, 10);
   statesData.generated = today;
-  statesData.sources.learning_commons.version = opts.version;
+  statesData.sources.learning_commons.version = opts.dataDate
+    ? `${opts.version} (data updated ${opts.dataDate})`
+    : opts.version;
   statesData.sources.learning_commons.download = `${BASE_CDN_URL}/${opts.version}/exports/nodes.jsonl`;
 
   console.log(

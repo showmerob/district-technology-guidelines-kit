@@ -222,7 +222,7 @@
 <li><strong>Open CDN JSONL download (no API key required):</strong> Learning Commons publishes open JSONL exports of the Knowledge Graph at:<ul>
 <li><code>https://cdn.learningcommons.org/knowledge-graph/&lt;version&gt;/exports/nodes.jsonl</code></li>
 <li><code>https://cdn.learningcommons.org/knowledge-graph/&lt;version&gt;/exports/relationships.jsonl</code></li>
-<li>Current version used in this kit: <code>v1.17.0</code> (<code>https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl</code>, data updated <code>2026-11-10</code>).</li>
+<li>Current version used in this kit: <code>v1.18.0</code> (<code>https://cdn.learningcommons.org/knowledge-graph/v1.18.0/exports/nodes.jsonl</code>, data updated <code>2026-12-17</code>).</li>
 </ul>
 </li>
 <li><strong>REST API note:</strong> The Learning Commons REST API requires registering for a free API key. The open CDN JSONL export URLs above require no API key and can be streamed directly line by line.</li>
@@ -231,18 +231,19 @@
 </ul>
 <h3 id="running-the-refresh-script">Running the Refresh Script<a class="heading-anchor" href="#running-the-refresh-script" aria-label="Link to section: Running the Refresh Script">#</a></h3>
 <p>Run <code>tools/refresh-learning-commons.mjs</code> from the repository root whenever Learning Commons releases a new Knowledge Graph version:</p>
-<pre><code class="language-bash">node tools/refresh-learning-commons.mjs --version v1.17.0
+<pre><code class="language-bash">node tools/refresh-learning-commons.mjs --version v1.18.0 --data-date 2026-12-17
 </code></pre>
 <p>Options:</p>
 <ul>
-<li><code>--version &lt;vX.Y.Z&gt;</code>: Knowledge Graph export version on <code>cdn.learningcommons.org</code> (defaults to <code>v1.17.0</code>).</li>
+<li><code>--version &lt;vX.Y.Z&gt;</code>: Knowledge Graph export version on <code>cdn.learningcommons.org</code> (defaults to <code>v1.18.0</code>).</li>
+<li><code>--data-date &lt;YYYY-MM-DD&gt;</code>: Optional release/data-update date recorded in <code>data/states.json</code> next to the version (for example <code>2026-12-17</code>).</li>
 <li><code>--local-dir &lt;path&gt;</code>: Read previously downloaded <code>nodes.jsonl</code> and <code>relationships.jsonl</code> from a local folder instead of downloading from the CDN.</li>
 <li><code>--dry-run</code>: Print summary counts without overwriting <code>data/states.json</code>.</li>
 </ul>
 <p>The script streams <code>nodes.jsonl</code> and <code>relationships.jsonl</code> line by line, refreshes <code>sources.learning_commons</code> and every state&#39;s <code>learning_commons</code> block (frameworks, <code>match_counts</code>, and up to 3 CC BY 4.0 <code>examples</code> per category), and leaves <code>cs_standards</code> and <code>ai_guidance</code> untouched. Category matching regexes are documented directly in <code>tools/refresh-learning-commons.mjs</code>.</p>
 <h2 id="2-refreshing-k-12-ai-guidance-ai-guidance">2. Refreshing K-12 AI Guidance (<code>ai_guidance</code>)<a class="heading-anchor" href="#2-refreshing-k-12-ai-guidance-ai-guidance" aria-label="Link to section: 2. Refreshing K-12 AI Guidance (ai_guidance)">#</a></h2>
 <ul>
-<li><strong>Source:</strong> <a href="https://k12aipolicy.org/" rel="noopener">K-12 AI Policy Tracker<span class="external-indicator" aria-hidden="true">&#8599;</span><span class="sr-only"> (opens external site)</span></a> (<code>https://k12aipolicy.org/data/states.csv</code>), currently as of <code>2026-12-01</code>.</li>
+<li><strong>Source:</strong> <a href="https://k12aipolicy.org/" rel="noopener">K-12 AI Policy Tracker<span class="external-indicator" aria-hidden="true">&#8599;</span><span class="sr-only"> (opens external site)</span></a> (<code>https://k12aipolicy.org/data/states.csv</code>), currently as of <code>2026-12-17</code>.</li>
 <li><strong>Terms:</strong> Free to use with attribution (<code>AI guidance data: K-12 AI Policy Tracker (k12aipolicy.org)</code>); always verify linked policies against official state education agency publications.</li>
 <li><strong>Fields preserved per state:</strong> <code>code</code>, <code>status</code>, <code>title</code>, <code>issuing_agency</code>, <code>source_url</code>, <code>publication_date</code>, <code>last_verified</code>, <code>needs_review</code>.</li>
 </ul>
