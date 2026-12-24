@@ -23,7 +23,7 @@
 ### K-12 AI Guidance
 
 - **Status:** official guidance issued
-- **Title:** [Artificial Intelligence in K-12 Public Schools: Maryland's Framework for Responsible AI in Education](https://msde.maryland.gov/media/26289)
+- **Title:** [Artificial Intelligence in K-12 Public Schools: Maryland's Framework for Responsible AI in Education](https://msde.maryland.gov/academics/digital-learning/artificial-intelligence)
 - **Issuing agency:** Maryland State Dept. of Education
 - **Publication date:** 2026-06
 - **Last verified (K-12 AI Policy Tracker):** 2026-12-01
@@ -123,7 +123,7 @@ No matching statements found in current Learning Commons ELA or Social Studies f
 ## How to Use This in Your District
 
 - [ ] Open [Maryland's official Computer Science standards](https://msde.maryland.gov/media/23974) and confirm the current adoption year (listed in public summaries as **2018**) and any grade-band course requirements.
-- [ ] Review Maryland's K-12 AI guidance ([Artificial Intelligence in K-12 Public Schools: Maryland's Framework for Responsible AI in Education](https://msde.maryland.gov/media/26289), status: **official guidance issued**) and verify whether newer guidance or statutes were issued after 2026-12-01.
+- [ ] Review Maryland's K-12 AI guidance ([Artificial Intelligence in K-12 Public Schools: Maryland's Framework for Responsible AI in Education](https://msde.maryland.gov/academics/digital-learning/artificial-intelligence), status: **official guidance issued**) and verify whether newer guidance or statutes were issued after 2026-12-01.
 - [ ] Customize grade-band levels and local district placeholders in `data/levels.json` and `data/crosswalk.json` (see [Customize This Kit](../../CUSTOMIZE.md)).
 - [ ] Pair the matched ELA and Social Studies standards above with [Staff Guidelines](../staff-guidelines.md), [Student Guidelines](../student-guidelines.md), [Daily Use and Screen-Time Crosswalk](../screen-time-by-grade-band.md), and the [K-12 Scope and Sequence](../scope-and-sequence.md).
 - [ ] Share per-level [Quick-Reference Cards](../index.md) and [Family One-Pagers](../family-faq.md) as part of board adoption ([Board Policy Template](../board-policy-template.md) and [Implementation Roadmap](../implementation-roadmap.md)).

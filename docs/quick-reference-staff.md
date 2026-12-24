@@ -3,7 +3,7 @@
 **District:** {{DISTRICT_SHORT_NAME}} | **School Year:** {{SCHOOL_YEAR}} | **Effective Date:** {{EFFECTIVE_DATE}}  
 **Support:** {{CONTACT_EMAIL}} | **Privacy & Tool Vetting:** {{PRIVACY_CONTACT_EMAIL}} | **Approved Tools:** {{APPROVED_TOOLS_URL}}
 
-Keep this one-page reference at your desk or in team planning binders. Full expectations and per-level two-column tables appear in [Staff Guidelines](staff-guidelines.md).
+Keep this one-page reference at your desk or in team planning binders. Full expectations, research citations (CoSN, ISTE, AAP, APA, Common Sense Media, U.S. Surgeon General, CDC, and UNESCO), and per-level two-column tables appear in [Staff Guidelines](staff-guidelines.md) and [Sources](sources.md).
 
 ## Purpose Before Minutes: The Five-Question Quality Test
 

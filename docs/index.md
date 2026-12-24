@@ -6,6 +6,8 @@
 
 This hub brings together the core guidelines, grade-band crosswalks, staff tables, student AI cards, per-level family one-pagers, skills-grid scope and sequence, and school board templates for {{DISTRICT_SHORT_NAME}}. Every document is built on a simple principle: **technology serves human learning, safety, and well-being, never the other way around.**
 
+> **Note (How This Toolkit Was Built):** This toolkit is a practical compilation of existing research, national health advisories, K-12 technology standards, and practitioner guidance, translated into repeatable school and family workflows. Full citations and verified links appear in [Sources and Attribution](sources.md), and local operational choices are labeled **Kit default (set locally)**.
+
 ## Nine Named Technology Domains
 
 Rather than squeezing every rule into one generic acceptable-use page, this kit separates school technology expectations into nine clear domains so staff, students, and families can find what they need quickly. Domains 2, 3, 5, 7, 8, and 9 map directly to Kansas Directive No. 2026-1 plan elements (with Domain 1 covering purpose/rationale and Domains 4 and 6 addressing Kansas 2026 HB 2299).

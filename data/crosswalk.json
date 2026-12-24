@@ -18,6 +18,34 @@
       "label": "AAP The Family Media Plan (2024)",
       "url": "https://publications.aap.org/pediatrics/article/154/6/e2024067417/199968/The-Family-Media-Plan"
     },
+    "aap-sleep": {
+      "label": "AAP Healthy Sleep Habits",
+      "url": "https://www.healthychildren.org/English/healthy-living/sleep/Pages/Healthy-Sleep-Habits-How-Many-Hours-Does-Your-Child-Need.aspx"
+    },
+    "aap-tips": {
+      "label": "AAP Kids & Tech: 12 Tips",
+      "url": "https://www.healthychildren.org/English/family-life/Media/Pages/Tips-for-Parents-Digital-Age.aspx"
+    },
+    "cdc-sleep": {
+      "label": "CDC Healthy Schools: Sleep and Health",
+      "url": "https://www.cdc.gov/healthy-schools/sleep/index.html"
+    },
+    "us-sg-2023": {
+      "label": "U.S. Surgeon General Advisory (2023)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK594761/"
+    },
+    "unesco-gem-2023": {
+      "label": "UNESCO GEM Report: Technology in Education (2023)",
+      "url": "https://gem-report-2023.unesco.org/technology-in-education/"
+    },
+    "csm-constant-companion": {
+      "label": "Common Sense Media Constant Companion (2023)",
+      "url": "https://about.commonsensemedia.org/research/reports/constant-companion-week-life-young-persons-smartphone-use"
+    },
+    "csm-census": {
+      "label": "Common Sense Census: Tweens & Teens (2021)",
+      "url": "https://about.commonsensemedia.org/research/reports/common-sense-census-media-use-tweens-and-teens-2021"
+    },
     "apa-social": {
       "label": "APA Social Media Advisory (2023)",
       "url": "https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use"
@@ -113,9 +141,9 @@
     }
   ],
   "personalDeviceRule": {
-    "summary": "One consistent rule across every grade band (not a ladder): personal phones, tablets, computers, smartwatches, and wireless earbuds stay turned off and securely stored away from the student during the school day unless a documented legal exception applies.",
+    "summary": "One consistent rule across every grade band (not a ladder): personal phones, tablets, computers, smartwatches, and wireless earbuds stay turned off and securely stored away from the student during the school day unless a documented legal exception applies. In Common Sense Media's Constant Companion study (2023), teens received a median of 237 phone notifications a day (nearly a quarter during school hours); UNESCO (2023) similarly highlights reducing classroom smartphone distraction to protect focus.",
     "kansasDetail": "Under Kansas 2026 HB 2299 Sec. 2, this applies bell to bell (start of school to dismissal, including class, recess, lunch, and passing periods). Students may leave devices at home or in a vehicle and contact families through a school-designated phone. Exceptions apply only when required by an IEP or 504 plan or approved by a licensed physician as a medical necessity and intervention of last resort. The law does not apply to travel to off-site learning (CTE, postsecondary, work-based) or virtual schools.",
-    "sources": ["ks-hb2299", "cosn-phones", "ks-blueribbon"]
+    "sources": ["ks-hb2299", "cosn-phones", "csm-constant-companion", "unesco-gem-2023", "ks-blueribbon"]
   },
   "aiUseLevels": [
     { "level": "0", "title": "No AI", "color": "#BE123C", "bg": "#FFF1F2", "border": "#FECDD3", "summary": "All thinking, planning, drafting, and editing are the student's own without AI tools." },
@@ -299,15 +327,15 @@
       "aiUse": "Kit default (set locally): No student AI tool use. Talk simply about how computers follow human instructions. Educators follow district AI privacy rules (never enter student PII into unapproved tools).",
       "supervisionWellness": "Analog play, movement, and interpersonal learning come first (CoSN). Teacher models smooth screen transitions and regular breaks (Kansas Blue Ribbon guidance).",
       "sources": {
-        "screenTimeRhythm": ["cosn-purposeful", "ks-board", "ks-blueribbon"],
-        "screenTimeHome": ["aap-young-minds", "aap-qa", "csm-screen"],
+        "screenTimeRhythm": ["cosn-purposeful", "unesco-gem-2023", "ks-board", "ks-blueribbon"],
+        "screenTimeHome": ["aap-young-minds", "aap-qa", "aap-sleep", "aap-tips", "csm-screen"],
         "deviceModel": ["cosn-purposeful", "ks-board"],
         "takeHome": ["ks-board"],
-        "personalDevices": ["ks-hb2299", "cosn-phones"],
+        "personalDevices": ["ks-hb2299", "cosn-phones", "unesco-gem-2023"],
         "accountsAndFiltering": ["cosn-purposeful", "ks-board", "ks-blueribbon", "ks-hb2299"],
         "digitalCitizenship": ["cse-curriculum", "iste-students"],
         "aiUse": ["ks-board", "apa-ai"],
-        "supervisionWellness": ["cosn-purposeful", "ks-blueribbon"]
+        "supervisionWellness": ["cosn-purposeful", "aap-tips", "ks-blueribbon"]
       },
       "staffTable": {
         "dailyUse": "Minimal to none. Brief, purposeful whole-group display use only; most of the day stays hands-on, play-based, and face-to-face. Assistive technology on a learning plan is access, not discretionary screen time.",
@@ -394,15 +422,15 @@
       "aiUse": "Kit default (set locally): No student AI tool use. Discuss how computers follow instructions and why human thinking comes first.",
       "supervisionWellness": "Direct teacher circulation, regular eye and movement breaks, protective filter defaults, and priority for physical manipulatives, writing on paper, and peer talk.",
       "sources": {
-        "screenTimeRhythm": ["cosn-purposeful", "ks-blueribbon", "ks-board"],
-        "screenTimeHome": ["aap-qa", "aap-fmp", "csm-screen"],
+        "screenTimeRhythm": ["cosn-purposeful", "unesco-gem-2023", "ks-blueribbon", "ks-board"],
+        "screenTimeHome": ["aap-qa", "aap-fmp", "aap-sleep", "cdc-sleep", "csm-screen"],
         "deviceModel": ["cosn-purposeful", "ks-board"],
         "takeHome": ["ks-board"],
-        "personalDevices": ["ks-hb2299", "cosn-phones"],
+        "personalDevices": ["ks-hb2299", "cosn-phones", "unesco-gem-2023"],
         "accountsAndFiltering": ["cosn-purposeful", "ks-board", "ks-blueribbon", "ks-hb2299"],
         "digitalCitizenship": ["cse-curriculum", "iste-students"],
         "aiUse": ["ks-board", "apa-ai"],
-        "supervisionWellness": ["ks-blueribbon", "cosn-purposeful"]
+        "supervisionWellness": ["ks-blueribbon", "aap-tips", "cosn-purposeful"]
       },
       "staffTable": {
         "dailyUse": "A small part of the school day, delivered in short, clearly bounded segments with built-in movement or eye breaks. Most instruction stays hands-on and teacher-led.",
@@ -489,15 +517,15 @@
       "aiUse": "Kit default (set locally): Teacher-led AI literacy only; no independent student AI accounts or unsupervised chatbot use. Students try the task themselves first, then compare as a class under teacher guidance.",
       "supervisionWellness": "Active teacher monitoring, age-appropriate acceptable use language, protective filter defaults, regular screen breaks, and clear reporting channels.",
       "sources": {
-        "screenTimeRhythm": ["cosn-purposeful", "ks-blueribbon", "ks-board"],
-        "screenTimeHome": ["aap-qa", "aap-fmp", "csm-screen"],
+        "screenTimeRhythm": ["cosn-purposeful", "unesco-gem-2023", "csm-census", "ks-blueribbon", "ks-board"],
+        "screenTimeHome": ["aap-qa", "aap-fmp", "cdc-sleep", "us-sg-2023", "csm-screen"],
         "deviceModel": ["cosn-purposeful", "ks-board"],
         "takeHome": ["ks-board", "ks-blueribbon"],
-        "personalDevices": ["ks-hb2299", "cosn-phones"],
+        "personalDevices": ["ks-hb2299", "cosn-phones", "csm-constant-companion"],
         "accountsAndFiltering": ["cosn-purposeful", "ks-board", "ks-blueribbon", "ks-hb2299"],
-        "digitalCitizenship": ["cse-curriculum", "iste-students"],
+        "digitalCitizenship": ["cse-curriculum", "iste-students", "us-sg-2023"],
         "aiUse": ["ks-board", "apa-ai", "cse-curriculum"],
-        "supervisionWellness": ["ks-blueribbon", "cosn-purposeful"]
+        "supervisionWellness": ["ks-blueribbon", "cdc-sleep", "cosn-purposeful"]
       },
       "staffTable": {
         "dailyUse": "Used more frequently for targeted learning goals, with explicit breaks built in. Screens should not dominate a subject block or replace hands-on labs, discussions, and paper drafting.",
@@ -574,7 +602,7 @@
     },
     "grades-6-8": {
       "screenTimeRhythm": "Varies by lesson rather than following a fixed minute quota. Not every lesson uses a device, and daily non-tech time is expected. Classes use explicit 'screens down' or lids-partly-closed cues during discussion, direct instruction, and group work that does not need a laptop. Curriculum-required platforms and assistive technology sit outside daily-use guidance.",
-      "screenTimeHome": "APA Social Media Advisory (2023): in early adolescence (typically ages 10 to 14), adult monitoring and active coaching are advised, with social media literacy training before use. Protect sleep and physical activity and limit social comparison content. Pair with an AAP Family Media Plan.",
+      "screenTimeHome": "APA Social Media Advisory (2023) and U.S. Surgeon General Advisory (2023): in early adolescence (typically ages 10 to 14), adult monitoring and active coaching are advised, with social media literacy training before use. Protect sleep (9 to 12 hours for ages 6 to 12; 8 to 10 hours for ages 13 to 18 per CDC/AAP) and physical activity, set tech-free bedtime and mealtime zones, and limit social comparison content. Pair with an AAP Family Media Plan.",
       "deviceModel": "Kit default (set locally): One laptop per student, carried during the school day and stored at school overnight.",
       "takeHome": "Kit default (set locally): Laptops stay at school overnight by default. Where a district chooses take-home access, Kansas Board Directive 2026-1 requires parent access to the plan and acknowledgment before issuance (by 2028-2029), plus clear responsibilities, tech support, and a family opt-out option (Blue Ribbon Task Force).",
       "supervision": "The teacher designs tasks that genuinely require the device, enforces screens-down transitions, redirects off-task use calmly, and builds daily non-tech work into the schedule.",
@@ -584,15 +612,15 @@
       "aiUse": "Kit default (set locally): Students learn how AI makes answers, how to spot AI-made content, and when AI is the wrong tool. Supervised classroom use of district-approved tools only; students must say when AI helped. Prohibit AI companions and simulated human relationships (APA 2025).",
       "supervisionWellness": "Screen for signs of problematic media use (APA Rec. 6), enforce screens-down classroom norms, share parental controls and oversight options with families (Blue Ribbon Task Force), and maintain district MDM, filtering, and app vetting (CoSN).",
       "sources": {
-        "screenTimeRhythm": ["cosn-purposeful", "ks-board", "ks-blueribbon"],
-        "screenTimeHome": ["apa-social", "aap-qa", "aap-fmp"],
+        "screenTimeRhythm": ["cosn-purposeful", "unesco-gem-2023", "csm-constant-companion", "ks-board", "ks-blueribbon"],
+        "screenTimeHome": ["apa-social", "us-sg-2023", "aap-qa", "aap-fmp", "cdc-sleep"],
         "deviceModel": ["cosn-purposeful", "ks-board"],
         "takeHome": ["ks-board", "ks-blueribbon"],
-        "personalDevices": ["ks-hb2299", "cosn-phones"],
+        "personalDevices": ["ks-hb2299", "cosn-phones", "csm-constant-companion"],
         "accountsAndFiltering": ["cosn-purposeful", "ks-hb2299", "apa-social", "ks-blueribbon"],
-        "digitalCitizenship": ["ks-board", "apa-social", "cse-curriculum", "iste-students"],
+        "digitalCitizenship": ["ks-board", "apa-social", "us-sg-2023", "cse-curriculum", "iste-students"],
         "aiUse": ["ks-board", "apa-ai", "cse-curriculum"],
-        "supervisionWellness": ["apa-social", "ks-blueribbon", "cosn-purposeful"]
+        "supervisionWellness": ["apa-social", "us-sg-2023", "cdc-sleep", "ks-blueribbon", "cosn-purposeful"]
       },
       "staffTable": {
         "dailyUse": "Varies by lesson; not every class period uses a laptop, and daily non-tech learning time is expected. Curriculum-required platforms and IEP/504 assistive tech sit outside discretionary daily-use guidance.",
@@ -669,7 +697,7 @@
     },
     "grades-9-12": {
       "screenTimeRhythm": "Fluid by subject and balanced across the week rather than measured in daily minutes. Some days are tech-heavy (labs, coding, research) while others are intentionally low-tech (seminars, Socratic discussions, hands-on labs, performances). Screens-down norms still apply during conversation and offline work. Assistive technology and required platforms sit outside daily-use guidance.",
-      "screenTimeHome": "APA Social Media Advisory (2023): gradually increase youth autonomy as developmental readiness grows, balanced with privacy and open communication. Continue protecting sleep, physical activity, and mental well-being alongside an AAP Family Media Plan.",
+      "screenTimeHome": "APA Social Media Advisory (2023) and U.S. Surgeon General Advisory (2023): gradually increase youth autonomy as developmental readiness grows, balanced with privacy and open communication. Continue protecting sleep (8 to 10 hours per CDC/AAP with screens out of bedrooms overnight), physical activity, and mental well-being alongside an AAP Family Media Plan.",
       "deviceModel": "Kit default (set locally): One laptop per student, carried during the school day and taken home to support research, technical workflows, and college/career readiness (CoSN).",
       "takeHome": "Kit default (set locally): Take-home access with parent/guardian access to the plan and acknowledgment prior to issuance (required in Kansas by 2028-2029 under Directive 2026-1), clear student and parent care responsibilities, tech support resources, and a family opt-out process (Blue Ribbon Task Force).",
       "supervision": "The teacher coaches students to decide when a device is the right tool and when an offline method is stronger, states assignment AI use levels (0 to 3), and checks learning through process and conversation.",
@@ -679,15 +707,15 @@
       "aiUse": "Kit default (set locally): AI as a transparent thinking partner governed by explicit assignment AI Use Levels 0 to 3 (0 = no AI, 1 = brainstorming/planning, 2 = feedback/revision on student draft, 3 = guided co-creation with full AI-use statement and student judgment). Students state what AI helped with, how they checked it, and what part is theirs. Protect privacy and likenesses; never rely on AI for unverified health advice or simulated relationships (APA 2025).",
       "supervisionWellness": "Student self-regulation, periodic wellness check-ins, screening and referral pathways for problematic media use (APA Rec. 6), and district cybersecurity, filtering, and app vetting (CoSN).",
       "sources": {
-        "screenTimeRhythm": ["cosn-purposeful", "ks-board"],
-        "screenTimeHome": ["apa-social", "aap-qa", "aap-fmp"],
+        "screenTimeRhythm": ["cosn-purposeful", "unesco-gem-2023", "csm-census", "ks-board"],
+        "screenTimeHome": ["apa-social", "us-sg-2023", "aap-qa", "aap-fmp", "cdc-sleep"],
         "deviceModel": ["cosn-purposeful", "ks-board"],
         "takeHome": ["ks-board", "ks-blueribbon"],
-        "personalDevices": ["ks-hb2299", "cosn-phones"],
+        "personalDevices": ["ks-hb2299", "cosn-phones", "csm-constant-companion"],
         "accountsAndFiltering": ["cosn-purposeful", "ks-hb2299", "iste-students", "ks-blueribbon"],
-        "digitalCitizenship": ["cse-curriculum", "iste-students", "apa-ai", "ks-board"],
+        "digitalCitizenship": ["cse-curriculum", "iste-students", "apa-ai", "us-sg-2023", "ks-board"],
         "aiUse": ["ks-board", "apa-ai", "cosn-purposeful"],
-        "supervisionWellness": ["apa-social", "apa-ai", "cosn-purposeful"]
+        "supervisionWellness": ["apa-social", "apa-ai", "us-sg-2023", "cdc-sleep", "cosn-purposeful"]
       },
       "staffTable": {
         "dailyUse": "Fluid across subjects; balance happens across the week so tech-heavy research, writing, or CTE days pair with seminars, hands-on labs, discussions, and offline problem solving.",

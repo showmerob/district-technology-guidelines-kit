@@ -618,8 +618,12 @@ const PRINTABLE_BASE_CSS = `
       .page { width: 8.5in; min-height: 11in; background: #FFFFFF; padding: 0.35in; display: flex; flex-direction: column; box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16); border-radius: 6px; }
     }
     @media print {
-      body { background: #FFFFFF; }
-      .page { width: 100%; min-height: 10.25in; padding: 0; display: flex; flex-direction: column; }
+      html, body { background: #FFFFFF !important; margin: 0; padding: 0; }
+      .page { width: 100%; min-height: 10.15in; padding: 0; display: flex; flex-direction: column; box-shadow: none; border-radius: 0; }
+      h1, h2, h3, h4, .panel-head { break-after: avoid; page-break-after: avoid; }
+      .card-header, .panel, .strip, .ai-prompt-card, .box-q, .mini-box, .print-tip, .card-footer, .grid-2, .grid-3, .grid-4, .grid-5, .meta-row, .level-checks, table, tr, td, th { break-inside: avoid; page-break-inside: avoid; }
+      table { width: 100%; border-collapse: collapse; font-size: 9.5pt; }
+      thead { display: table-header-group; }
     }
     .card-header {
       background: var(--accent, #0F766E);

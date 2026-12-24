@@ -27,7 +27,7 @@
 
 - **AI expectation:** No student AI tool use. Talk about how computers follow instructions and why your own brain leads.
 - **Four pillars (Be Safe, Be Responsible, Be Kind, Be Balanced):** Be Safe (ask before clicking), Be Responsible (care for shared tablets), Be Kind (respect classmates), Be Balanced (take breaks).
-- **Personal devices (all grades):** One consistent rule across every grade band (not a ladder): personal phones, tablets, computers, smartwatches, and wireless earbuds stay turned off and securely stored away from the student during the school day unless a documented legal exception applies.
+- **Personal devices (all grades):** One consistent rule across every grade band (not a ladder): personal phones, tablets, computers, smartwatches, and wireless earbuds stay turned off and securely stored away from the student during the school day unless a documented legal exception applies. In Common Sense Media's Constant Companion study (2023), teens received a median of 237 phone notifications a day (nearly a quarter during school hours); UNESCO (2023) similarly highlights reducing classroom smartphone distraction to protect focus.
 - **Access exception:** Assistive technology and platforms on an IEP, Section 504, English learner, assessment, or medical plan are educational access, not discretionary screen time.
 
 ## Related Pages

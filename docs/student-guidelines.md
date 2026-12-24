@@ -12,11 +12,11 @@ No matter what grade you are in, healthy technology use comes down to four pilla
 1. **Be Safe:** Guard your personal information, passwords, and accounts. Never bypass school filters or click unfamiliar links. Tell a trusted adult right away if something online feels unsafe or confusing.
 2. **Be Responsible:** Take care of school devices, use only approved apps and websites, credit other people's work, and be completely honest about when AI helped you.
 3. **Be Kind:** Treat classmates and adults with respect online and offline. Never share or alter someone's photo, voice, or likeness without consent, and stand up against cyberbullying.
-4. **Be Balanced:** Protect your focus, sleep, movement, and real-world friendships. Follow screens-down cues, take screen breaks, and notice when apps try to keep you scrolling.
+4. **Be Balanced:** Protect your focus, sleep, movement, and real-world friendships. Follow screens-down cues, take screen breaks, keep screens out of your bedroom at night ([CDC Sleep and Health](https://www.cdc.gov/healthy-schools/sleep/index.html); [U.S. Surgeon General, 2023](https://www.ncbi.nlm.nih.gov/books/NBK594761/)), and notice when apps try to keep you scrolling ([APA 2023](https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use)).
 
 ## One Personal Device Rule for Every Grade
 
-All personal electronic communication devices (phones, personal tablets, personal computers, smartwatches, and wireless earbuds) stay **turned off and securely stored away** from the start of the school day to dismissal (including class, recess, lunch, and passing periods).
+All personal electronic communication devices (phones, personal tablets, personal computers, smartwatches, and wireless earbuds) stay **turned off and securely stored away** from the start of the school day to dismissal (including class, recess, lunch, and passing periods). Research shows why this helps everyone learn: typical teens receive more than 230 phone notifications a day, with nearly a quarter arriving during class time ([Common Sense Media *Constant Companion*, 2023](https://about.commonsensemedia.org/research/reports/constant-companion-week-life-young-persons-smartphone-use)). Keeping phones stored protects your focus and face-to-face friendships.
 
 - You may leave personal devices at home or locked in a vehicle.
 - If you need to reach your family during the day, ask a staff member to use a school-designated phone.
