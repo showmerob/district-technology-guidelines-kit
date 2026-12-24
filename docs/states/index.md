@@ -166,3 +166,4 @@ Select any column header below to sort the directory, or select a state name to 
 
 - **How to refresh the datasets:** See [State Alignment Data Guide](README-data.md) for the Learning Commons open CDN JSONL export URL, CC BY 4.0 terms, REST API note, and the `tools/refresh-learning-commons.mjs` refresh script.
 - **Full citations and licenses:** See [Sources and Attribution](../sources.md) for complete credits to Learning Commons (CC BY 4.0), K-12 AI Policy Tracker (`k12aipolicy.org`), and the CSTA and IACE K-12 Computer Science Standards Comparison Report.
+- **Companion reference:** For monthly archive snapshots and side-by-side state comparisons of state K-12 policy, see the [50-state K-12 research dashboard](https://showmerob.com/research/), especially the K-12 Interoperability topic (28 states) and the Elementary & Personal Devices topic (40 states with bell-to-bell or instructional-day rules) in the December 2026 archive.
