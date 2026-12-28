@@ -312,6 +312,14 @@ ${tableRows.join("\n")}
 
 </div>
 
+## How current is this data?
+
+- Rob Dickson runs a full refresh of the state alignment data every quarter.
+- Sources are rechecked right away when a state bill is signed or a rule changes.
+- Each state's page shows its last-verified date (look for the **Last verified** date on every jurisdiction page).
+
+For monthly archive snapshots and side-by-side state comparisons, see the [50-state K-12 research dashboard](https://showmerob.com/research/).
+
 ## Refreshing and Citing This Data
 
 - **How to refresh the datasets:** See [State Alignment Data Guide](README-data.md) for the Learning Commons open CDN JSONL export URL, CC BY 4.0 terms, REST API note, and the \`tools/refresh-learning-commons.mjs\` refresh script.
@@ -361,6 +369,56 @@ function generateStatePageMd(state, statesData, crosswalkData, levels) {
     csBullets.push(`- **Scope note:** ${sanitizeMdInline(cs.note)}`);
   }
   csBullets.push(`- **Official source:** [View ${state.name} CS standards page](${cs.source_url})`);
+
+  // AI guidance details list (optional fields render only when present)
+  const aiBullets = [
+    `- **Status:** ${sanitizeMdInline(ai.status)}`,
+    `- **Title:** [${sanitizeMdInline(ai.title)}](${ai.source_url})`,
+    `- **Issuing agency:** ${sanitizeMdInline(ai.issuing_agency)}`,
+    `- **Publication date:** ${formatPubDate(ai.publication_date)}`,
+    `- **Last verified (K-12 AI Policy Tracker):** ${ai.last_verified}`
+  ];
+  if (ai.rule_id) {
+    aiBullets.push(`- **Final rule ID:** ${sanitizeMdInline(ai.rule_id)}`);
+  }
+  if (ai.minimum_requirements !== undefined && ai.minimum_requirements !== null) {
+    aiBullets.push(`- **Minimum policy requirements:** ${sanitizeMdInline(ai.minimum_requirements)}`);
+  }
+  if (ai.summary) {
+    aiBullets.push(`- **Summary:** ${sanitizeMdInline(ai.summary)}`);
+  }
+  if (ai.rule_development_note) {
+    const noteText = sanitizeMdInline(ai.rule_development_note);
+    const linkSuffix = ai.rule_development_notice_url
+      ? ` ([Florida Administrative Register notice](${ai.rule_development_notice_url}))`
+      : "";
+    aiBullets.push(`- **Rule development notice:** ${noteText}${linkSuffix}`);
+  }
+
+  // Optional related state law subsection (rendered only when present on the state entry)
+  const relatedLawLines = [];
+  const relatedLawSourceLines = [];
+  if (Array.isArray(state.related_state_laws) && state.related_state_laws.length > 0) {
+    relatedLawLines.push("", "### Related state law", "");
+    for (const law of state.related_state_laws) {
+      const topicPart = law.topic ? ` (${sanitizeMdInline(law.topic)})` : "";
+      relatedLawLines.push(`- **${sanitizeMdInline(law.bill)}${topicPart}:** ${sanitizeMdInline(law.summary)}`);
+      if (law.scope_note) {
+        relatedLawLines.push(`- **Scope note:** ${sanitizeMdInline(law.scope_note)}`);
+      }
+      if (law.source_url) {
+        relatedLawLines.push(
+          `- **Source:** [${sanitizeMdInline(law.source_title || law.source_url)}](${law.source_url})`
+        );
+        relatedLawSourceLines.push(
+          `- Related state law (${sanitizeMdInline(law.bill)}): [${sanitizeMdInline(law.source_title || law.source_url)}](${law.source_url}).`
+        );
+      }
+    }
+  }
+  const relatedLawBlock = relatedLawLines.length > 0 ? `${relatedLawLines.join("\n")}\n` : "";
+  const relatedLawSourcesBlock =
+    relatedLawSourceLines.length > 0 ? `\n${relatedLawSourceLines.join("\n")}` : "";
 
   // Learning Commons frameworks table
   const sortedFrameworks = [...(lc.frameworks || [])].sort((a, b) => {
@@ -486,12 +544,8 @@ ${csBullets.join("\n")}
 
 ### K-12 AI Guidance
 
-- **Status:** ${sanitizeMdInline(ai.status)}
-- **Title:** [${sanitizeMdInline(ai.title)}](${ai.source_url})
-- **Issuing agency:** ${sanitizeMdInline(ai.issuing_agency)}
-- **Publication date:** ${formatPubDate(ai.publication_date)}
-- **Last verified (K-12 AI Policy Tracker):** ${ai.last_verified}
-
+${aiBullets.join("\n")}
+${relatedLawBlock}
 ### Learning Commons Frameworks
 
 Learning Commons Knowledge Graph (${statesData.sources.learning_commons.version}, [CC BY 4.0](${statesData.sources.learning_commons.license})) covers English Language Arts, Mathematics, Science, and Social Studies. It does not include computer science, technology, digital literacy, or AI standards frameworks. The crosswalk below draws from ${state.name}'s current **English Language Arts** and **Social Studies** frameworks.
@@ -535,7 +589,7 @@ ${attrStatements.join("\n")}
 ### Additional Data Sources
 
 - AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/), dataset as of ${statesData.sources.ai_guidance.as_of}). Verify current guidance against official state agency publications.
-- Computer science standards source: [${state.name} official state education agency page](${cs.source_url}), cross-checked against the [CSTA and IACE K-12 Computer Science Standards Comparison Report](${statesData.sources.cs_standards.report}).
+- Computer science standards source: [${state.name} official state education agency page](${cs.source_url}), cross-checked against the [CSTA and IACE K-12 Computer Science Standards Comparison Report](${statesData.sources.cs_standards.report}).${relatedLawSourcesBlock}
 
 ---
 

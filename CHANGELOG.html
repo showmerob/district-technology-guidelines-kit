@@ -211,8 +211,21 @@
 <p>All notable changes to the District Technology Guidelines Kit are documented in this file.</p>
 <p>The format is based on <a href="https://keepachangelog.com/en/1.1.0/" rel="noopener">Keep a Changelog<span class="external-indicator" aria-hidden="true">&#8599;</span><span class="sr-only"> (opens external site)</span></a>.</p>
 <h2 id="unreleased">[Unreleased]<a class="heading-anchor" href="#unreleased" aria-label="Link to section: [Unreleased]">#</a></h2>
+<h3 id="december-28-2026">December 28, 2026<a class="heading-anchor" href="#december-28-2026" aria-label="Link to section: December 28, 2026">#</a></h3>
+<h4 id="added">Added<a class="heading-anchor" href="#added" aria-label="Link to section: Added">#</a></h4>
+<ul>
+<li><strong>How current is this data?:</strong> Added a plain-language data currency section to <code>docs/states/index.md</code> (via <code>tools/build-states.mjs</code>) and <code>docs/states/README-data.md</code> documenting quarterly full refreshes, immediate rechecks when state bills or rules change, and per-state last-verified dates.</li>
+<li><strong>Nebraska LB 937 (2026):</strong> Added a data-driven &quot;Related state law&quot; subsection to <code>docs/states/ne.md</code> summarizing LB 937 (2026) and the LB 599 K-12 Education Cybersecurity Act provisions from the Nebraska Legislature Unicameral Update (April 13, 2026), keeping Nebraska&#39;s AI guidance status as &quot;none found&quot;.</li>
+<li><strong>Florida Rule 6A-1.0957 rule development notice:</strong> Added a data-driven note on <code>docs/states/fl.md</code> for the December 18, 2026 Florida Administrative Register Notice of Rule Development (notice 31734634), noting that the October 29, 2026 adopted rule and July 1, 2027 adoption deadline still stand.</li>
+<li><strong>Google Search without AI notes (PR #1):</strong> Added the <code>ftc-google-search</code> reference to <code>data/crosswalk.json</code> (K, 1-2, and 3-5 accounts and filtering), <code>docs/staff-guidelines.md</code>, <code>docs/quick-reference-staff.md</code>, and a &quot;Federal Enforcement and Platform Controls&quot; section in <code>docs/sources.md</code>.</li>
+</ul>
+<h4 id="changed">Changed<a class="heading-anchor" href="#changed" aria-label="Link to section: Changed">#</a></h4>
+<ul>
+<li><strong>Learning Commons v1.18.0 and Florida 18 requirements (PR #1):</strong> Ported PR #1 onto <code>main</code>, refreshing Learning Commons Knowledge Graph data to v1.18.0 (data updated 2026-12-17), updating <code>data/case-link-map.json</code>, updating K-12 AI Policy Tracker metadata to 2026-12-17, and adding Florida Rule 6A-1.0957 details (final rule ID 31488060, 18 minimum policy requirements, and summary) while preserving all later <code>main</code> research, print CSS, dashboard, and Maryland AI page updates.</li>
+<li><strong>Minnesota AI guidance date:</strong> Updated Minnesota Department of Education AI guidance publication date to June 2026 (<code>2026-06</code>) and <code>last_verified</code> to <code>2026-12-22</code>.</li>
+</ul>
 <h2 id="0-3-0-2026-12-16">[0.3.0] - 2026-12-16<a class="heading-anchor" href="#0-3-0-2026-12-16" aria-label="Link to section: [0.3.0] - 2026-12-16">#</a></h2>
-<h3 id="added">Added<a class="heading-anchor" href="#added" aria-label="Link to section: Added">#</a></h3>
+<h3 id="added-2">Added<a class="heading-anchor" href="#added-2" aria-label="Link to section: Added">#</a></h3>
 <ul>
 <li><strong>Using This Kit with AI Assistants (<code>docs/using-with-ai-tools.md</code>):</strong> Step-by-step, vendor-neutral guide for using district-approved AI assistants (Google Gemini and NotebookLM, ChatGPT, Claude, and Microsoft 365 Copilot) to draft, adapt, summarize, and check kit documents. Includes a workflow diagram, data privacy and account guardrails, a prominent human-review requirement, a file-loading table of real kit files, general setup steps per assistant family, seven ready-to-paste starter prompts grounded in this kit, and practical drafting tips.</li>
 <li>Added links to the new AI assistants guide from <code>README.md</code>, <code>docs/index.md</code>, root <code>index.html</code>, and the &quot;Start here&quot; navigation group and pager in <code>tools/build-site.mjs</code>.</li>
@@ -224,7 +237,7 @@
 <li>tools/refresh-learning-commons.mjs now applies data/case-link-map.json so a data refresh does not bring the dead links back.</li>
 </ul>
 <h2 id="0-2-0-2026-12-13">[0.2.0] - 2026-12-13<a class="heading-anchor" href="#0-2-0-2026-12-13" aria-label="Link to section: [0.2.0] - 2026-12-13">#</a></h2>
-<h3 id="added-2">Added<a class="heading-anchor" href="#added-2" aria-label="Link to section: Added">#</a></h3>
+<h3 id="added-3">Added<a class="heading-anchor" href="#added-3" aria-label="Link to section: Added">#</a></h3>
 <ul>
 <li><strong>State Alignment section covering all 50 states plus DC (<code>docs/states/</code>):</strong><ul>
 <li><code>data/state-crosswalk.json</code> mapping all five standards categories from <code>data/states.json</code> (<code>tech_production</code>, <code>digital_research</code>, <code>media_literacy</code>, <code>technology_and_society</code>, <code>ai</code>) and the five grade-band levels from <code>data/levels.json</code> to concrete staff, student, scope-and-sequence, screen-time, family guide, and quick-reference pages in <code>docs/</code>.</li>
@@ -237,7 +250,7 @@
 <li>Added Learning Commons Knowledge Graph (CC BY 4.0), K-12 AI Policy Tracker (<code>k12aipolicy.org</code>), and the CSTA and IACE K-12 Computer Science Standards Comparison Report to <code>docs/sources.md</code>.</li>
 </ul>
 <h2 id="0-1-0-2026-12-13">[0.1.0] - 2026-12-13<a class="heading-anchor" href="#0-1-0-2026-12-13" aria-label="Link to section: [0.1.0] - 2026-12-13">#</a></h2>
-<h3 id="added-3">Added<a class="heading-anchor" href="#added-3" aria-label="Link to section: Added">#</a></h3>
+<h3 id="added-4">Added<a class="heading-anchor" href="#added-4" aria-label="Link to section: Added">#</a></h3>
 <ul>
 <li>Initial release of the open-source, district-neutral District Technology Guidelines Kit.</li>
 <li>Single-source grade-band configuration (<code>data/levels.json</code>) with five K-12 default levels (<code>kindergarten</code>, <code>grades-1-2</code>, <code>grades-3-5</code>, <code>grades-6-8</code>, <code>grades-9-12</code>) paired with sourced crosswalk, staff-table, family-guide, account/filter ladder, student AI card, and skills-grid data (<code>data/crosswalk.json</code>) driving <code>tools/build-site.mjs</code>.</li>

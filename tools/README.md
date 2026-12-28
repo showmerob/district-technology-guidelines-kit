@@ -60,7 +60,7 @@ node tools/build-site.mjs
 To regenerate the `learning_commons` section of `data/states.json` from the open Learning Commons Knowledge Graph CDN JSONL exports (CC BY 4.0, no API key required):
 
 ```bash
-node tools/refresh-learning-commons.mjs --version v1.17.0
+node tools/refresh-learning-commons.mjs --version v1.18.0 --data-date 2026-12-17
 node tools/build-site.mjs
 node tools/check-site.mjs
 ```
