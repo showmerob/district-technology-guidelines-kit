@@ -135,7 +135,7 @@ No matching statements found in current Learning Commons ELA or Social Studies f
 
 ### Learning Commons Framework Attributions
 
-- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Oregon English Language Arts standards provided by Oregon Department of Education available at https://www.oregon.gov/ode/educator-resources/standards/ELA/Pages/ELAStandards.aspx.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Oregon English Language Arts standards provided by Oregon Department of Education available at https://www.oregon.gov/ode/educator-resources/standards/ela/pages/default.aspx.
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Oregon Social Studies standards provided by Oregon Department of Education available at https://www.oregon.gov/ode/educator-resources/standards/socialsciences/Documents/Final2024SocialScienceStandardsACCESSIBLE.pdf.
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Oregon Mathematics standards provided by Oregon Department of Education available at https://www.oregon.gov/ode/educator-resources/standards/mathematics/Documents/2021OregonMathStandards.pdf.
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Oregon Science standards provided by Oregon Department of Education available at https://www.oregon.gov/ode/educator-resources/standards/science/Documents/K-12%20%20Oregon%20Science%20Standards%20with%20Guidance.pdf.

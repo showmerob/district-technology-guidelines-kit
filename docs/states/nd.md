@@ -129,7 +129,7 @@ No matching statements found in current Learning Commons ELA or Social Studies f
 ### Learning Commons Framework Attributions
 
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. North Dakota English Language Arts standards provided by North Dakota Department of Public Instruction.
-- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. North Dakota Social Studies standards provided by North Dakota Department of Public Instruction available at https://www.nd.gov/dpi/sites/www/files/documents/Academic%20Support/Final%20Social_Studies_Content%20Standards_Rev5_6.3.2020.pdf.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. North Dakota Social Studies standards provided by North Dakota Department of Public Instruction available at https://www.nd.gov/dpi/education-programs/academic-support-programs.
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. North Dakota Mathematics standards provided by North Dakota Department of Public Instruction.
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. North Dakota Science standards provided by North Dakota Department of Public Instruction available at https://www.nd.gov/dpi/sites/www/files/documents/Academic%20Support/FINAL%20ND%20Science%20Content%20Standards_rev2.12.10.19.pdf.
 

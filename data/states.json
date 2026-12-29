@@ -2897,7 +2897,7 @@
             "identifier": "03734ebd-4ca1-5bd8-bca1-0c0292c15b59",
             "adoptionStatus": "Adopted",
             "license": "https://creativecommons.org/licenses/by/4.0/",
-            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Science standards provided by Idaho State Department of Education available at https://www.sde.idaho.gov/academic/shared/science/ics-science-legislative.pdf.",
+            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Science standards provided by Idaho State Department of Education available at https://www.sde.idaho.gov/academic/standards/.",
             "author": "Idaho State Department of Education"
           },
           {
@@ -2908,7 +2908,7 @@
             "identifier": "802f6670-069d-5a88-8981-89a41d1878fb",
             "adoptionStatus": "Adopted",
             "license": "https://creativecommons.org/licenses/by/4.0/",
-            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Social Studies standards provided by Idaho State Department of Education available at https://sde.idaho.gov/academic/shared/social-studies/ICS-Social-Studies.pdf.",
+            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Social Studies standards provided by Idaho State Department of Education available at https://www.sde.idaho.gov/academic/standards/.",
             "author": "Idaho State Department of Education"
           },
           {
@@ -2919,7 +2919,7 @@
             "identifier": "36c8c629-ae1f-59e3-955e-1b2b487bc2be",
             "adoptionStatus": "Adopted",
             "license": "https://creativecommons.org/licenses/by/4.0/",
-            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Mathematics standards provided by Idaho State Department of Education available at https://www.sde.idaho.gov/topics/admin-rules/files/negotiated-rulemaking/Idaho-K-12-State-Standards-for-Mathematics.pdf.",
+            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Mathematics standards provided by Idaho State Department of Education available at https://www.sde.idaho.gov/academic/standards/.",
             "author": "Idaho State Department of Education"
           },
           {
@@ -2930,7 +2930,7 @@
             "identifier": "594162e1-559b-5caf-ac5d-dd5a62e10835",
             "adoptionStatus": "Adopted",
             "license": "https://creativecommons.org/licenses/by/4.0/",
-            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho English Language Arts standards provided by Idaho State Department of Education, available at https://www.sde.idaho.gov/topics/admin-rules/files/negotiated-rulemaking/Idaho-K-12-State-Standards-for-ELA-Literacy.pdf.",
+            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho English Language Arts standards provided by Idaho State Department of Education, available at https://www.sde.idaho.gov/academic/standards/.",
             "author": "Idaho State Department of Education"
           }
         ],
@@ -3093,9 +3093,9 @@
       "ai_guidance": {
         "code": "ID",
         "status": "policy or law",
-        "title": "Idaho Code Title 33 Ch. 70 + Generative AI in Education Framework",
+        "title": "Idaho Code Title 33 Ch. 69 (33-6901 and 33-6902) + Generative AI in Education Framework",
         "issuing_agency": "Idaho Legislature; Idaho Dept. of Education",
-        "source_url": "https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title33/T33CH70.pdf",
+        "source_url": "https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH69/SECT33-6901/",
         "publication_date": "2026-08",
         "last_verified": "2026-10-28",
         "needs_review": "False"
@@ -3115,7 +3115,7 @@
             "identifier": "087ac546-d85c-5583-9451-c75f54324b9d",
             "adoptionStatus": "Adopted",
             "license": "https://creativecommons.org/licenses/by/4.0/",
-            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Illinois Social Studies standards provided by Illinois State Board of Education available at https://drive.google.com/file/d/17GdPpFceW85Q0cQHgQtc7CV8jki9wRhU/view.",
+            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Illinois Social Studies standards provided by Illinois State Board of Education available at https://www.isbe.net/Pages/Learning-Standards.aspx.",
             "author": "Illinois State Board of Education"
           },
           {
@@ -4424,7 +4424,7 @@
             "identifier": "399b240b-d8b4-58ad-b00f-49a02ca9e85e",
             "adoptionStatus": "Pending Implementation",
             "license": "https://creativecommons.org/licenses/by/4.0/",
-            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Maryland Mathematics standards provided by Maryland Department of Education available at http://marylandpublicschools.org/about/Pages/DCAA/Math/MCCRSM.aspx.",
+            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Maryland Mathematics standards provided by Maryland Department of Education available at https://msde.maryland.gov/academics/subjects/mathematics/mathematics-academic-standards.",
             "author": "Maryland Department of Education"
           },
           {
@@ -5735,7 +5735,7 @@
             "identifier": "01a3fe51-62a0-542a-bc1f-8b7da00c287f",
             "adoptionStatus": "Adopted",
             "license": "https://creativecommons.org/licenses/by/4.0/",
-            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Montana Social Studies standards provided by the Montana Office of Public Instruction available at https://opi.mt.gov/LinkClick.aspx?fileticket=H__-zd2JtZA%3d&portalid=182.",
+            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Montana Social Studies standards provided by the Montana Office of Public Instruction available at https://opi.mt.gov/Academic-Outcomes/Content-Standards/.",
             "author": "Montana Office of Public Instruction"
           },
           {
@@ -5746,7 +5746,7 @@
             "identifier": "1d7d71bb-ccf4-580f-a053-fd25449ce425",
             "adoptionStatus": "Adopted",
             "license": "https://creativecommons.org/licenses/by/4.0/",
-            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Montana Science standards provided by the Montana Office of Public Instruction available at https://opi.mt.gov/LinkClick.aspx?fileticket=qHA5q8j-oGw%3d&portalid=182.",
+            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Montana Science standards provided by the Montana Office of Public Instruction available at https://opi.mt.gov/Academic-Outcomes/Content-Standards/.",
             "author": "Montana Office of Public Instruction"
           },
           {
@@ -5768,7 +5768,7 @@
             "identifier": "11431224-564c-552f-84e7-1b71ed9294da",
             "adoptionStatus": "Adopted",
             "license": "https://creativecommons.org/licenses/by/4.0/",
-            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Montana Mathematics standards provided by Montana Office of Public Instruction available at https://opi.mt.gov/LinkClick.aspx?fileticket=LX4xH9yw3jg%3d&portalid=182.",
+            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Montana Mathematics standards provided by Montana Office of Public Instruction available at https://opi.mt.gov/Academic-Outcomes/Content-Standards/.",
             "author": "Montana Office of Public Instruction"
           }
         ],
@@ -6212,7 +6212,7 @@
             "identifier": "ec6ecf5e-b09a-5a84-a367-49a9b0063401",
             "adoptionStatus": "Adopted",
             "license": "https://creativecommons.org/licenses/by/4.0/",
-            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. North Dakota Social Studies standards provided by North Dakota Department of Public Instruction available at https://www.nd.gov/dpi/sites/www/files/documents/Academic%20Support/Final%20Social_Studies_Content%20Standards_Rev5_6.3.2020.pdf.",
+            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. North Dakota Social Studies standards provided by North Dakota Department of Public Instruction available at https://www.nd.gov/dpi/education-programs/academic-support-programs.",
             "author": "North Dakota Department of Public Instruction"
           }
         ],
@@ -6839,7 +6839,7 @@
             "identifier": "1be3ca6f-ef03-5a9d-802b-c98e4d0b0ead",
             "adoptionStatus": "Adopted",
             "license": "https://creativecommons.org/licenses/by/4.0/",
-            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. New Jersey Mathematics standards provided by New Jersey Department of Education available at https://www.nj.gov/education/standards/math/Docs/2016NJSLS-M_K-12.pdf.",
+            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. New Jersey Mathematics standards provided by New Jersey Department of Education available at https://www.nj.gov/education/standards/math/.",
             "author": "New Jersey Department of Education"
           },
           {
@@ -8156,7 +8156,7 @@
             "identifier": "4479c39f-cac9-5faa-a6e4-d76fbd0cc43d",
             "adoptionStatus": "Adopted",
             "license": "https://creativecommons.org/licenses/by/4.0/",
-            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Oregon English Language Arts standards provided by Oregon Department of Education available at https://www.oregon.gov/ode/educator-resources/standards/ELA/Pages/ELAStandards.aspx.",
+            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Oregon English Language Arts standards provided by Oregon Department of Education available at https://www.oregon.gov/ode/educator-resources/standards/ela/pages/default.aspx.",
             "author": "Oregon Department of Education"
           },
           {
@@ -9752,7 +9752,7 @@
             "identifier": "d31a4b96-e5e9-590a-be35-1531a098bc7d",
             "adoptionStatus": "Adopted",
             "license": "https://creativecommons.org/licenses/by/4.0/",
-            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Utah Science standards provided by Utah State Board of Education available at https://www.schools.utah.gov/file/e5d886e2-19c3-45a5-8364-5bcb48a63097.",
+            "attributionStatement": "Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Utah Science standards provided by Utah State Board of Education available at https://www.schools.utah.gov/curr/englishlanguagearts/.",
             "author": "Utah State Board of Education"
           },
           {

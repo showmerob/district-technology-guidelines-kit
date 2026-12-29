@@ -24,7 +24,7 @@
 ### K-12 AI Guidance
 
 - **Status:** policy or law
-- **Title:** [Idaho Code Title 33 Ch. 70 + Generative AI in Education Framework](https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title33/T33CH70.pdf)
+- **Title:** [Idaho Code Title 33 Ch. 69 (33-6901 and 33-6902) + Generative AI in Education Framework](https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH69/SECT33-6901/)
 - **Issuing agency:** Idaho Legislature; Idaho Dept. of Education
 - **Publication date:** 2026-08
 - **Last verified (K-12 AI Policy Tracker):** 2026-10-28
@@ -124,7 +124,7 @@ No matching statements found in current Learning Commons ELA or Social Studies f
 ## How to Use This in Your District
 
 - [ ] Open [Idaho's official Computer Science standards](https://www.sde.idaho.gov/wp-content/uploads/2025/08/ICS-Computer-Science-Standards.pdf) and confirm the current adoption year (listed in public summaries as **2024**) and any grade-band course requirements.
-- [ ] Review Idaho's K-12 AI guidance ([Idaho Code Title 33 Ch. 70 + Generative AI in Education Framework](https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title33/T33CH70.pdf), status: **policy or law**) and verify whether newer guidance or statutes were issued after 2026-10-28.
+- [ ] Review Idaho's K-12 AI guidance ([Idaho Code Title 33 Ch. 69 (33-6901 and 33-6902) + Generative AI in Education Framework](https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH69/SECT33-6901/), status: **policy or law**) and verify whether newer guidance or statutes were issued after 2026-10-28.
 - [ ] Customize grade-band levels and local district placeholders in `data/levels.json` and `data/crosswalk.json` (see [Customize This Kit](../../CUSTOMIZE.md)).
 - [ ] Pair the matched ELA and Social Studies standards above with [Staff Guidelines](../staff-guidelines.md), [Student Guidelines](../student-guidelines.md), [Daily Use and Screen-Time Crosswalk](../screen-time-by-grade-band.md), and the [K-12 Scope and Sequence](../scope-and-sequence.md).
 - [ ] Share per-level [Quick-Reference Cards](../index.md) and [Family One-Pagers](../family-faq.md) as part of board adoption ([Board Policy Template](../board-policy-template.md) and [Implementation Roadmap](../implementation-roadmap.md)).
@@ -135,10 +135,10 @@ No matching statements found in current Learning Commons ELA or Social Studies f
 
 ### Learning Commons Framework Attributions
 
-- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho English Language Arts standards provided by Idaho State Department of Education, available at https://www.sde.idaho.gov/topics/admin-rules/files/negotiated-rulemaking/Idaho-K-12-State-Standards-for-ELA-Literacy.pdf.
-- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Social Studies standards provided by Idaho State Department of Education available at https://sde.idaho.gov/academic/shared/social-studies/ICS-Social-Studies.pdf.
-- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Mathematics standards provided by Idaho State Department of Education available at https://www.sde.idaho.gov/topics/admin-rules/files/negotiated-rulemaking/Idaho-K-12-State-Standards-for-Mathematics.pdf.
-- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Science standards provided by Idaho State Department of Education available at https://www.sde.idaho.gov/academic/shared/science/ics-science-legislative.pdf.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho English Language Arts standards provided by Idaho State Department of Education, available at https://www.sde.idaho.gov/academic/standards/.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Social Studies standards provided by Idaho State Department of Education available at https://www.sde.idaho.gov/academic/standards/.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Mathematics standards provided by Idaho State Department of Education available at https://www.sde.idaho.gov/academic/standards/.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Science standards provided by Idaho State Department of Education available at https://www.sde.idaho.gov/academic/standards/.
 
 ### Additional Data Sources
 

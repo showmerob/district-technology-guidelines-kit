@@ -136,7 +136,7 @@ No matching statements found in current Learning Commons ELA or Social Studies f
 
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. New Jersey English Language Arts standards provided by New Jersey Department of Education available at https://www.nj.gov/education/standards/ela/2023/.
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. New Jersey Social Studies standards provided by New Jersey Department of Education available at https://www.nj.gov/education/standards/socst/docs/2020NJSLS-SS_by_GradeBand.pdf.
-- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. New Jersey Mathematics standards provided by New Jersey Department of Education available at https://www.nj.gov/education/standards/math/Docs/2016NJSLS-M_K-12.pdf.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. New Jersey Mathematics standards provided by New Jersey Department of Education available at https://www.nj.gov/education/standards/math/.
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. New Jersey Science standards provided by New Jersey Department of Education available at https://www.nj.gov/education/standards/science/Docs/NJSLS-Science_K-12.pdf.
 
 ### Additional Data Sources

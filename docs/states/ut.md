@@ -137,7 +137,7 @@ No matching statements found in current Learning Commons ELA or Social Studies f
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Utah English Language Arts standards provided by Utah State Board of Education available at https://www.schools.utah.gov/curr/englishlanguagearts/_elaresources_/-English%20Language%20Arts%20Standards.pdf.
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Utah Social Studies standards provided by Utah State Board of Education available at https://www.schools.utah.gov/curr/socialstudies.
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Utah Mathematics standards provided by Utah State Board of Education available at https://www.uen.org/core/downloadPDF.do?courseNumber=5630.
-- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Utah Science standards provided by Utah State Board of Education available at https://www.schools.utah.gov/file/e5d886e2-19c3-45a5-8364-5bcb48a63097.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Utah Science standards provided by Utah State Board of Education available at https://www.schools.utah.gov/curr/englishlanguagearts/.
 
 ### Additional Data Sources
 

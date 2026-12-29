@@ -135,9 +135,9 @@ No matching statements found in current Learning Commons ELA or Social Studies f
 ### Learning Commons Framework Attributions
 
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Montana English Language Arts standards provided by Montana Office of Public Instruction available at https://opi.mt.gov/Educators/Teaching-Learning/K-12-Content-Standards/English-Language-Arts-Literacy-Standards#97822720-montana-ela-standards.
-- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Montana Social Studies standards provided by the Montana Office of Public Instruction available at https://opi.mt.gov/LinkClick.aspx?fileticket=H__-zd2JtZA%3d&portalid=182.
-- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Montana Mathematics standards provided by Montana Office of Public Instruction available at https://opi.mt.gov/LinkClick.aspx?fileticket=LX4xH9yw3jg%3d&portalid=182.
-- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Montana Science standards provided by the Montana Office of Public Instruction available at https://opi.mt.gov/LinkClick.aspx?fileticket=qHA5q8j-oGw%3d&portalid=182.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Montana Social Studies standards provided by the Montana Office of Public Instruction available at https://opi.mt.gov/Academic-Outcomes/Content-Standards/.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Montana Mathematics standards provided by Montana Office of Public Instruction available at https://opi.mt.gov/Academic-Outcomes/Content-Standards/.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Montana Science standards provided by the Montana Office of Public Instruction available at https://opi.mt.gov/Academic-Outcomes/Content-Standards/.
 
 ### Additional Data Sources
 
