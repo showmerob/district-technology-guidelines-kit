@@ -1,5 +1,7 @@
 # District Technology Guidelines Kit
 
+This kit compiles existing research and practitioner guidance into repeatable school processes.
+
 An open-source, district-neutral K-12 technology guidelines kit built for real schools. It brings together five leveled K-12 grade bands framed around rhythms and proportions rather than stopwatch minute caps, separate staff and student guidelines across nine named technology domains, a skills-grid K-12 scope and sequence, printable quick-reference cards, per-level family one-pagers, student AI intention cards, a standards crosswalk, and school board policy templates.
 
 This kit is a sibling to the District AI Guidelines Starter Kit, expanding the focus to all instructional and student technology while keeping expectations clear, purposeful, and locally adaptable.

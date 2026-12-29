@@ -135,7 +135,7 @@ No matching statements found in current Learning Commons ELA or Social Studies f
 ### Learning Commons Framework Attributions
 
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Illinois English Language Arts standards provided by Illinois State Board of Education available at https://www.isbe.net/Documents/ela-standards.pdf.
-- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Illinois Social Studies standards provided by Illinois State Board of Education available at https://drive.google.com/file/d/17GdPpFceW85Q0cQHgQtc7CV8jki9wRhU/view.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Illinois Social Studies standards provided by Illinois State Board of Education available at https://www.isbe.net/Pages/Learning-Standards.aspx.
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Illinois Mathematics standards provided by Illinois State Board of Education available at https://www.isbe.net/Documents/math-standards.pdf.
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Illinois Science standards provided by Illinois State Board of Education available at https://www.isbe.net/Documents/Il-Learning-Standards-Science.pdf.
 

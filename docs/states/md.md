@@ -136,7 +136,7 @@ No matching statements found in current Learning Commons ELA or Social Studies f
 
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Maryland English Language Arts standards provided by Maryland Department of Education available at http://marylandpublicschools.org/programs/Pages/ELA/index.aspx.
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Maryland Social Studies standards provided by Maryland Department of Education available at https://marylandpublicschools.org/about/pages/dcipl/index_fw.aspx.
-- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Maryland Mathematics standards provided by Maryland Department of Education available at http://marylandpublicschools.org/about/Pages/DCAA/Math/MCCRSM.aspx.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Maryland Mathematics standards provided by Maryland Department of Education available at https://msde.maryland.gov/academics/subjects/mathematics/mathematics-academic-standards.
 - Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Maryland Science standards provided by Maryland Department of Education.
 
 ### Additional Data Sources
