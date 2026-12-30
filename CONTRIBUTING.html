@@ -210,6 +210,7 @@
     <li><a class="page-toc-link" href="#how-to-suggest-changes">How to Suggest Changes</a></li>
 <li><a class="page-toc-link" href="#what-good-contributions-look-like">What Good Contributions Look Like</a></li>
 <li><a class="page-toc-link" href="#style-rules">Style Rules</a></li>
+<li><a class="page-toc-link" href="#google-docs-and-google-sheets-copies">Google Docs and Google Sheets Copies</a></li>
 <li><a class="page-toc-link" href="#license-agreement">License Agreement</a></li>
   </ul>
 </nav>
@@ -238,6 +239,10 @@
 <li><strong>Accessible by default.</strong> Provide meaningful <code>alt</code> text on images, text descriptions beneath every Mermaid diagram, and clear column headers in tables.</li>
 <li><strong>Keep printable cards to one page.</strong> If you edit a printable card layout or level copy, confirm the PDF and PNG still fit cleanly on one US Letter page.</li>
 </ol>
+<h2 id="google-docs-and-google-sheets-copies">Google Docs and Google Sheets Copies<a class="heading-anchor" href="#google-docs-and-google-sheets-copies" aria-label="Link to section: Google Docs and Google Sheets Copies">#</a></h2>
+<p>Template pages include a &quot;Make a Google Docs copy&quot; button. Each button opens the matching native Google Doc in the shared Google Drive folder <a href="https://drive.google.com/drive/folders/1jZ1i-xzju28hl9Fc5HghKKdTjDM1gt_P" rel="noopener">K-12 Toolkits Editable Templates<span class="external-indicator" aria-hidden="true">&#8599;</span><span class="sr-only"> (opens external site)</span></a>, where a visitor can save a personal copy.</p>
+<p>The mapping from each template to its Drive file ID lives in <code>data/google-drive-copies.json</code>, and <code>tools/build-site.mjs</code> reads it when it builds the pages.</p>
+<p>Keep the Drive copies in sync: whenever a template changes, update the matching Google Doc or Google Sheet in that folder (for example, upload the rebuilt Word or Excel file and replace the contents, keeping the same file so its ID and link stay the same). If a Drive file is replaced with a new ID, update <code>data/google-drive-copies.json</code> and rebuild the site with <code>node tools/build-site.mjs</code>.</p>
 <h2 id="license-agreement">License Agreement<a class="heading-anchor" href="#license-agreement" aria-label="Link to section: License Agreement">#</a></h2>
 <p>By submitting a contribution to this repository, you agree that your written content is licensed under CC BY 4.0 (see <a href="LICENSE-CONTENT.html">LICENSE-CONTENT.md</a>) and any code, templates, or HTML are licensed under the MIT License (see <a href="LICENSE">LICENSE</a>).</p>
 

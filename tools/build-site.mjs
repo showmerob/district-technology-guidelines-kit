@@ -81,6 +81,22 @@ function escapeHtml(str) {
     .replace(/"/g, "&quot;");
 }
 
+// Google Drive copies of the editable templates (data/google-drive-copies.json).
+// Each entry maps a template slug to the native Google Doc or Sheet that backs its
+// "Make a Google Docs copy" or "Make a Google Sheets copy" link.
+const GOOGLE_DRIVE_COPIES = (() => {
+  const file = path.join(ROOT, "data", "google-drive-copies.json");
+  if (!fs.existsSync(file)) return { docs: {}, sheets: {} };
+  return JSON.parse(fs.readFileSync(file, "utf8"));
+})();
+
+function googleDocsCopyButton(slug) {
+  const entry = GOOGLE_DRIVE_COPIES.docs && GOOGLE_DRIVE_COPIES.docs[slug];
+  if (!entry || !entry.id) return "";
+  const href = "https://docs.google.com/document/d/" + entry.id + "/copy";
+  return '<a class="btn btn-secondary" href="' + escapeAttr(href) + '" target="_blank" rel="noopener">Make a Google Docs copy</a>';
+}
+
 function escapeAttr(str) {
   return escapeHtml(str).replace(/'/g, "&#39;");
 }
@@ -1676,6 +1692,7 @@ function renderEditableActionBar(mdRelPath, currentHtmlPath) {
   <div class="editable-action-buttons">
     <a class="btn btn-primary" href="${escapeAttr(wordHref)}">Download Word (.docx)</a>
     <a class="btn btn-secondary" href="${escapeAttr(pdfHref)}">Download PDF</a>
+    ${googleDocsCopyButton(slug)}
     <button type="button" class="btn btn-secondary" data-copy-template="true">Copy text</button>
   </div>
   <details class="gdocs-disclosure">
