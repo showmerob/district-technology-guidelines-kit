@@ -6,6 +6,8 @@
   <span class="state-badge state-badge--ai-progress">AI Guidance: in development</span>
 </div>
 
+> **Reference page for your state:** This page shows how this kit connects to your state's standards and laws. The editable district templates are the same for every state. Start with [Start here in 15 minutes](../../start-here.md) or download the [Starter Word Kit (.zip)](../../downloads/district-technology-guidelines-kit-starter-word-kit.zip), then use this page to add your state's specific requirements.
+
 **Alignment status:** Aligned via Learning Commons (ELA and Social Studies digital and media literacy standards). Aligned via state published CS standards.
 
 [Back to all 50 states and DC](index.md)
@@ -124,7 +126,7 @@ No matching statements found in current Learning Commons ELA or Social Studies f
 
 - [ ] Open [South Carolina's official Computer Science standards](https://ed.sc.gov/instruction/standards/computer-science/standards/) and confirm the current adoption year (listed in public summaries as **2017**) and any grade-band course requirements.
 - [ ] Review South Carolina's K-12 AI guidance ([District AI guidance in development](https://ed.sc.gov/newsroom/school-district-memoranda-archive/artificial-intelligence-field-review/artificial-intelligence-field-review-memo/), status: **in development**) and verify whether newer guidance or statutes were issued after 2026-12-01.
-- [ ] Customize grade-band levels and local district placeholders in `data/levels.json` and `data/crosswalk.json` (see [Customize This Kit](../../CUSTOMIZE.md)).
+- [ ] Download the editable Word templates from [Start here in 15 minutes](../../start-here.md) or the [Starter Word Kit (.zip)](../../downloads/district-technology-guidelines-kit-starter-word-kit.zip), replace the plain-language `[Your ...]` blanks with your district's details, and add any South Carolina-specific requirements from this page. *(Optional for technical teams: you can also edit `data/levels.json` and `data/crosswalk.json` to rebuild the full website; see [Customize This Kit](../../CUSTOMIZE.md).)*
 - [ ] Pair the matched ELA and Social Studies standards above with [Staff Guidelines](../staff-guidelines.md), [Student Guidelines](../student-guidelines.md), [Daily Use and Screen-Time Crosswalk](../screen-time-by-grade-band.md), and the [K-12 Scope and Sequence](../scope-and-sequence.md).
 - [ ] Share per-level [Quick-Reference Cards](../index.md) and [Family One-Pagers](../family-faq.md) as part of board adoption ([Board Policy Template](../board-policy-template.md) and [Implementation Roadmap](../implementation-roadmap.md)).
 

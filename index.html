@@ -25,33 +25,33 @@
         <a class="header-link" href="docs/index.html">Guidelines</a>
         <a class="header-link" href="docs/screen-time-by-grade-band.html">Grade-Band Crosswalk</a>
         <a class="header-link" href="docs/states/index.html">State Alignment</a>
-        <a class="header-link" href="CUSTOMIZE.html">Customize</a>
-        <a class="header-link header-link-primary" href="docs/implementation-roadmap.html">Start here</a>
+        <a class="header-link" href="docs/using-with-ai-tools.html">AI Prompts</a>
+        <a class="header-link header-link-primary" href="start-here.html">Start here (15 min)</a>
       </nav>
     </div>
   </header>
 
   <main id="main-content" class="home-main">
     <section class="hero" aria-labelledby="hero-title">
-      <span class="hero-eyebrow">Open-Source K-12 District Resource</span>
+      <span class="hero-eyebrow">Open-Source K-12 District Resource | No GitHub Needed</span>
       <h1 id="hero-title">District Technology Guidelines Kit</h1>
       <p class="hero-promise">
-        Purpose before minutes. Build locally led K-12 technology guidelines grounded in developmental rhythms, nine clear domains, separate staff and student guides, per-level family one-pagers, and verified national standards.
+        Purpose before minutes. Build locally led K-12 technology guidelines grounded in developmental rhythms, nine clear domains, separate staff and student guides, per-level family one-pagers, and verified national standards. Download free editable Word copies or open them in Google Docs in minutes.
       </p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="docs/screen-time-by-grade-band.html">Explore Grade-Band Crosswalk</a>
+        <a class="btn btn-primary" href="start-here.html">Start Here in 15 Minutes</a>
+        <a class="btn btn-green" href="downloads/district-technology-guidelines-kit-starter-word-kit.zip">Download a Free Editable Copy (.zip)</a>
+        <a class="btn btn-secondary" href="docs/sample-staff-guidelines.html">See Completed Sample</a>
+        <a class="btn btn-secondary" href="printables/getting-started-checklist.pdf">One-Page Checklist (PDF)</a>
         <a class="btn btn-secondary" href="docs/states/index.html">State Alignment (50 States + DC)</a>
-        <a class="btn btn-secondary" href="docs/index.html">Guidelines Hub</a>
-        <a class="btn btn-secondary" href="docs/kansas-requirements.html">Kansas Spotlight</a>
-        <a class="btn btn-secondary" href="CUSTOMIZE.html">Swap in Your Levels</a>
         <a class="btn btn-secondary" href="docs/using-with-ai-tools.html">Use with AI Assistants</a>
       </div>
     </section>
 
     <section class="home-section" aria-labelledby="levels-heading">
-      <h2 id="levels-heading" class="section-heading">Five Single-Source K-12 Grade Bands</h2>
+      <h2 id="levels-heading" class="section-heading">Five K-12 Grade Bands Ready to Edit</h2>
       <p class="section-intro">
-        Every crosswalk table, staff guideline table, skills-grid column, quick-reference card, and family one-pager is generated from one configuration file (<code>data/levels.json</code>). Rename or re-band levels once and rebuild the entire kit.
+        Every crosswalk table, staff guideline table, skills-grid column, quick-reference card, and family one-pager is ready to download as editable Microsoft Word or PDF. Start with our default first document, <a href="docs/staff-guidelines.html">Staff Technology Guidelines</a>, or browse by grade band below.
       </p>
 
       <div class="level-cards-grid">
@@ -135,12 +135,12 @@
 
         <li class="step-card">
           <span class="step-num" aria-hidden="true">2</span>
-          <h3><a href="docs/index.html">2. Draft policy and plan</a></h3>
-          <p>Configure grade bands in <code>data/levels.json</code> and adapt staff tables, student guides, skills grid, and printable cards.</p>
+          <h3><a href="start-here.html">2. Draft policy and plan</a></h3>
+          <p>Download editable Word copies (or open them in Google Docs), fill in your district's blanks, and adapt staff tables, student guides, and family one-pagers.</p>
           <div class="step-card-links">
+            <a href="start-here.html">Start here (15 min)</a>
             <a href="docs/staff-guidelines.html">Staff guide</a>
             <a href="docs/student-guidelines.html">Student guide</a>
-            <a href="docs/scope-and-sequence.html">Skills grid</a>
             <a href="docs/using-with-ai-tools.html">Use with AI</a>
           </div>
         </li>
@@ -254,6 +254,16 @@
       </p>
 
       <div class="printables-grid">
+        <article class="printable-item" style="--lvl-color:#0F766E">
+          <h3>Getting Started Checklist</h3>
+          <p>One-page five-step roadmap to pick a first document, edit in Word or Google Docs, check your state page, review with stakeholders, and publish.</p>
+          <div class="printable-links">
+            <a class="chip-link" href="printables/getting-started-checklist.pdf">PDF</a>
+            <a class="chip-link" href="printables/getting-started-checklist.html">HTML</a>
+            <a class="chip-link" href="start-here.html">Start Here</a>
+          </div>
+        </article>
+
         <article class="printable-item" style="--lvl-color:#0F172A">
           <h3>Staff Quick Reference Card</h3>
           <p>Five-question quality test, active/transitional/passive frame, five grade-band rhythms, Assignment AI Levels 0 to 3, and incident steps.</p>
@@ -298,6 +308,20 @@
             <a class="chip-link" href="printables/student-ai-statement-card.html">Statement Card</a>
           </div>
         </article>
+      </div>
+    </section>
+
+    <section class="home-section" aria-labelledby="advanced-heading">
+      <h2 id="advanced-heading" class="section-heading">Advanced: For Technical Teams and GitHub Users</h2>
+      <div class="credits-card">
+        <p>
+          Most school district leaders should use the editable Word downloads and Google Docs path in <a href="start-here.html">Start here in 15 minutes</a>. If your district IT or web team wants to customize grade-band groupings once across the entire website and host your own copy, every table and card builds from <code>data/levels.json</code> and <code>data/crosswalk.json</code>.
+        </p>
+        <div class="printable-links">
+          <a class="chip-link" href="CUSTOMIZE.html">Customization Guide (JSON &amp; Placeholders)</a>
+          <a class="chip-link" href="tools/README.html">Build Scripts &amp; Generator Docs</a>
+          <a class="chip-link" href="CONTRIBUTING.html">Contributing</a>
+        </div>
       </div>
     </section>
 

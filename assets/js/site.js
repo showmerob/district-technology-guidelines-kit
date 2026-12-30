@@ -143,4 +143,117 @@
       }
     })(sortableContainers[s]);
   }
+
+  /* 5. Shared clipboard helper + friendly blank replacement */
+  var PLACEHOLDER_MAP = {
+    DISTRICT_NAME: "[Your district name]",
+    DISTRICT_SHORT_NAME: "[Short district name]",
+    SCHOOL_YEAR: "[School year]",
+    EFFECTIVE_DATE: "[Effective date]",
+    REVIEW_DATE: "[Annual review date]",
+    CONTACT_EMAIL: "[Contact email]",
+    PRIVACY_CONTACT_EMAIL: "[Privacy contact email]",
+    TECH_SUPPORT_URL: "[Tech support web address]",
+    APPROVED_TOOLS_URL: "[Approved tools web address]",
+    REPORTING_CHANNEL: "[Concern reporting form or contact]",
+    PARENTAL_CONTROLS_URL: "[Family controls and opt-out web address]",
+    BOARD_NAME: "[Board name]",
+    BOARD_POLICY_NUMBER: "[Policy number]",
+    PERSONAL_DEVICE_POLICY_NUMBER: "[Personal device policy number]",
+    BOARD_MEETING_DATE: "[Board meeting date]",
+    SUPERINTENDENT_NAME: "[Superintendent name]",
+    MEMO_AUTHOR_NAME: "[Memo author name and title]",
+    STATE_AGENCY_NAME: "[State education agency name]",
+    STUDENT_HANDBOOK_POLICY: "[Student handbook policy reference]",
+    EMPLOYEE_HANDBOOK_POLICY: "[Employee handbook policy reference]",
+    CONSULTATION_FAMILY_DATE: "[Family consultation date]",
+    CONSULTATION_STAFF_DATE: "[Staff review date]",
+    CONSULTATION_STUDENT_DATE: "[Student review date]",
+    LEGAL_REVIEW_DATE: "[Legal review date]"
+  };
+
+  function replaceFriendlyBlanks(text) {
+    return String(text || "")
+      .replace(/\{\{([A-Z0-9_]+)\}\}/g, function (_m, key) {
+        if (PLACEHOLDER_MAP[key]) return PLACEHOLDER_MAP[key];
+        return "[Your " + key.toLowerCase().replace(/_/g, " ") + "]";
+      })
+      .replace(/[\u2013\u2014]/g, "-");
+  }
+
+  function copyWithFeedback(text, button, doneLabel) {
+    var originalLabel = button.getAttribute("data-orig-label") || button.textContent.trim();
+    button.setAttribute("data-orig-label", originalLabel);
+
+    function showDone() {
+      button.textContent = doneLabel || "Copied!";
+      window.setTimeout(function () {
+        button.textContent = originalLabel;
+      }, 2200);
+    }
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(showDone, function () {
+        fallbackCopy(text, showDone);
+      });
+    } else {
+      fallbackCopy(text, showDone);
+    }
+  }
+
+  function fallbackCopy(text, onDone) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand("copy");
+    } catch (_err) {
+      // Ignore copy errors in restricted contexts
+    }
+    document.body.removeChild(ta);
+    if (onDone) onDone();
+  }
+
+  /* 6. Copy template plain text with friendly [Your ...] blanks */
+  var copyTemplateBtns = document.querySelectorAll("[data-copy-template]");
+  for (var ct = 0; ct < copyTemplateBtns.length; ct++) {
+    copyTemplateBtns[ct].addEventListener("click", function () {
+      var btn = this;
+      var titleEl = document.querySelector(".page-title");
+      var contentEl = document.querySelector(".doc-content");
+      if (!contentEl) return;
+
+      var clone = contentEl.cloneNode(true);
+      var removeSelectors = ".heading-anchor, .sr-only, .external-indicator, pre.mermaid, .diagram-noscript";
+      var toRemove = clone.querySelectorAll(removeSelectors);
+      for (var rm = 0; rm < toRemove.length; rm++) {
+        if (toRemove[rm].parentNode) {
+          toRemove[rm].parentNode.removeChild(toRemove[rm]);
+        }
+      }
+
+      var titleText = titleEl ? titleEl.textContent.trim() : "";
+      var bodyText = (clone.innerText || clone.textContent || "").replace(/\n{3,}/g, "\n\n").trim();
+      var fullText = replaceFriendlyBlanks((titleText ? titleText + "\n\n" : "") + bodyText);
+      copyWithFeedback(fullText, btn, "Copied!");
+    });
+  }
+
+  /* 7. Copy prompt code blocks on using-with-ai-tools.html */
+  var copyPromptBtns = document.querySelectorAll("[data-copy-prompt]");
+  for (var cp = 0; cp < copyPromptBtns.length; cp++) {
+    copyPromptBtns[cp].addEventListener("click", function () {
+      var btn = this;
+      var block = btn.closest(".prompt-block");
+      if (!block) return;
+      var codeEl = block.querySelector("pre code");
+      if (!codeEl) return;
+      var promptText = (codeEl.textContent || "").trim();
+      copyWithFeedback(promptText, btn, "Copied!");
+    });
+  }
 })();

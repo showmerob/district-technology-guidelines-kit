@@ -47,8 +47,25 @@ const WIDE_PAGES = new Set([
   "docs/standards-crosswalk.md",
   "docs/scope-and-sequence.md",
   "docs/staff-guidelines.md",
+  "docs/sample-staff-guidelines.md",
   "docs/kansas-requirements.md"
 ]);
+
+const CORE_TEMPLATE_SLUGS = {
+  "docs/staff-guidelines.md": "staff-guidelines",
+  "docs/student-guidelines.md": "student-guidelines",
+  "docs/family-faq.md": "family-faq",
+  "docs/board-policy-template.md": "board-policy-template",
+  "docs/board-memo-template.md": "board-memo-template",
+  "docs/scope-and-sequence.md": "scope-and-sequence",
+  "docs/screen-time-by-grade-band.md": "screen-time-by-grade-band",
+  "docs/implementation-roadmap.md": "implementation-roadmap",
+  "docs/family-guide-kindergarten.md": "family-guide-kindergarten",
+  "docs/family-guide-grades-1-2.md": "family-guide-grades-1-2",
+  "docs/family-guide-grades-3-5.md": "family-guide-grades-3-5",
+  "docs/family-guide-grades-6-8.md": "family-guide-grades-6-8",
+  "docs/family-guide-grades-9-12.md": "family-guide-grades-9-12"
+};
 
 const CALLOUT_ICONS = {
   "callout-note": '<svg class="callout-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>',
@@ -1189,6 +1206,177 @@ ${PRINTABLE_BASE_CSS}
   fs.writeFileSync(path.join(ROOT, stFile), stHtml, "utf8");
   generated.push(stFile);
 
+  // 5. One-Page Getting Started Checklist (5 steps on 1 US Letter page)
+  const checkFile = "printables/getting-started-checklist.html";
+  const checkHtml = `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Getting Started Checklist | ${KIT_NAME}</title>
+  <style>
+    :root { --accent: #0F766E; --accent-bg: #F0FDFA; --accent-border: #99F6E4; }
+${PRINTABLE_BASE_CSS}
+    @page { size: letter portrait; margin: 0.32in; }
+    body { font-size: 9.8pt; line-height: 1.26; }
+    @media print { .page { min-height: 10.1in; } }
+    .card-header { padding: 11px 16px; }
+    h1 { font-size: 17.5pt; }
+    .stripe { margin-bottom: 9px; }
+    .step-card-p {
+      border: 1.5px solid #CBD5E1;
+      border-left: 6px solid var(--step-accent, #0F766E);
+      border-radius: 8px;
+      padding: 8px 12px;
+      background: #FFFFFF;
+      display: grid;
+      grid-template-columns: 34px 1fr;
+      gap: 10px;
+      align-items: start;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .step-num-badge {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: var(--step-accent, #0F766E);
+      color: #FFFFFF;
+      font-size: 11pt;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+    .step-title {
+      font-size: 10.6pt;
+      font-weight: 800;
+      color: var(--step-accent, #0F766E);
+      margin-bottom: 3px;
+    }
+    .check-items {
+      list-style: none;
+      padding-left: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      font-size: 9.3pt;
+      color: #1E293B;
+    }
+    .check-items li {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+    }
+    .cbox {
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      border: 1.5px solid #475569;
+      border-radius: 2px;
+      flex-shrink: 0;
+      margin-top: 2px;
+      background: #FFFFFF;
+    }
+    .quick-tip-bar {
+      border: 1.5px solid #99F6E4;
+      background: #F0FDFA;
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 9pt;
+      color: #1E293B;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="card-header">
+      <div>
+        <span class="badge">One-Page District Action Guide | No GitHub Needed</span>
+        <h1>Getting Started Checklist</h1>
+        <div class="meta">${KIT_NAME} | From First Download to District Launch</div>
+      </div>
+      <div class="tagline-box"><strong>15-Minute First Step:</strong><br>Download one Word file, fill in the [Your ...] blanks, and share with your team.</div>
+    </header>
+    <div class="stripe" aria-hidden="true"></div>
+
+    <main style="gap:8px">
+      <section class="step-card-p" style="--step-accent:#0F766E">
+        <div class="step-num-badge">1</div>
+        <div>
+          <div class="step-title">Pick Your First Document</div>
+          <ul class="check-items">
+            <li><span class="cbox" aria-hidden="true"></span><span><strong>Default first document:</strong> Start with <strong>Staff Technology Guidelines</strong> (covers all 9 domains, K-12 rhythms, and AI rules).</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span>Or pick by immediate need: Board Policy Template, Family FAQ, Student Guidelines, or K-12 Scope and Sequence.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span>Scan the <strong>Completed Sample (Oak Ridge Public Schools)</strong> to see how a finished district copy looks.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="step-card-p" style="--step-accent:#1D4ED8">
+        <div class="step-num-badge">2</div>
+        <div>
+          <div class="step-title">Download and Edit (Microsoft Word or Google Docs)</div>
+          <ul class="check-items">
+            <li><span class="cbox" aria-hidden="true"></span><span>Download a single <strong>Word (.docx)</strong> file or grab all 13 templates in the <strong>Starter Word Kit (.zip)</strong>.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span><strong>Using Google Docs?</strong> Upload the .docx file to Google Drive, right-click it, and choose <strong>Open with &gt; Google Docs</strong>.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span>Replace every highlighted <strong>[Your ...]</strong> blank and confirm items labeled <strong>Kit default (set locally)</strong> for your schools.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="step-card-p" style="--step-accent:#92400E">
+        <div class="step-num-badge">3</div>
+        <div>
+          <div class="step-title">Check Your State's Reference Page</div>
+          <ul class="check-items">
+            <li><span class="cbox" aria-hidden="true"></span><span>The editable templates are identical for every state; open your state's alignment page (all 50 states + DC) to add local rules.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span>Confirm your state's Computer Science standards, K-12 AI guidance, personal device laws, and state submission deadlines.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span>Keep the <strong>IEP, Section 504, English learner, and medical access exception</strong> intact in every draft.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="step-card-p" style="--step-accent:#6D28D9">
+        <div class="step-num-badge">4</div>
+        <div>
+          <div class="step-title">Review with Stakeholders and Legal Counsel</div>
+          <ul class="check-items">
+            <li><span class="cbox" aria-hidden="true"></span><span>Walk drafts past grade-band teachers, library media, counselors, special education/EL leads, families, and secondary students.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span>Have district legal counsel and your board policy service review the Board Policy Template before first reading.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span><em>Optional AI drafting assist:</em> Use only a district-approved AI account, never upload student or staff PII, and review every word.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="step-card-p" style="--step-accent:#166534">
+        <div class="step-num-badge">5</div>
+        <div>
+          <div class="step-title">Publish, Engage Families, and Set Annual Review</div>
+          <ul class="check-items">
+            <li><span class="cbox" aria-hidden="true"></span><span>Post adopted policy, plan, approved tools list, and translated per-level Family One-Pagers on your district website.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span>Print classroom Quick-Reference Cards and Student AI Cards; add parent acknowledgment and opt-out steps to device checkout.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span>Put an annual review date on your district and board calendar to revisit tools, family feedback, and state updates.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="quick-tip-bar">
+        <strong>District Quick Notes:</strong> Target launch date: ___________________ | Lead coordinator: _________________________ | Legal review date: ___________________
+      </section>
+    </main>
+
+    <footer class="card-footer">
+      <div>${KIT_NAME} | Open-source content licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</div>
+      <div>Start online: start-here.html | All 50 states + DC: docs/states/index.html</div>
+    </footer>
+  </div>
+</body>
+</html>`;
+  fs.writeFileSync(path.join(ROOT, checkFile), checkHtml, "utf8");
+  generated.push(checkFile);
+
   return generated;
 }
 
@@ -1197,7 +1385,7 @@ ${PRINTABLE_BASE_CSS}
  * ========================================================================== */
 
 function listMarkdownFiles() {
-  const topLevel = ["README.md", "CUSTOMIZE.md", "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE-CONTENT.md", "tools/README.md"];
+  const topLevel = ["start-here.md", "README.md", "CUSTOMIZE.md", "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE-CONTENT.md", "tools/README.md"];
   const found = [];
 
   for (const name of topLevel) {
@@ -1230,11 +1418,13 @@ function buildNavGroups(levels) {
       title: "Start here",
       tone: "primary",
       items: [
+        { label: "Start here in 15 minutes", href: "start-here.html" },
         { label: "Home", href: "index.html" },
         { label: "About this kit", href: "README.html" },
         { label: "Guidelines hub", href: "docs/index.html" },
-        { label: "Customize levels & placeholders", href: "CUSTOMIZE.html" },
-        { label: "Use with AI assistants", href: "docs/using-with-ai-tools.html" }
+        { label: "Completed sample (Oak Ridge)", href: "docs/sample-staff-guidelines.html" },
+        { label: "Use with AI assistants", href: "docs/using-with-ai-tools.html" },
+        { label: "Customize levels & placeholders", href: "CUSTOMIZE.html" }
       ]
     },
     {
@@ -1304,10 +1494,12 @@ function buildNavGroups(levels) {
 
 function buildPagerOrder(levels) {
   return [
+    { href: "start-here.html", label: "Start here in 15 minutes" },
     { href: "README.html", label: "About this kit" },
     { href: "docs/index.html", label: "Guidelines hub" },
     { href: "docs/screen-time-by-grade-band.html", label: "Daily use & screen-time crosswalk" },
     { href: "docs/staff-guidelines.html", label: "Staff guidelines" },
+    { href: "docs/sample-staff-guidelines.html", label: "Completed sample (Oak Ridge)" },
     { href: "docs/student-guidelines.html", label: "Student guidelines" },
     { href: "docs/student-ai-cards.html", label: "Student AI cards" },
     { href: "docs/scope-and-sequence.html", label: "K-12 scope and sequence" },
@@ -1470,6 +1662,33 @@ function renderPager(currentHtmlPath, pagerOrder) {
   return `<nav class="pager" aria-label="Page pagination">\n${prevHtml}\n${nextHtml}\n</nav>`;
 }
 
+function renderEditableActionBar(mdRelPath, currentHtmlPath) {
+  const slug = CORE_TEMPLATE_SLUGS[mdRelPath];
+  if (!slug) return "";
+  const wordHref = relHref(currentHtmlPath, `downloads/word/${slug}.docx`);
+  const pdfHref = relHref(currentHtmlPath, `downloads/pdf/${slug}.pdf`);
+
+  return `<section class="editable-action-bar" aria-label="Get an editable copy">
+  <div class="editable-action-bar-head">
+    <span class="editable-action-eyebrow">Get an editable copy</span>
+    <span class="editable-action-sub">Plain-language <code>[Your ...]</code> blanks ready for Word or Google Docs.</span>
+  </div>
+  <div class="editable-action-buttons">
+    <a class="btn btn-primary" href="${escapeAttr(wordHref)}">Download Word (.docx)</a>
+    <a class="btn btn-secondary" href="${escapeAttr(pdfHref)}">Download PDF</a>
+    <button type="button" class="btn btn-secondary" data-copy-template="true">Copy text</button>
+  </div>
+  <details class="gdocs-disclosure">
+    <summary>Open in Google Docs</summary>
+    <ol>
+      <li>Click <strong>Download Word (.docx)</strong> above.</li>
+      <li>Upload the downloaded file to Google Drive.</li>
+      <li>Right-click the file in Google Drive and choose <strong>Open with &gt; Google Docs</strong> to get your own editable copy.</li>
+    </ol>
+  </details>
+</section>`;
+}
+
 function renderPrintablePanel(mdRelPath, currentHtmlPath) {
   const base = path.posix.basename(mdRelPath, ".md");
   if (!base.startsWith("quick-reference-") && !base.startsWith("family-guide-")) {
@@ -1526,8 +1745,8 @@ function classifyCallout(blockquoteInnerHtml) {
   if (!match) return null;
   const lead = match[1].trim();
   if (/important|warning|caution|not legal advice|danger|alert/i.test(lead)) return "callout-warning";
-  if (/attribution|copyright|independence|credit/i.test(lead)) return "callout-attribution";
-  if (/^(?:note|summary|key takeaway|tip|why|curriculum|access|reminder)\b/i.test(lead)) return "callout-note";
+  if (/attribution|copyright|independence|credit|completed sample/i.test(lead)) return "callout-attribution";
+  if (/^(?:note|summary|key takeaway|tip|why|curriculum|access|reminder|reference|prefer to download)\b/i.test(lead)) return "callout-note";
   return null;
 }
 
@@ -1667,6 +1886,9 @@ function convertMarkdownPage(mdRelPath, navGroups, pagerOrder, levels, crosswalk
         }
         const safeCode = escaped ? code : escapeHtml(code.replace(/\n$/, "") + "\n");
         const cls = lang ? ` class="language-${escapeAttr(lang)}"` : "";
+        if (mdRelPath === "docs/using-with-ai-tools.md") {
+          return `<div class="prompt-block">\n<div class="prompt-block-bar"><span class="prompt-block-label">Copy-paste prompt</span><button type="button" class="prompt-copy-btn" data-copy-prompt="true">Copy prompt</button></div>\n<pre><code${cls}>${safeCode}</code></pre>\n</div>\n`;
+        }
         return `<pre><code${cls}>${safeCode}</code></pre>\n`;
       },
 
@@ -1750,6 +1972,7 @@ function convertMarkdownPage(mdRelPath, navGroups, pagerOrder, levels, crosswalk
   const navHtml = renderNavHtml(navGroups, outHtmlPath);
   const breadcrumbsHtml = renderBreadcrumbs(outHtmlPath, navCtx, pageTitlePlain);
   const journeyHtml = renderJourneyBlock(mdRelPath, navCtx);
+  const editableActionBarHtml = renderEditableActionBar(mdRelPath, outHtmlPath);
   const printablePanelHtml = renderPrintablePanel(mdRelPath, outHtmlPath);
   const pageTocHtml = renderPageToc(tocItems);
   const pagerHtml = renderPager(outHtmlPath, pagerOrder);
@@ -1782,7 +2005,8 @@ function convertMarkdownPage(mdRelPath, navGroups, pagerOrder, levels, crosswalk
         <a class="header-link" href="${escapeAttr(homeHref)}">Home</a>
         <a class="header-link" href="${escapeAttr(relHref(outHtmlPath, "docs/screen-time-by-grade-band.html"))}">Crosswalk</a>
         <a class="header-link" href="${escapeAttr(relHref(outHtmlPath, "docs/states/index.html"))}">States</a>
-        <a class="header-link" href="${escapeAttr(relHref(outHtmlPath, "CUSTOMIZE.html"))}">Customize</a>
+        <a class="header-link" href="${escapeAttr(relHref(outHtmlPath, "docs/using-with-ai-tools.html"))}">AI Prompts</a>
+        <a class="header-link header-link-primary" href="${escapeAttr(relHref(outHtmlPath, "start-here.html"))}">Start here (15 min)</a>
       </div>
     </div>
   </header>
@@ -1812,6 +2036,7 @@ ${navHtml}
           ${journeyHtml}
           <h1 class="page-title">${pageTitleHtml}</h1>
         </div>
+        ${editableActionBarHtml}
         ${printablePanelHtml}
         ${pageTocHtml}
         <div class="doc-content">

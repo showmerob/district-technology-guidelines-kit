@@ -264,6 +264,8 @@ function generateStatesIndexMd(statesData, levels) {
 
   return `# State Alignment: All 50 States and DC
 
+> **Reference section for your state:** These pages show how this kit connects to your state's standards and laws. The editable district templates are the same for every state. Start with [Start here in 15 minutes](../../start-here.md) or download the [Starter Word Kit (.zip)](../../downloads/district-technology-guidelines-kit-starter-word-kit.zip), then open your state below to add state-specific requirements.
+
 Use this section to connect the District Technology Guidelines Kit to your state's published standards and K-12 AI guidance. Every jurisdiction page maps this kit's five grade-band levels (${levelSummaryList}) to related state English Language Arts and Social Studies standards, links to your state's official Computer Science standards page, and surfaces current K-12 AI policy or guidance.
 
 > **Note: How this alignment works**
@@ -499,7 +501,7 @@ function generateStatePageMd(state, statesData, crosswalkData, levels) {
       ? `- [ ] Open [${state.name}'s official Computer Science standards](${cs.source_url}) and confirm the current adoption year (listed in public summaries as **${csYearText}**) and any grade-band course requirements.`
       : `- [ ] Because no statewide CS standard was found for ${state.name}, review the [state agency page](${cs.source_url}) for any local guidance or draft updates, and anchor local CS expectations to ISTE or CSTA benchmarks alongside [Standards Crosswalk](../standards-crosswalk.md).`,
     `- [ ] Review ${state.name}'s K-12 AI guidance ([${sanitizeMdInline(ai.title)}](${ai.source_url}), status: **${ai.status}**) and verify whether newer guidance or statutes were issued after ${ai.last_verified}.`,
-    `- [ ] Customize grade-band levels and local district placeholders in \`data/levels.json\` and \`data/crosswalk.json\` (see [Customize This Kit](../../CUSTOMIZE.md)).`,
+    `- [ ] Download the editable Word templates from [Start here in 15 minutes](../../start-here.md) or the [Starter Word Kit (.zip)](../../downloads/district-technology-guidelines-kit-starter-word-kit.zip), replace the plain-language \`[Your ...]\` blanks with your district's details, and add any ${state.name}-specific requirements from this page. *(Optional for technical teams: you can also edit \`data/levels.json\` and \`data/crosswalk.json\` to rebuild the full website; see [Customize This Kit](../../CUSTOMIZE.md).)*`,
     `- [ ] Pair the matched ELA and Social Studies standards above with [Staff Guidelines](../staff-guidelines.md), [Student Guidelines](../student-guidelines.md), [Daily Use and Screen-Time Crosswalk](../screen-time-by-grade-band.md), and the [K-12 Scope and Sequence](../scope-and-sequence.md).`,
     `- [ ] Share per-level [Quick-Reference Cards](../index.md) and [Family One-Pagers](../family-faq.md) as part of board adoption ([Board Policy Template](../board-policy-template.md) and [Implementation Roadmap](../implementation-roadmap.md)).`
   ];
@@ -529,6 +531,8 @@ function generateStatePageMd(state, statesData, crosswalkData, levels) {
   <span class="state-badge ${csBadgeCls}">${escapeHtml(csBadgeText)}</span>
   <span class="state-badge ${aiBadgeCls}">AI Guidance: ${escapeHtml(ai.status)}</span>
 </div>
+
+> **Reference page for your state:** This page shows how this kit connects to your state's standards and laws. The editable district templates are the same for every state. Start with [Start here in 15 minutes](../../start-here.md) or download the [Starter Word Kit (.zip)](../../downloads/district-technology-guidelines-kit-starter-word-kit.zip), then use this page to add your state's specific requirements.
 
 **Alignment status:** ${honestStatusLine}
 

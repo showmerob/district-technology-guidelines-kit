@@ -47,6 +47,64 @@ Keep these checks in every review pass:
 - Confirm that statutory dates, policy numbers, and access exceptions (such as IEP, Section 504, English learner, and medical accommodations) were not altered or omitted.
 - Confirm that no citation, statute number, or statistic was invented.
 
+## Quick-Start Prompt Pack (5 Minutes)
+
+You do **not** need to read this entire guide before trying your first draft. (And if you prefer not to use AI at all, visit [Start here in 15 minutes](../start-here.md) to download and edit the Word templates directly.)
+
+**Step 1 (Download the files in one click):** Grab the [AI Prompt Bundle (.zip)](../downloads/district-technology-guidelines-kit-ai-prompt-bundle.zip). It contains all 13 core district templates as ready-to-upload text/Markdown files plus a plain-text `README-AI-PROMPTS.txt` file with privacy reminders and these prompts.
+
+**Step 2 (Upload and paste one prompt below):** Unzip the bundle, upload 1 to 3 relevant files to your district-approved AI assistant (no student or staff PII), and copy one of the four quick prompts below.
+
+### Quick Prompt 1: Customize Staff Technology Guidelines
+
+```text
+Using ONLY the uploaded staff-guidelines.md file, tailor a plain-language Staff Technology Guidelines draft for our school district.
+
+Our local context (no student or staff names):
+- State: [Your state]
+- Grade-band setup: [e.g., K, 1-2, 3-5, 6-8, 9-12 or your local building groupings]
+- Device setup: [e.g., shared carts K-5, school-day laptops 6-8, take-home 9-12]
+
+Keep all [Your ...] blanks intact, preserve the IEP/504/EL/medical access exception, list any local choices our team must still confirm, and never invent laws, citations, or statistics.
+```
+
+### Quick Prompt 2: Tailor a One-Page Family Guide
+
+```text
+Using ONLY the uploaded family-guide file for our target grade band, adapt this into a warm, one-page handout families can read in 2 minutes.
+
+Our local context (no PII):
+- Target grade band: [e.g., Grades 3-5]
+- Take-home device rule for this band: [e.g., devices stay at school overnight]
+
+Keep the six one-pager headings intact, keep all [Your ...] blanks intact, use plain everyday language suitable for translation, and flag any items our district needs to confirm.
+```
+
+### Quick Prompt 3: Check Our Existing Draft Against the Kit and Our State
+
+```text
+Using ONLY the uploaded kit templates and our state's alignment page, compare our anonymized local draft pasted below against the nine technology domains and our state's requirements.
+
+Return a short table showing: (1) Domain or Requirement, (2) Status (Covered, Partial, or Missing), and (3) One concrete fix we should review with our team and legal counsel. Do not invent laws or citations.
+
+[Paste your anonymized local draft here with all personal names removed.]
+```
+
+### Quick Prompt 4: Draft a Short Board Summary Memo
+
+```text
+Using ONLY the uploaded board-memo-template.md and board-policy-template.md files, draft a concise two-page superintendent memo introducing our proposed Instructional Technology Policy to the school board.
+
+Our local context (no PII):
+- State: [Your state]
+- Target board vote date: [Month and year]
+- Stakeholder input planned: [e.g., parent survey, teacher workgroup, legal review]
+
+Keep all [Your ...] blanks intact, include a short Legal Counsel Review checklist at the end, and flag anything our leadership team must verify directly.
+```
+
+*Want tool-by-tool setup steps (Gemini, NotebookLM, ChatGPT, Claude, Copilot) or more detailed prompts? Keep reading below.*
+
 ## Which Files to Load
 
 Most AI assistants produce much better drafts when you give them **3 to 6 focused files** for the task at hand rather than uploading the entire repository at once.

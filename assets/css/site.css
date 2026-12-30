@@ -1151,6 +1151,132 @@ figure.diagram {
 }
 
 /* Quick-reference print-ready card panel */
+.editable-action-bar {
+  margin: 0 0 1.5rem;
+  padding: 1rem 1.2rem;
+  background: var(--color-primary-bg);
+  border: 1.5px solid var(--color-primary-border);
+  border-left: 5px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.editable-action-bar-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.editable-action-eyebrow {
+  font-size: 0.92rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-primary);
+}
+
+.editable-action-sub {
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+.editable-action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.gdocs-disclosure {
+  margin-top: 0.8rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--color-primary-border);
+  font-size: 0.92rem;
+}
+
+.gdocs-disclosure summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 36px;
+}
+
+.gdocs-disclosure summary:hover {
+  text-decoration: underline;
+}
+
+.gdocs-disclosure ol {
+  margin: 0.5rem 0 0.15rem;
+  padding-left: 1.35rem;
+  color: var(--color-text);
+}
+
+.gdocs-disclosure li {
+  margin-bottom: 0.25rem;
+}
+
+/* Copyable prompt code blocks (docs/using-with-ai-tools.html) */
+.prompt-block {
+  margin: 1.15rem 0 1.45rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: #F1F5F9;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.prompt-block-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.45rem 0.85rem;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border-soft);
+}
+
+.prompt-block-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-muted);
+}
+
+.prompt-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 0.28rem 0.8rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--color-primary);
+  background: var(--color-primary-bg);
+  color: var(--color-primary);
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.prompt-copy-btn:hover {
+  background: var(--color-primary);
+  color: #FFFFFF;
+}
+
+.prompt-block pre {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: #F8FAFC;
+}
+
 .printable-card-panel {
   display: grid;
   grid-template-columns: 1fr;
@@ -2190,6 +2316,9 @@ th[aria-sort="descending"] .sort-indicator {
   .breadcrumbs,
   .journey-bar,
   .page-toc,
+  .editable-action-bar,
+  .prompt-block-bar,
+  .prompt-copy-btn,
   .printable-card-panel,
   .pager,
   .site-footer,

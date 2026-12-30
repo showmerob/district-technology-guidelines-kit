@@ -6,6 +6,8 @@
   <span class="state-badge state-badge--ai-guidance">AI Guidance: official guidance issued (staff model policy)</span>
 </div>
 
+> **Reference page for your state:** This page shows how this kit connects to your state's standards and laws. The editable district templates are the same for every state. Start with [Start here in 15 minutes](../../start-here.md) or download the [Starter Word Kit (.zip)](../../downloads/district-technology-guidelines-kit-starter-word-kit.zip), then use this page to add your state's specific requirements.
+
 **Alignment status:** Aligned via Learning Commons (ELA and Social Studies digital and media literacy standards). No statewide CS standard found.
 
 [Back to all 50 states and DC](index.md)
@@ -128,7 +130,7 @@ Matched **1** related statement(s) across K-12. Mapped kit pages: [Staff Guideli
 
 - [ ] Because no statewide CS standard was found for District of Columbia, review the [state agency page](https://osse.dc.gov/page/science-stem) for any local guidance or draft updates, and anchor local CS expectations to ISTE or CSTA benchmarks alongside [Standards Crosswalk](../standards-crosswalk.md).
 - [ ] Review District of Columbia's K-12 AI guidance ([Model LEA AI Policy for Staff Use](https://osse.dc.gov/release/osse-releases-ai-model-policy-guide-responsible-staff-use-schools), status: **official guidance issued (staff model policy)**) and verify whether newer guidance or statutes were issued after 2026-10-19.
-- [ ] Customize grade-band levels and local district placeholders in `data/levels.json` and `data/crosswalk.json` (see [Customize This Kit](../../CUSTOMIZE.md)).
+- [ ] Download the editable Word templates from [Start here in 15 minutes](../../start-here.md) or the [Starter Word Kit (.zip)](../../downloads/district-technology-guidelines-kit-starter-word-kit.zip), replace the plain-language `[Your ...]` blanks with your district's details, and add any District of Columbia-specific requirements from this page. *(Optional for technical teams: you can also edit `data/levels.json` and `data/crosswalk.json` to rebuild the full website; see [Customize This Kit](../../CUSTOMIZE.md).)*
 - [ ] Pair the matched ELA and Social Studies standards above with [Staff Guidelines](../staff-guidelines.md), [Student Guidelines](../student-guidelines.md), [Daily Use and Screen-Time Crosswalk](../screen-time-by-grade-band.md), and the [K-12 Scope and Sequence](../scope-and-sequence.md).
 - [ ] Share per-level [Quick-Reference Cards](../index.md) and [Family One-Pagers](../family-faq.md) as part of board adoption ([Board Policy Template](../board-policy-template.md) and [Implementation Roadmap](../implementation-roadmap.md)).
 

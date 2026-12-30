@@ -41,6 +41,7 @@ for (const file of htmlFiles) {
       "--disable-gpu",
       "--no-sandbox",
       "--run-all-compositor-stages-before-draw",
+      "--no-pdf-header-footer",
       "--print-to-pdf-no-header",
       `--print-to-pdf=${pdfAbs}`,
       fileUrl

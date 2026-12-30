@@ -1,5 +1,7 @@
 # State Alignment: All 50 States and DC
 
+> **Reference section for your state:** These pages show how this kit connects to your state's standards and laws. The editable district templates are the same for every state. Start with [Start here in 15 minutes](../../start-here.md) or download the [Starter Word Kit (.zip)](../../downloads/district-technology-guidelines-kit-starter-word-kit.zip), then open your state below to add state-specific requirements.
+
 Use this section to connect the District Technology Guidelines Kit to your state's published standards and K-12 AI guidance. Every jurisdiction page maps this kit's five grade-band levels (Kindergarten (`K`), Grades 1-2 (`1-2`), Grades 3-5 (`3-5`), Grades 6-8 (`6-8`), Grades 9-12 (`9-12`)) to related state English Language Arts and Social Studies standards, links to your state's official Computer Science standards page, and surfaces current K-12 AI policy or guidance.
 
 > **Note: How this alignment works**

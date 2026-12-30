@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Getting Started Checklist | District Technology Guidelines Kit</title>
+  <style>
+    :root { --accent: #0F766E; --accent-bg: #F0FDFA; --accent-border: #99F6E4; }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    @page { size: letter portrait; margin: 0.35in; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.28;
+      color: #0F172A;
+      background: #E2E8F0;
+    }
+    @media screen {
+      body { min-height: 100vh; display: flex; justify-content: center; align-items: flex-start; padding: 20px 14px; }
+      .page { width: 8.5in; min-height: 11in; background: #FFFFFF; padding: 0.35in; display: flex; flex-direction: column; box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16); border-radius: 6px; }
+    }
+    @media print {
+      html, body { background: #FFFFFF !important; margin: 0; padding: 0; }
+      .page { width: 100%; min-height: 10.15in; padding: 0; display: flex; flex-direction: column; box-shadow: none; border-radius: 0; }
+      h1, h2, h3, h4, .panel-head { break-after: avoid; page-break-after: avoid; }
+      .card-header, .panel, .strip, .ai-prompt-card, .box-q, .mini-box, .print-tip, .card-footer, .grid-2, .grid-3, .grid-4, .grid-5, .meta-row, .level-checks, table, tr, td, th { break-inside: avoid; page-break-inside: avoid; }
+      table { width: 100%; border-collapse: collapse; font-size: 9.5pt; }
+      thead { display: table-header-group; }
+    }
+    .card-header {
+      background: var(--accent, #0F766E);
+      color: #FFFFFF;
+      border-radius: 10px 10px 0 0;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .badge {
+      display: inline-block;
+      background: #FFFFFF;
+      color: var(--accent, #0F766E);
+      font-size: 8.2pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+    }
+    h1 { font-size: 18pt; font-weight: 800; line-height: 1.12; color: #FFFFFF; }
+    .meta { font-size: 8.5pt; color: rgba(255,255,255,0.9); margin-top: 3px; }
+    .tagline-box {
+      background: rgba(15, 23, 42, 0.22);
+      border: 1.5px solid rgba(255,255,255,0.35);
+      border-radius: 8px;
+      padding: 7px 10px;
+      width: 2.5in;
+      flex-shrink: 0;
+      font-size: 9pt;
+      line-height: 1.25;
+      color: #FFFFFF;
+    }
+    .stripe { height: 5px; background: var(--accent-border, #99F6E4); margin-bottom: 11px; border-radius: 0 0 4px 4px; }
+    main { flex: 1; display: flex; flex-direction: column; gap: 10px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .panel {
+      border: 1.5px solid #CBD5E1;
+      border-top: 4px solid var(--panel-accent, var(--accent, #0F766E));
+      border-radius: 8px;
+      padding: 10px 12px;
+      background: #FFFFFF;
+    }
+    .panel--tint { background: var(--accent-bg, #F0FDFA); border-color: var(--accent-border, #99F6E4); }
+    .panel--rose { background: #FFF1F2; border-color: #FECDD3; --panel-accent: #BE123C; }
+    .panel--green { background: #F0FDF4; border-color: #BBF7D0; --panel-accent: #166534; }
+    .panel--amber { background: #FFFBEB; border-color: #FDE68A; --panel-accent: #B45309; }
+    .panel-head {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 10.5pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--panel-accent, var(--accent, #0F766E));
+      margin-bottom: 6px;
+    }
+    .panel-head svg { width: 18px; height: 18px; flex-shrink: 0; }
+    ul.list, ol.list { padding-left: 16px; display: flex; flex-direction: column; gap: 5px; font-size: 10.2pt; }
+    .big-quote {
+      font-size: 12pt;
+      font-weight: 700;
+      color: #0F172A;
+      line-height: 1.3;
+    }
+    .strip {
+      border-radius: 8px;
+      padding: 9px 12px;
+      border: 1.5px solid #CBD5E1;
+      background: #F8FAFC;
+      font-size: 9.8pt;
+      line-height: 1.28;
+    }
+    .strip strong { color: #0F172A; }
+    .pillars-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+    .pillar-chip {
+      border-radius: 6px;
+      padding: 6px 8px;
+      text-align: center;
+      font-size: 9pt;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+    .card-footer {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1.5px solid #CBD5E1;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 8.2pt;
+      color: #475569;
+    }
+    .card-footer a { color: #0F766E; font-weight: 700; }
+
+    @page { size: letter portrait; margin: 0.32in; }
+    body { font-size: 9.8pt; line-height: 1.26; }
+    @media print { .page { min-height: 10.1in; } }
+    .card-header { padding: 11px 16px; }
+    h1 { font-size: 17.5pt; }
+    .stripe { margin-bottom: 9px; }
+    .step-card-p {
+      border: 1.5px solid #CBD5E1;
+      border-left: 6px solid var(--step-accent, #0F766E);
+      border-radius: 8px;
+      padding: 8px 12px;
+      background: #FFFFFF;
+      display: grid;
+      grid-template-columns: 34px 1fr;
+      gap: 10px;
+      align-items: start;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .step-num-badge {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: var(--step-accent, #0F766E);
+      color: #FFFFFF;
+      font-size: 11pt;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+    .step-title {
+      font-size: 10.6pt;
+      font-weight: 800;
+      color: var(--step-accent, #0F766E);
+      margin-bottom: 3px;
+    }
+    .check-items {
+      list-style: none;
+      padding-left: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      font-size: 9.3pt;
+      color: #1E293B;
+    }
+    .check-items li {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+    }
+    .cbox {
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      border: 1.5px solid #475569;
+      border-radius: 2px;
+      flex-shrink: 0;
+      margin-top: 2px;
+      background: #FFFFFF;
+    }
+    .quick-tip-bar {
+      border: 1.5px solid #99F6E4;
+      background: #F0FDFA;
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 9pt;
+      color: #1E293B;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="card-header">
+      <div>
+        <span class="badge">One-Page District Action Guide | No GitHub Needed</span>
+        <h1>Getting Started Checklist</h1>
+        <div class="meta">District Technology Guidelines Kit | From First Download to District Launch</div>
+      </div>
+      <div class="tagline-box"><strong>15-Minute First Step:</strong><br>Download one Word file, fill in the [Your ...] blanks, and share with your team.</div>
+    </header>
+    <div class="stripe" aria-hidden="true"></div>
+
+    <main style="gap:8px">
+      <section class="step-card-p" style="--step-accent:#0F766E">
+        <div class="step-num-badge">1</div>
+        <div>
+          <div class="step-title">Pick Your First Document</div>
+          <ul class="check-items">
+            <li><span class="cbox" aria-hidden="true"></span><span><strong>Default first document:</strong> Start with <strong>Staff Technology Guidelines</strong> (covers all 9 domains, K-12 rhythms, and AI rules).</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span>Or pick by immediate need: Board Policy Template, Family FAQ, Student Guidelines, or K-12 Scope and Sequence.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span>Scan the <strong>Completed Sample (Oak Ridge Public Schools)</strong> to see how a finished district copy looks.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="step-card-p" style="--step-accent:#1D4ED8">
+        <div class="step-num-badge">2</div>
+        <div>
+          <div class="step-title">Download and Edit (Microsoft Word or Google Docs)</div>
+          <ul class="check-items">
+            <li><span class="cbox" aria-hidden="true"></span><span>Download a single <strong>Word (.docx)</strong> file or grab all 13 templates in the <strong>Starter Word Kit (.zip)</strong>.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span><strong>Using Google Docs?</strong> Upload the .docx file to Google Drive, right-click it, and choose <strong>Open with &gt; Google Docs</strong>.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span>Replace every highlighted <strong>[Your ...]</strong> blank and confirm items labeled <strong>Kit default (set locally)</strong> for your schools.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="step-card-p" style="--step-accent:#92400E">
+        <div class="step-num-badge">3</div>
+        <div>
+          <div class="step-title">Check Your State's Reference Page</div>
+          <ul class="check-items">
+            <li><span class="cbox" aria-hidden="true"></span><span>The editable templates are identical for every state; open your state's alignment page (all 50 states + DC) to add local rules.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span>Confirm your state's Computer Science standards, K-12 AI guidance, personal device laws, and state submission deadlines.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span>Keep the <strong>IEP, Section 504, English learner, and medical access exception</strong> intact in every draft.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="step-card-p" style="--step-accent:#6D28D9">
+        <div class="step-num-badge">4</div>
+        <div>
+          <div class="step-title">Review with Stakeholders and Legal Counsel</div>
+          <ul class="check-items">
+            <li><span class="cbox" aria-hidden="true"></span><span>Walk drafts past grade-band teachers, library media, counselors, special education/EL leads, families, and secondary students.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span>Have district legal counsel and your board policy service review the Board Policy Template before first reading.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span><em>Optional AI drafting assist:</em> Use only a district-approved AI account, never upload student or staff PII, and review every word.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="step-card-p" style="--step-accent:#166534">
+        <div class="step-num-badge">5</div>
+        <div>
+          <div class="step-title">Publish, Engage Families, and Set Annual Review</div>
+          <ul class="check-items">
+            <li><span class="cbox" aria-hidden="true"></span><span>Post adopted policy, plan, approved tools list, and translated per-level Family One-Pagers on your district website.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span>Print classroom Quick-Reference Cards and Student AI Cards; add parent acknowledgment and opt-out steps to device checkout.</span></li>
+            <li><span class="cbox" aria-hidden="true"></span><span>Put an annual review date on your district and board calendar to revisit tools, family feedback, and state updates.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="quick-tip-bar">
+        <strong>District Quick Notes:</strong> Target launch date: ___________________ | Lead coordinator: _________________________ | Legal review date: ___________________
+      </section>
+    </main>
+
+    <footer class="card-footer">
+      <div>District Technology Guidelines Kit | Open-source content licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</div>
+      <div>Start online: start-here.html | All 50 states + DC: docs/states/index.html</div>
+    </footer>
+  </div>
+</body>
+</html>
