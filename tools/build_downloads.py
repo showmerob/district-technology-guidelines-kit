@@ -1226,5 +1226,46 @@ def main() -> None:
     )
 
 
+
+def check_drive_copy_mapping() -> None:
+    """Warn when a downloadable template has no Google Drive copy mapped.
+
+    The Google Docs and Google Sheets copy links come from
+    data/google-drive-copies.json. Completed sample documents are not hosted in Drive.
+    """
+    import json
+
+    mapping_path = ROOT / "data" / "google-drive-copies.json"
+    if not mapping_path.exists():
+        print("WARNING: data/google-drive-copies.json is missing; no Google Drive copy links can be built.")
+        return
+    mapping = json.loads(mapping_path.read_text(encoding="utf-8"))
+    docs = set((mapping.get("docs") or {}).keys())
+    sheets = set((mapping.get("sheets") or {}).keys())
+    word_dir = DOWNLOADS_DIR / "word"
+    excel_dir = DOWNLOADS_DIR / "excel"
+    word = {p.stem for p in word_dir.glob("*.docx") if not p.stem.startswith("sample-")} if word_dir.exists() else set()
+    excel = {p.stem for p in excel_dir.glob("*.xlsx")} if excel_dir.exists() else set()
+    problems = []
+    for slug in sorted(word - docs):
+        problems.append(f"Word template '{slug}' has no Google Doc ID in data/google-drive-copies.json")
+    for slug in sorted(excel - sheets):
+        problems.append(f"Excel tracker '{slug}' has no Google Sheet ID in data/google-drive-copies.json")
+    for slug in sorted(docs - word):
+        problems.append(f"Google Doc mapping '{slug}' has no matching downloads/word/{slug}.docx")
+    for slug in sorted(sheets - excel):
+        problems.append(f"Google Sheet mapping '{slug}' has no matching downloads/excel/{slug}.xlsx")
+    for kind in ("docs", "sheets"):
+        for slug, entry in (mapping.get(kind) or {}).items():
+            if not (entry or {}).get("id"):
+                problems.append(f"Mapping '{slug}' has an empty Drive ID")
+    if problems:
+        for p in problems:
+            print(f"WARNING: {p}")
+        print("WARNING: Update the Drive copies and data/google-drive-copies.json (see AGENTS.md).")
+    else:
+        print(f"Google Drive copy mapping OK: {len(docs)} Docs and {len(sheets)} Sheets mapped.")
+
 if __name__ == "__main__":
     main()
+    check_drive_copy_mapping()
