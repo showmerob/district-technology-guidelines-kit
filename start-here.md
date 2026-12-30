@@ -7,7 +7,7 @@ You do **not** need GitHub, code, or a technical background to use the District 
 ## Your 3-Step No-GitHub Path
 
 1. **Pick what you need today:** Choose one document below that solves your most immediate need (if you are not sure where to begin, start with **Staff Technology Guidelines**).
-2. **Download an editable copy:** Click **Word (.docx)** on any document below (or grab the [Starter Word Kit (.zip)](downloads/district-technology-guidelines-kit-starter-word-kit.zip)). Using Google Docs? Download the Word file, upload it to Google Drive, and right-click to choose **Open with > Google Docs**.
+2. **Get an editable copy:** Click **Make a Google Docs copy** to save your own copy directly to Google Drive, or click **Word (.docx)** on any document below to edit in Microsoft Word (or grab the [Starter Word Kit (.zip)](downloads/district-technology-guidelines-kit-starter-word-kit.zip)).
 3. **Fill in the blanks and share:** Replace the highlighted `[Your ...]` blanks with your district's name, dates, policy codes, and contact links, adjust any item marked **Kit default (set locally)** to match your schools, and share the draft with your team, stakeholders, and legal counsel.
 
 ## Default First Document: Staff Technology Guidelines

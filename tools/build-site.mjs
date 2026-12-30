@@ -97,6 +97,39 @@ function googleDocsCopyButton(slug) {
   return '<a class="btn btn-secondary" href="' + escapeAttr(href) + '" target="_blank" rel="noopener">Make a Google Docs copy</a>';
 }
 
+function appendGoogleDocsCopyLinks(html, mdRelPath) {
+  // On the Start Here page, add a one-click Google Docs copy beside each mapped Word template.
+  if (mdRelPath !== "start-here.md") return html;
+  const docs = GOOGLE_DRIVE_COPIES.docs || {};
+  let featured = false;
+  let featuredLink = "";
+  let featuredOffset = -1;
+  const updated = html.replace(/<strong><a href="downloads\/word\/([a-z0-9-]+)\.docx">[^<]*<\/a><\/strong>|<a href="downloads\/word\/([a-z0-9-]+)\.docx">[^<]*<\/a>/gi, (match, boldSlug, plainSlug, offset) => {
+    const slug = boldSlug || plainSlug;
+    const entry = docs[slug];
+    if (!entry || !entry.id) return match;
+    const label = "Make a Google Docs copy of " + (entry.title || slug);
+    const href = "https://docs.google.com/document/d/" + entry.id + "/copy";
+    const common = ' href="' + escapeAttr(href) + '" target="_blank" rel="noopener" aria-label="' + escapeAttr(label) + '">Make a Google Docs copy</a>';
+    if (!featured) {
+      featured = true;
+      featuredLink = '<a class="btn btn-secondary"' + common;
+      featuredOffset = offset + match.length;
+      return match;
+    }
+    return match + ' | <a' + common;
+  });
+  if (featuredLink) {
+    const endOfItem = updated.indexOf("</li>", featuredOffset);
+    if (endOfItem !== -1) {
+      const insertAt = endOfItem + "</li>".length;
+      return updated.slice(0, insertAt) + "<li>" + featuredLink + "</li>" + updated.slice(insertAt);
+    }
+    return updated.slice(0, featuredOffset) + " " + featuredLink + updated.slice(featuredOffset);
+  }
+  return updated;
+}
+
 function escapeAttr(str) {
   return escapeHtml(str).replace(/'/g, "&#39;");
 }
@@ -1972,6 +2005,7 @@ function convertMarkdownPage(mdRelPath, navGroups, pagerOrder, levels, crosswalk
   });
 
   let bodyHtml = marked.parse(expandedMd);
+  bodyHtml = appendGoogleDocsCopyLinks(bodyHtml, mdRelPath);
   bodyHtml = attachDiagramCaptions(bodyHtml);
   bodyHtml = highlightPlaceholders(bodyHtml);
 
