@@ -893,7 +893,7 @@ node tools/build-site.mjs
 </ul>
 <p>See <a href="tools/README.html">tools/README.md</a> for instructions on regenerating matching PDF and PNG printables.</p>
 <h2 id="step-2-replace-all-placeholders">Step 2: Replace All Placeholders<a class="heading-anchor" href="#step-2-replace-all-placeholders" aria-label="Link to section: Step 2: Replace All Placeholders">#</a></h2>
-<p>Search the entire repository for <code>{{</code> and replace each placeholder token with your district&#39;s information.</p>
+<p>Search the entire repository for any remaining bracketed fill-in blanks, such as [Your district name], and replace each placeholder token with your district&#39;s information.</p>
 <div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0">
 <table>
 <thead>
@@ -905,116 +905,116 @@ node tools/build-site.mjs
 </thead>
 <tbody>
 <tr>
-<td style="text-align:left"><code>{{DISTRICT_NAME}}</code></td>
+<td style="text-align:left"><mark class="ph">[Your district name]</mark></td>
 <td style="text-align:left">Official legal name of your school district</td>
 <td style="text-align:left">Prairie View Unified School District</td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{DISTRICT_SHORT_NAME}}</code></td>
+<td style="text-align:left"><mark class="ph">[Short district name]</mark></td>
 <td style="text-align:left">Everyday short name used with families and staff</td>
 <td style="text-align:left">Prairie View Schools</td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{SCHOOL_YEAR}}</code></td>
+<td style="text-align:left"><mark class="ph">[School year]</mark></td>
 <td style="text-align:left">Active school year</td>
 <td style="text-align:left">2026-2027</td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{EFFECTIVE_DATE}}</code></td>
+<td style="text-align:left"><mark class="ph">[Effective date]</mark></td>
 <td style="text-align:left">Date policy and guidelines take effect</td>
 <td style="text-align:left">July 1, 2027</td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{REVIEW_DATE}}</code></td>
+<td style="text-align:left"><mark class="ph">[Annual review date]</mark></td>
 <td style="text-align:left">Next scheduled annual review date</td>
 <td style="text-align:left">May 1, 2028</td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{CONTACT_EMAIL}}</code></td>
+<td style="text-align:left"><mark class="ph">[Contact email]</mark></td>
 <td style="text-align:left">General email for technology guidelines questions</td>
 <td style="text-align:left"><a href="mailto:techguidelines@example.k12.us">techguidelines@example.k12.us</a></td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{PRIVACY_CONTACT_EMAIL}}</code></td>
+<td style="text-align:left"><mark class="ph">[Privacy contact email]</mark></td>
 <td style="text-align:left">Email for privacy questions and app vetting requests</td>
 <td style="text-align:left"><a href="mailto:privacy@example.k12.us">privacy@example.k12.us</a></td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{TECH_SUPPORT_URL}}</code></td>
+<td style="text-align:left"><mark class="ph">[Tech support web address]</mark></td>
 <td style="text-align:left">Family and student device help desk or support page</td>
 <td style="text-align:left"><a href="https://example.k12.us/tech-support" rel="noopener">https://example.k12.us/tech-support<span class="external-indicator" aria-hidden="true">&#8599;</span><span class="sr-only"> (opens external site)</span></a></td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{APPROVED_TOOLS_URL}}</code></td>
+<td style="text-align:left"><mark class="ph">[Approved tools web address]</mark></td>
 <td style="text-align:left">Public list of district-approved apps and AI tools</td>
 <td style="text-align:left"><a href="https://example.k12.us/approved-tools" rel="noopener">https://example.k12.us/approved-tools<span class="external-indicator" aria-hidden="true">&#8599;</span><span class="sr-only"> (opens external site)</span></a></td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{REPORTING_CHANNEL}}</code></td>
+<td style="text-align:left"><mark class="ph">[Concern reporting form or contact]</mark></td>
 <td style="text-align:left">How families, staff, or students report violations or request site blocks</td>
 <td style="text-align:left">Online concern form at <a href="https://example.k12.us/report" rel="noopener">https://example.k12.us/report<span class="external-indicator" aria-hidden="true">&#8599;</span><span class="sr-only"> (opens external site)</span></a> or building principal</td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{PARENTAL_CONTROLS_URL}}</code></td>
+<td style="text-align:left"><mark class="ph">[Family controls and opt-out web address]</mark></td>
 <td style="text-align:left">District page explaining family device oversight and opt-out options</td>
 <td style="text-align:left"><a href="https://example.k12.us/family-controls" rel="noopener">https://example.k12.us/family-controls<span class="external-indicator" aria-hidden="true">&#8599;</span><span class="sr-only"> (opens external site)</span></a></td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{BOARD_NAME}}</code></td>
+<td style="text-align:left"><mark class="ph">[Board name]</mark></td>
 <td style="text-align:left">Official name of your governing board</td>
 <td style="text-align:left">Board of Education</td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{BOARD_POLICY_NUMBER}}</code></td>
+<td style="text-align:left"><mark class="ph">[Policy number]</mark></td>
 <td style="text-align:left">Local policy code for the instructional technology policy</td>
 <td style="text-align:left">Policy IIBG</td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{PERSONAL_DEVICE_POLICY_NUMBER}}</code></td>
+<td style="text-align:left"><mark class="ph">[Personal device policy number]</mark></td>
 <td style="text-align:left">Local policy code for personal electronic devices</td>
 <td style="text-align:left">Policy JDDAA</td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{BOARD_MEETING_DATE}}</code></td>
+<td style="text-align:left"><mark class="ph">[Board meeting date]</mark></td>
 <td style="text-align:left">Date of board presentation or adoption vote</td>
 <td style="text-align:left">May 10, 2027</td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{SUPERINTENDENT_NAME}}</code></td>
+<td style="text-align:left"><mark class="ph">[Superintendent name]</mark></td>
 <td style="text-align:left">Name of the Superintendent</td>
 <td style="text-align:left">Alex Rivera</td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{MEMO_AUTHOR_NAME}}</code></td>
+<td style="text-align:left"><mark class="ph">[Memo author name and title]</mark></td>
 <td style="text-align:left">Name and title of the administrator submitting the memo</td>
 <td style="text-align:left">Morgan Chen, Director of Instructional Technology</td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{STATE_AGENCY_NAME}}</code></td>
+<td style="text-align:left"><mark class="ph">[State education agency name]</mark></td>
 <td style="text-align:left">Your state education agency (default in Kansas: KSDE)</td>
 <td style="text-align:left">Kansas State Department of Education (KSDE)</td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{STUDENT_HANDBOOK_POLICY}}</code></td>
+<td style="text-align:left"><mark class="ph">[Student handbook policy reference]</mark></td>
 <td style="text-align:left">Reference to student code of conduct</td>
 <td style="text-align:left">Student Handbook, Technology Expectations</td>
 </tr>
 <tr>
-<td style="text-align:left"><code>{{EMPLOYEE_HANDBOOK_POLICY}}</code></td>
+<td style="text-align:left"><mark class="ph">[Employee handbook policy reference]</mark></td>
 <td style="text-align:left">Reference to staff conduct and acceptable use policy</td>
 <td style="text-align:left">Employee Handbook, Staff Technology Use</td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>After editing, search the repository for <code>{{</code> to confirm no placeholder was missed.</p>
+<p>After editing, search the repository for any remaining bracketed fill-in blanks, such as [Your district name], to confirm no placeholder was missed.</p>
 <h2 id="step-3-set-your-local-policy-choices-kit-default-set-locally">Step 3: Set Your Local Policy Choices (&quot;Kit default (set locally)&quot;)<a class="heading-anchor" href="#step-3-set-your-local-policy-choices-kit-default-set-locally" aria-label="Link to section: Step 3: Set Your Local Policy Choices (&quot;Kit default (set locally)&quot;)">#</a></h2>
 <p>Anywhere this kit reads <strong>Kit default (set locally)</strong>, the recommendation is a practical starting point rather than a legal mandate. Review and confirm your district&#39;s decisions on:</p>
 <ol>
 <li><strong>Device assignment and take-home rules by level:</strong> Confirm whether Kindergarten uses shared displays only, Grades 1-2 and 3-5 use shared classroom tablets, Grades 6-8 use school-day laptops staying at school, and Grades 9-12 use take-home laptops, and document how families request a take-home opt-out.</li>
 <li><strong>Account and filter tiers:</strong> Confirm login methods, internal vs. external district email rules, filter settings, and family site-block request procedures for each level.</li>
 <li><strong>Personal device storage procedures:</strong> Define where student phones, watches, and wireless earbuds are stored bell to bell (such as lockers, classroom caddies, pouches, or backpacks off in lockers) and document how families reach students through school-designated phones.</li>
-<li><strong>Educator and student AI permissions:</strong> Confirm the K-2 / 3-5 / 6-8 / 9-12 student AI ladder, Assignment AI Use Levels 0 to 3, and educator AI rules referencing <code>{{APPROVED_TOOLS_URL}}</code>.</li>
+<li><strong>Educator and student AI permissions:</strong> Confirm the K-2 / 3-5 / 6-8 / 9-12 student AI ladder, Assignment AI Use Levels 0 to 3, and educator AI rules referencing <mark class="ph">[Approved tools web address]</mark>.</li>
 <li><strong>State spotlight page:</strong> If your district is outside Kansas, replace <code>docs/kansas-requirements.md</code> with a summary of your own state&#39;s statutes and state board rules, and adjust the compliance checklist and milestone dates accordingly.</li>
 </ol>
 <h2 id="step-4-consult-stakeholders-and-legal-counsel">Step 4: Consult Stakeholders and Legal Counsel<a class="heading-anchor" href="#step-4-consult-stakeholders-and-legal-counsel" aria-label="Link to section: Step 4: Consult Stakeholders and Legal Counsel">#</a></h2>
@@ -1028,9 +1028,9 @@ node tools/build-site.mjs
 <h2 id="step-5-publish-collect-acknowledgments-and-review-annually">Step 5: Publish, Collect Acknowledgments, and Review Annually<a class="heading-anchor" href="#step-5-publish-collect-acknowledgments-and-review-annually" aria-label="Link to section: Step 5: Publish, Collect Acknowledgments, and Review Annually">#</a></h2>
 <ul>
 <li>Publish the adopted policy, plan, family FAQ, per-level family one-pagers, and quick-reference cards on your district website.</li>
-<li>Submit the plan to <code>{{STATE_AGENCY_NAME}}</code> if required by state rules (by <strong>July 1, 2027</strong> in Kansas).</li>
+<li>Submit the plan to <mark class="ph">[State education agency name]</mark> if required by state rules (by <strong>July 1, 2027</strong> in Kansas).</li>
 <li>Build parent/guardian plan acknowledgment and concern procedures into your back-to-school device distribution workflow (no later than the <strong>2028-2029</strong> school year in Kansas).</li>
-<li>Place an annual review on the district and board calendar before <code>{{REVIEW_DATE}}</code> each year. Communicate substantive changes to families, students, and staff.</li>
+<li>Place an annual review on the district and board calendar before <mark class="ph">[Annual review date]</mark> each year. Communicate substantive changes to families, students, and staff.</li>
 </ul>
 
         </div>

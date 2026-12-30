@@ -238,7 +238,7 @@
   </ul>
 </nav>
         <div class="doc-content">
-<p><strong>District:</strong> <mark class="ph">{{DISTRICT_NAME}}</mark><br><strong>Target Launch:</strong> <mark class="ph">{{EFFECTIVE_DATE}}</mark> | <strong>Annual Review:</strong> <mark class="ph">{{REVIEW_DATE}}</mark></p>
+<p><strong>District:</strong> <mark class="ph">[Your district name]</mark><br><strong>Target Launch:</strong> <mark class="ph">[Effective date]</mark> | <strong>Annual Review:</strong> <mark class="ph">[Annual review date]</mark></p>
 <p>Adopting a durable district technology policy takes deliberate collaboration, not an overnight memo. This six-phase roadmap moves your district from community listening through board adoption, state submission, family acknowledgment, and sustainable annual review.</p>
 <img src="../assets/roadmap.svg" alt="Six-phase implementation roadmap showing Design and adopt (Phase 1 Engage community, Phase 2 Draft policy and plan, Phase 3 Board adoption) and Publish, engage, and sustain (Phase 4 Post and submit by July 1, 2027, Phase 5 Family acknowledgment by 2028-2029, Phase 6 Annual review), supported by Standards anchor and Single-source levels foundation bars.">
 
@@ -276,7 +276,7 @@
 <p><strong>Goal:</strong> Adapt the kit&#39;s single-source level configuration and nine technology domains to match your schools.</p>
 <ol>
 <li><strong>Configure your grade bands once:</strong> Edit <code>data/levels.json</code> and <code>data/crosswalk.json</code> to match your exact school groupings, device assignment models, take-home rules, and account/filter tiers. Review every <strong>Kit default (set locally)</strong> item.</li>
-<li><strong>Replace all <code>{{...}}</code> placeholders:</strong> Follow <a href="../CUSTOMIZE.html">CUSTOMIZE.md</a> to fill in district names, policy numbers, support URLs, approved tool links, and reporting channels.</li>
+<li><strong>Replace all bracketed fill-in blanks:</strong> Follow <a href="../CUSTOMIZE.html">CUSTOMIZE.md</a> to fill in district names, policy numbers, support URLs, approved tool links, and reporting channels.</li>
 <li><strong>Rebuild the site and printable cards:</strong> Run <code>node tools/build-site.mjs</code> so crosswalk tables, per-level staff tables, student sections, skills grids, quick-reference cards, family one-pagers, and student AI cards stay completely in sync.</li>
 <li><strong>Run the compliance check:</strong> Walk through every row of the <a href="kansas-requirements.html">Kansas Requirements Compliance Checklist</a> (or your own state checklist) to confirm zero gaps.</li>
 </ol>
@@ -285,13 +285,13 @@
 <ol>
 <li><strong>Legal and policy-service review:</strong> Submit <a href="board-policy-template.html">Board Policy Template</a> and the draft plan to legal counsel to confirm alignment with FERPA, COPPA, CIPA, PPRA, state privacy law, and local handbooks.</li>
 <li><strong>First reading and public feedback window:</strong> Share draft per-level Family One-Pagers and Staff Guidelines publicly so families and staff can spot practical edge cases before final adoption.</li>
-<li><strong>Board vote:</strong> Present <a href="board-memo-template.html">Board Memo Template</a> and attachments for formal <mark class="ph">{{BOARD_NAME}}</mark> approval of both Policy <code>{{BOARD_POLICY_NUMBER}}</code> and the District Instructional Technology Plan.</li>
+<li><strong>Board vote:</strong> Present <a href="board-memo-template.html">Board Memo Template</a> and attachments for formal <mark class="ph">[Board name]</mark> approval of both Policy <mark class="ph">[Policy number]</mark> and the District Instructional Technology Plan.</li>
 </ol>
 <h2 id="phase-4-post-and-submit-kansas-deadline-july-1-2027">Phase 4: Post and Submit (Kansas Deadline: July 1, 2027)<a class="heading-anchor" href="#phase-4-post-and-submit-kansas-deadline-july-1-2027" aria-label="Link to section: Phase 4: Post and Submit (Kansas Deadline: July 1, 2027)">#</a></h2>
 <p><strong>Goal:</strong> Publish accessible, plain-language resources for every audience and complete required state filing.</p>
 <ol>
-<li><strong>Post publicly on the district website:</strong> Publish the adopted policy, plan, <a href="family-faq.html">Family FAQ</a>, all five per-level Family One-Pagers (translated into primary home languages), approved tools directory (<code>{{APPROVED_TOOLS_URL}}</code>), and reporting/parental-control links.</li>
-<li><strong>Submit to state agency:</strong> Submit the adopted plan to <code>{{STATE_AGENCY_NAME}}</code> (in Kansas, due to KSDE no later than <strong>July 1, 2027</strong> under Directive 2026-1 III.C).</li>
+<li><strong>Post publicly on the district website:</strong> Publish the adopted policy, plan, <a href="family-faq.html">Family FAQ</a>, all five per-level Family One-Pagers (translated into primary home languages), approved tools directory (<mark class="ph">[Approved tools web address]</mark>), and reporting/parental-control links.</li>
+<li><strong>Submit to state agency:</strong> Submit the adopted plan to <mark class="ph">[State education agency name]</mark> (in Kansas, due to KSDE no later than <strong>July 1, 2027</strong> under Directive 2026-1 III.C).</li>
 <li><strong>Equip every classroom:</strong> Print and distribute the <a href="quick-reference-staff.html">Staff Quick Reference</a>, grade-band Quick-Reference Cards, and <a href="student-ai-cards.html">Student AI Cards</a> during back-to-school professional learning.</li>
 <li><strong>Launch the K-12 Scope and Sequence:</strong> Assign grade-band ownership (homeroom, library media, advisory, or content courses) for the <a href="scope-and-sequence.html">K-12 Skills Grid</a> and free Common Sense Digital Literacy &amp; Well-Being lessons.</li>
 </ol>
@@ -299,15 +299,15 @@
 <p><strong>Goal:</strong> Ensure every family receives the plan, has a clear voice, and acknowledges expectations before a student receives a school-issued device.</p>
 <ol>
 <li><strong>Integrate into enrollment and device checkout:</strong> Present the grade-band Family One-Pager and link to the full plan during registration or device pickup, capturing documented parent/guardian acknowledgment (digital or paper) before issuing school-owned devices (Directive 2026-1 III.D).</li>
-<li><strong>Operationalize parent concern and opt-out workflows:</strong> Train building offices and counselors on how to handle parent questions, take-home opt-out requests, parental control setup (<code>{{PARENTAL_CONTROLS_URL}}</code>), and site-block requests (<code>{{REPORTING_CHANNEL}}</code>).</li>
+<li><strong>Operationalize parent concern and opt-out workflows:</strong> Train building offices and counselors on how to handle parent questions, take-home opt-out requests, parental control setup (<mark class="ph">[Family controls and opt-out web address]</mark>), and site-block requests (<mark class="ph">[Concern reporting form or contact]</mark>).</li>
 <li><strong>Maintain clear documentation:</strong> Store acknowledgment records and concern resolutions securely per district record-retention schedules.</li>
 <li><strong>Host family education nights:</strong> Offer accessible sessions sharing peer-reviewed guidance (AAP Family Media Plan, APA 2023 social media and 2025 AI advisories) and home coaching strategies.</li>
 </ol>
 <h2 id="phase-6-annual-review-and-continuous-improvement">Phase 6: Annual Review and Continuous Improvement<a class="heading-anchor" href="#phase-6-annual-review-and-continuous-improvement" aria-label="Link to section: Phase 6: Annual Review and Continuous Improvement">#</a></h2>
 <p><strong>Goal:</strong> Keep policies fresh as classroom tools, research, and state requirements evolve.</p>
 <ol>
-<li><strong>Schedule the annual review before <code>{{REVIEW_DATE}}</code>:</strong> Reconvene your cross-functional stakeholder group each spring to review classroom feedback, help-desk/filtering tickets, student well-being indicators, and newly vetted tools.</li>
-<li><strong>Communicate substantive updates:</strong> Whenever the <mark class="ph">{{BOARD_NAME}}</mark> approves substantive revisions, notify families, students, and staff clearly and submit the updated plan to <code>{{STATE_AGENCY_NAME}}</code> (Directive 2026-1 III.E).</li>
+<li><strong>Schedule the annual review before <mark class="ph">[Annual review date]</mark>:</strong> Reconvene your cross-functional stakeholder group each spring to review classroom feedback, help-desk/filtering tickets, student well-being indicators, and newly vetted tools.</li>
+<li><strong>Communicate substantive updates:</strong> Whenever the <mark class="ph">[Board name]</mark> approves substantive revisions, notify families, students, and staff clearly and submit the updated plan to <mark class="ph">[State education agency name]</mark> (Directive 2026-1 III.E).</li>
 <li><strong>Monitor state reauthorization milestones:</strong> In Kansas, track State Board action ahead of the <strong>July 1, 2030</strong> sunset date in Directive No. 2026-1 Section IV.</li>
 </ol>
 
